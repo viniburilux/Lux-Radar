@@ -1,5 +1,5 @@
 {
-  "release_id": "weekly-46172730399",
+  "release_id": "weekly-46294920589",
   "opportunities": [
     {
       "opportunity_id": "opportunity-60103cab02314564",
@@ -52,19 +52,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-11-28T17:52:02Z",
+      "updated_at": "2026-11-29T18:23:24Z",
       "first_seen_at": "2026-10-21T14:45:23Z",
-      "last_seen_at": "2026-11-28T17:52:02Z",
+      "last_seen_at": "2026-11-29T18:23:24Z",
       "evidence": [
-        "evidence:funbio-chamadas:detail:0358a280a9b01683"
+        "evidence:funbio-chamadas:detail:638f015ba3ee3838"
       ],
       "evidence_ids": [
-        "evidence:funbio-chamadas:detail:0358a280a9b01683"
+        "evidence:funbio-chamadas:detail:638f015ba3ee3838"
       ],
       "provenance": {
         "observation_ids": [
           "funbio-chamadas:success:200",
-          "funbio-chamadas:detail:0358a280a9b01683"
+          "funbio-chamadas:detail:638f015ba3ee3838"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -139,9 +139,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-11-28T17:52:02Z",
+      "updated_at": "2026-11-29T18:23:24Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-11-28T17:52:02Z",
+      "last_seen_at": "2026-11-29T18:23:24Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
@@ -225,9 +225,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-11-28T17:52:02Z",
+      "updated_at": "2026-11-29T18:23:24Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-11-28T17:52:02Z",
+      "last_seen_at": "2026-11-29T18:23:24Z",
       "evidence": [
         "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
       ],
@@ -334,19 +334,19 @@
         "curator"
       ],
       "published_at": null,
-      "updated_at": "2026-11-28T17:52:02Z",
+      "updated_at": "2026-11-29T18:23:24Z",
       "first_seen_at": "2026-10-28T16:21:11Z",
-      "last_seen_at": "2026-11-28T17:52:02Z",
+      "last_seen_at": "2026-11-29T18:23:24Z",
       "evidence": [
-        "evidence:capitaai-meio-ambiente:detail:16b6063af84ee515"
+        "evidence:capitaai-meio-ambiente:detail:1dcad28fbed74ca0"
       ],
       "evidence_ids": [
-        "evidence:capitaai-meio-ambiente:detail:16b6063af84ee515"
+        "evidence:capitaai-meio-ambiente:detail:1dcad28fbed74ca0"
       ],
       "provenance": {
         "observation_ids": [
           "capitaai-meio-ambiente:success:200",
-          "capitaai-meio-ambiente:detail:16b6063af84ee515"
+          "capitaai-meio-ambiente:detail:1dcad28fbed74ca0"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [

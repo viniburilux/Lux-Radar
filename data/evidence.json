@@ -1,17 +1,40 @@
 {
-  "release_id": "weekly-46172730399",
+  "release_id": "weekly-46294920589",
   "evidence": [
     {
-      "evidence_id": "evidence:finep-chamadas:0926e34cb287dda1",
+      "evidence_id": "evidence:fapesb-editais:328986a7c17e8d74",
+      "evidence_type": "official_page",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/category/edital/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:23:24Z",
+      "observation_ids": [
+        "fapesb-editais:success:200"
+      ],
+      "content_hash": "sha256:18278babce86af0b86250271da9bd881373f4b74d033936a328986a7c17e8d74",
+      "supports_claims": [
+        "page.candidate_links",
+        "source.organization",
+        "source.domain"
+      ],
+      "reliability": "observed_candidate",
+      "limitations": [
+        "Generic public collector observes candidate links; detail pages require a later source-specific pass."
+      ],
+      "access_notes": "Fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL only; review source terms before redistributing content."
+    },
+    {
+      "evidence_id": "evidence:finep-chamadas:14a89b7951635793",
       "evidence_type": "official_page",
       "source_name": "finep-chamadas",
       "source_url": "https://www.finep.gov.br/chamadas-publicas/chamadaspublicas?situacao=aberta",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:32Z",
+      "observed_at": "2026-11-29T18:24:35Z",
       "observation_ids": [
         "finep-chamadas:success:200"
       ],
-      "content_hash": "sha256:c08672d57e226bd63d4bb1768628287cb343b0c84220161a0926e34cb287dda1",
+      "content_hash": "sha256:e717e1483ed19e940238e60bd2557fa677eaf6086b4c266514a89b7951635793",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -25,16 +48,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:petrobras-socioambiental:ed5be976f6feb77f",
+      "evidence_id": "evidence:petrobras-socioambiental:35f8c3b1d67f7346",
       "evidence_type": "official_page",
       "source_name": "petrobras-socioambiental",
       "source_url": "https://petrobras.com.br/sustentabilidade/selecoes-publicas",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:33Z",
+      "observed_at": "2026-11-29T18:24:36Z",
       "observation_ids": [
         "petrobras-socioambiental:success:200"
       ],
-      "content_hash": "sha256:82ee0a4f9924b1e6dc61af37906849b0656514f442c1deebed5be976f6feb77f",
+      "content_hash": "sha256:c7c45c578460e6f6b691a1eb3c43005a22d5a1bbb0db64cd35f8c3b1d67f7346",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -48,16 +71,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:cinea-life:dca74b5f16b6ecc7",
+      "evidence_id": "evidence:cinea-life:41480c3c9ab8c5bf",
       "evidence_type": "official_page",
       "source_name": "cinea-life",
       "source_url": "https://cinea.ec.europa.eu/life-calls-proposals-2026_en",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:35Z",
+      "observed_at": "2026-11-29T18:24:40Z",
       "observation_ids": [
         "cinea-life:success:200"
       ],
-      "content_hash": "sha256:0b70d9321ed68b404f5d3378b290a27cec159e1385d30ba6dca74b5f16b6ecc7",
+      "content_hash": "sha256:0deffbf4f01c773dfed3d4dfaf7cb448d8c0b4398aac04f141480c3c9ab8c5bf",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -71,16 +94,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:funbio-chamadas:d5529692c727db77",
+      "evidence_id": "evidence:funbio-chamadas:3ad0e298636c4c80",
       "evidence_type": "official_page",
       "source_name": "funbio-chamadas",
       "source_url": "https://chamadas.funbio.org.br/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:37Z",
+      "observed_at": "2026-11-29T18:24:41Z",
       "observation_ids": [
         "funbio-chamadas:success:200"
       ],
-      "content_hash": "sha256:01bd95079456dd58b7ef37194606ebd96d1658f009554cd7d5529692c727db77",
+      "content_hash": "sha256:5d33b7823835bffdbf6602d8b5ed975f3026d734162362d33ad0e298636c4c80",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -95,16 +118,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:1b027749d814776c",
+      "evidence_id": "evidence:fundo-casa-editais:bc99293763a74e67",
       "evidence_type": "official_page",
       "source_name": "fundo-casa-editais",
       "source_url": "https://casa.org.br/category/editais/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:38Z",
+      "observed_at": "2026-11-29T18:24:43Z",
       "observation_ids": [
         "fundo-casa-editais:success:200"
       ],
-      "content_hash": "sha256:ae3a9b20cd9d1dd446b727d18febc12ea7b95c732ffbf67f1b027749d814776c",
+      "content_hash": "sha256:c0c9a2c504419c1e74aa87e08248004fe80fdd57bcba5836bc99293763a74e67",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -119,16 +142,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:fundacao-boticario-editais:70e5065d03bb834e",
+      "evidence_id": "evidence:fundacao-boticario-editais:c845d6f00563b9f2",
       "evidence_type": "official_page",
       "source_name": "fundacao-boticario-editais",
       "source_url": "https://fundacaogrupoboticario.org.br/noticias/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:40Z",
+      "observed_at": "2026-11-29T18:24:44Z",
       "observation_ids": [
         "fundacao-boticario-editais:success:200"
       ],
-      "content_hash": "sha256:c22862403b8f6f37b22bc7969a4993a4fdff39cf48f9ed2570e5065d03bb834e",
+      "content_hash": "sha256:f9a68cde5c16933bed60e76e08aa2fd9e4645814efd3b240c845d6f00563b9f2",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -143,16 +166,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:36ea15353fdcab00",
+      "evidence_id": "evidence:bnb-fundeci:2f7221e9421aaa69",
       "evidence_type": "official_page",
       "source_name": "bnb-fundeci",
       "source_url": "https://bnb.gov.br/web/guest/fundeci/editais",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:40Z",
+      "observed_at": "2026-11-29T18:24:45Z",
       "observation_ids": [
         "bnb-fundeci:success:200"
       ],
-      "content_hash": "sha256:6c6891b4756d54a264be89031b70ae29589c4fb8e078a24e36ea15353fdcab00",
+      "content_hash": "sha256:292c1da3863e7446f3be5173bbed9d46c4c560806df246e12f7221e9421aaa69",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -172,7 +195,7 @@
       "source_name": "embratur-editais",
       "source_url": "https://embratur.my.site.com/expositor/s/editais",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:53Z",
+      "observed_at": "2026-11-29T18:24:57Z",
       "observation_ids": [
         "embratur-editais:success:200"
       ],
@@ -196,7 +219,7 @@
       "source_name": "prosas-editais",
       "source_url": "https://prosas.com.br/editais",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:54Z",
+      "observed_at": "2026-11-29T18:24:58Z",
       "observation_ids": [
         "prosas-editais:success:200"
       ],
@@ -220,7 +243,7 @@
       "source_name": "capta-editais",
       "source_url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:54Z",
+      "observed_at": "2026-11-29T18:24:59Z",
       "observation_ids": [
         "capta-editais:success:200"
       ],
@@ -239,16 +262,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:capitaai-meio-ambiente:ee431bf79bdc83f0",
+      "evidence_id": "evidence:capitaai-meio-ambiente:4444be059565eafa",
       "evidence_type": "official_page",
       "source_name": "capitaai-meio-ambiente",
       "source_url": "https://capitaai.com.br/editais-abertos/meio-ambiente",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:56Z",
+      "observed_at": "2026-11-29T18:25:00Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200"
       ],
-      "content_hash": "sha256:82febe870bb4350c85723b5b550bf5a13af852069e5e1fa3ee431bf79bdc83f0",
+      "content_hash": "sha256:2ee0e8f36e93f48a209b39b3e2fd2169f99eaf7a339e36334444be059565eafa",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -263,16 +286,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:gife-editais:bd59803d33947a18",
+      "evidence_id": "evidence:gife-editais:690cc5acd14c16cc",
       "evidence_type": "official_page",
       "source_name": "gife-editais",
       "source_url": "https://gife.org.br/tag/editais/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:57Z",
+      "observed_at": "2026-11-29T18:25:01Z",
       "observation_ids": [
         "gife-editais:success:200"
       ],
-      "content_hash": "sha256:c58ed8fd197cd66982604c601553eee5cd2fc93529d51df5bd59803d33947a18",
+      "content_hash": "sha256:5cebca549d87951e1858d8d2fa6e30eb7b91f728c22f2dfa690cc5acd14c16cc",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -286,16 +309,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:fundo-brasil-editais:2ab6254a2581e3d9",
+      "evidence_id": "evidence:fundo-brasil-editais:0e4740f4c40ed0b6",
       "evidence_type": "official_page",
       "source_name": "fundo-brasil-editais",
       "source_url": "https://www.fundobrasil.org.br/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:59Z",
+      "observed_at": "2026-11-29T18:25:03Z",
       "observation_ids": [
         "fundo-brasil-editais:success:200"
       ],
-      "content_hash": "sha256:026bcf2d0a450a7e73f2690a14aee10488d3784e1a17a5552ab6254a2581e3d9",
+      "content_hash": "sha256:94eb5be1443799f22abf00e76b7cec1cdf59309d6b793e720e4740f4c40ed0b6",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -309,16 +332,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:sos-mata-atlantica-editais:af75ae7723bc0214",
+      "evidence_id": "evidence:sos-mata-atlantica-editais:75a31abff5055b77",
       "evidence_type": "official_page",
       "source_name": "sos-mata-atlantica-editais",
       "source_url": "https://www.sosma.org.br/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:53:59Z",
+      "observed_at": "2026-11-29T18:25:04Z",
       "observation_ids": [
         "sos-mata-atlantica-editais:success:200"
       ],
-      "content_hash": "sha256:680fe942571075668d2c9a992c13624f043ea3e71c51de76af75ae7723bc0214",
+      "content_hash": "sha256:6059b838e2e021481192a5468dad19bcf6250a323d5388a075a31abff5055b77",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -337,7 +360,7 @@
       "source_name": "fapesp-oportunidades",
       "source_url": "https://fapesp.br/oportunidades/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:00Z",
+      "observed_at": "2026-11-29T18:25:05Z",
       "observation_ids": [
         "fapesp-oportunidades:success:200"
       ],
@@ -360,7 +383,7 @@
       "source_name": "faperj-editais",
       "source_url": "https://www.faperj.br/?id=28.5.7",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:04Z",
+      "observed_at": "2026-11-29T18:25:08Z",
       "observation_ids": [
         "faperj-editais:success:200"
       ],
@@ -383,7 +406,7 @@
       "source_name": "minc-cultbr-editais",
       "source_url": "https://culteditais.cultura.gov.br/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:35Z",
+      "observed_at": "2026-11-29T18:25:40Z",
       "observation_ids": [
         "minc-cultbr-editais:success:200"
       ],
@@ -401,16 +424,16 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:d11909086b7d0a02",
+      "evidence_id": "evidence:observatorio-3setor-editais:fdc493867b3b09dd",
       "evidence_type": "official_page",
       "source_name": "observatorio-3setor-editais",
       "source_url": "https://observatorio3setor.org.br/secoes_tematicas/editais/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:37Z",
+      "observed_at": "2026-11-29T18:25:42Z",
       "observation_ids": [
         "observatorio-3setor-editais:success:200"
       ],
-      "content_hash": "sha256:85144394de245e9a5c40e43732a09c51e5076c2b67ee1193d11909086b7d0a02",
+      "content_hash": "sha256:240ffb1758e3fdebeaf51f279d3145f4db4fdb7a78600711fdc493867b3b09dd",
       "supports_claims": [
         "page.candidate_links",
         "source.organization",
@@ -424,40 +447,17 @@
       "license_notes": "Reference URL only; review source terms before redistributing content."
     },
     {
-      "evidence_id": "evidence:ingesto-editais:f6cf18adf0fed665",
-      "evidence_type": "official_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/noticias-terceiro-setor-fevereiro-2026-editais-captacao/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:38Z",
-      "observation_ids": [
-        "ingesto-editais:success:200"
-      ],
-      "content_hash": "sha256:20b004e348069344b0f253688014d093697d170b9d7a76a3f6cf18adf0fed665",
-      "supports_claims": [
-        "page.candidate_links",
-        "source.organization",
-        "source.domain"
-      ],
-      "reliability": "observed_candidate",
-      "limitations": [
-        "Generic public collector observes candidate links; detail pages require a later source-specific pass."
-      ],
-      "access_notes": "Fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL only; review source terms before redistributing content."
-    },
-    {
-      "evidence_id": "evidence:finep-chamadas:detail:ee8490e6eca15ff6",
+      "evidence_id": "evidence:fapesb-editais:detail:bc397f45c9963c0c",
       "evidence_type": "official_detail_page",
-      "source_name": "finep-chamadas",
-      "source_url": "https://www.finep.gov.br/oportunidades#main-content",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/chamada-gcub-mob-no-20262027-programa-de-mobilidade-internacional-do-gcub-gcub-mob/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:24Z",
       "observation_ids": [
-        "finep-chamadas:success:200",
-        "finep-chamadas:detail:ee8490e6eca15ff6"
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:bc397f45c9963c0c"
       ],
-      "content_hash": "sha256:deccb1260c8a40536a7ec50e1150c37973bbc98552605a2dee8490e6eca15ff6",
+      "content_hash": "sha256:0081aabfae6ec5e45ce1d4df065b80bf42901b499f70353abc397f45c9963c0c",
       "supports_claims": [
         "title",
         "description",
@@ -475,17 +475,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:finep-chamadas:detail:fc4c197ee221ece9",
+      "evidence_id": "evidence:fapesb-editais:detail:e977edf5824bfe9c",
+      "evidence_type": "official_detail_page",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/diretrizes-especificas-da-fapesb-1a-chamada-da-parceria-de-materias-primas-para-a-transicao-verde-e-digital-ramp-2026-2027/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:24Z",
+      "observation_ids": [
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:e977edf5824bfe9c"
+      ],
+      "content_hash": "sha256:76a5927dee8b0e2342bed3d7b1cd84c5f18d6c5e1a044f91e977edf5824bfe9c",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:finep-chamadas:detail:459b8b5b6ac835af",
       "evidence_type": "official_detail_page",
       "source_name": "finep-chamadas",
       "source_url": "https://www.finep.gov.br/oportunidades",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:33Z",
       "observation_ids": [
         "finep-chamadas:success:200",
-        "finep-chamadas:detail:fc4c197ee221ece9"
+        "finep-chamadas:detail:459b8b5b6ac835af"
       ],
-      "content_hash": "sha256:d40c0c311b3f08cadd2b1a6f646d16287c46711128857084fc4c197ee221ece9",
+      "content_hash": "sha256:dddeadf6cee2a630f45f58815b6268d91e7fc49f0f822c1f459b8b5b6ac835af",
       "supports_claims": [
         "title",
         "description",
@@ -503,17 +531,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:cinea-life:detail:e806537906d6c59b",
+      "evidence_id": "evidence:finep-chamadas:detail:96fc50b403ff1df3",
       "evidence_type": "official_detail_page",
-      "source_name": "cinea-life",
-      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/climate-governance-and-information-0_en",
+      "source_name": "finep-chamadas",
+      "source_url": "https://www.finep.gov.br/oportunidades#main-content",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:33Z",
       "observation_ids": [
-        "cinea-life:success:200",
-        "cinea-life:detail:e806537906d6c59b"
+        "finep-chamadas:success:200",
+        "finep-chamadas:detail:96fc50b403ff1df3"
       ],
-      "content_hash": "sha256:77d8d6426669f24d12cbc01654e5909e4337c835b8dd4d6de806537906d6c59b",
+      "content_hash": "sha256:3a9e4cb014febbdca6579df0e5661f3378b11cbd818531a396fc50b403ff1df3",
       "supports_claims": [
         "title",
         "description",
@@ -531,17 +559,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:cinea-life:detail:79b2aa8e4fe1ebda",
+      "evidence_id": "evidence:fapesb-editais:detail:b21066ad2f6c5562",
       "evidence_type": "official_detail_page",
-      "source_name": "cinea-life",
-      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/standard-action-projects-saps-nature-and-biodiversity-nature-1_en",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/diretrizes-especificas-da-fapesb-chamada-para-submissao-de-propostas-do-programa-de-intercambio-de-pessoal-msca-se-em-coordenacao-com-o-horizonte-europa-2/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:24Z",
       "observation_ids": [
-        "cinea-life:success:200",
-        "cinea-life:detail:79b2aa8e4fe1ebda"
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:b21066ad2f6c5562"
       ],
-      "content_hash": "sha256:887e7cca5114948dc5b47d255475185cb05ee8a6090936be79b2aa8e4fe1ebda",
+      "content_hash": "sha256:b7eb8096e658df7fd1d9fae005df79aaf2890dde7f3aa282b21066ad2f6c5562",
       "supports_claims": [
         "title",
         "description",
@@ -559,17 +587,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:cinea-life:detail:f7b49d550c5da7a8",
+      "evidence_id": "evidence:fapesb-editais:detail:af3848a36c2ba38c",
       "evidence_type": "official_detail_page",
-      "source_name": "cinea-life",
-      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/multilevel-climate-and-energy-dialogue-deliver-governance-regulation-and-post-2030-energy-and_en",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/programa-de-bolsas/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:24Z",
       "observation_ids": [
-        "cinea-life:success:200",
-        "cinea-life:detail:f7b49d550c5da7a8"
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:af3848a36c2ba38c"
       ],
-      "content_hash": "sha256:c85deb7d8b7f6f819609f9ad13fd97086b7906a835129cb0f7b49d550c5da7a8",
+      "content_hash": "sha256:728c625bc467e12a4504b2ebb61a5196685d86214839d8cdaf3848a36c2ba38c",
       "supports_claims": [
         "title",
         "description",
@@ -592,7 +620,7 @@
       "source_name": "cinea-life",
       "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/projects-legislative-and-policy-priorities-fields-nature-biodiversity-and-circular-economy-quality_en",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:33Z",
       "observation_ids": [
         "cinea-life:success:200",
         "cinea-life:detail:9994ef540be01849"
@@ -615,17 +643,73 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:cinea-life:detail:e11904f7268c2e35",
+      "evidence_id": "evidence:cinea-life:detail:f7b49d550c5da7a8",
       "evidence_type": "official_detail_page",
       "source_name": "cinea-life",
-      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/climate-change-mitigation-0_en",
+      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/multilevel-climate-and-energy-dialogue-deliver-governance-regulation-and-post-2030-energy-and_en",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:34Z",
       "observation_ids": [
         "cinea-life:success:200",
-        "cinea-life:detail:e11904f7268c2e35"
+        "cinea-life:detail:f7b49d550c5da7a8"
       ],
-      "content_hash": "sha256:c6bc65ad2ceddf4d97c20c81a926d52a4b8f25f33e077f5fe11904f7268c2e35",
+      "content_hash": "sha256:c85deb7d8b7f6f819609f9ad13fd97086b7906a835129cb0f7b49d550c5da7a8",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fapesb-editais:detail:2d1c9241af96c69a",
+      "evidence_type": "official_detail_page",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/chamada-2026-programa-de-auxilio-para-doutorandos-com-bolsa-nacional-daad/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:24Z",
+      "observation_ids": [
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:2d1c9241af96c69a"
+      ],
+      "content_hash": "sha256:68c690a8258381ccf5f29520448d63ea5c1410c3fc2f7bcb2d1c9241af96c69a",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:cinea-life:detail:e806537906d6c59b",
+      "evidence_type": "official_detail_page",
+      "source_name": "cinea-life",
+      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/climate-governance-and-information-0_en",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:36Z",
+      "observation_ids": [
+        "cinea-life:success:200",
+        "cinea-life:detail:e806537906d6c59b"
+      ],
+      "content_hash": "sha256:77d8d6426669f24d12cbc01654e5909e4337c835b8dd4d6de806537906d6c59b",
       "supports_claims": [
         "title",
         "description",
@@ -648,7 +732,7 @@
       "source_name": "cinea-life",
       "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/climate-change-adaptation-0_en",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:35Z",
       "observation_ids": [
         "cinea-life:success:200",
         "cinea-life:detail:e319c3a99c5e14ad"
@@ -671,17 +755,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:funbio-chamadas:detail:19190bc93122ebaf",
+      "evidence_id": "evidence:fapesb-editais:detail:63524c8adb1204b1",
       "evidence_type": "official_detail_page",
-      "source_name": "funbio-chamadas",
-      "source_url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/chamada-confaperc-2026-call-research-opportunities-in-europe-for-active-phd-researchers-from-brazil/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:57Z",
+      "observed_at": "2026-11-29T18:26:24Z",
       "observation_ids": [
-        "funbio-chamadas:success:200",
-        "funbio-chamadas:detail:19190bc93122ebaf"
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:63524c8adb1204b1"
       ],
-      "content_hash": "sha256:e349cb59c4dd2fb007a9800fba9cf660da879e221c8bcd3f19190bc93122ebaf",
+      "content_hash": "sha256:8932c3fed818a4fbff6bea2db98f1c0c7345062da8f07fac63524c8adb1204b1",
       "supports_claims": [
         "title",
         "description",
@@ -699,17 +783,73 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:cinea-life:detail:nohash",
+      "evidence_id": "evidence:cinea-life:detail:e11904f7268c2e35",
+      "evidence_type": "official_detail_page",
+      "source_name": "cinea-life",
+      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/climate-change-mitigation-0_en",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:35Z",
+      "observation_ids": [
+        "cinea-life:success:200",
+        "cinea-life:detail:e11904f7268c2e35"
+      ],
+      "content_hash": "sha256:c6bc65ad2ceddf4d97c20c81a926d52a4b8f25f33e077f5fe11904f7268c2e35",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fapesb-editais:detail:746937208238df20",
+      "evidence_type": "official_detail_page",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/edital-de-selecao-publica-no-017-2026-subvencao-economica-a-pesquisadesenvolvimento-e-inovacao-pdi-solucoes-de-sistemas-inteligentes-para-a-administracao-estadual-rodada-2/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:24Z",
+      "observation_ids": [
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:746937208238df20"
+      ],
+      "content_hash": "sha256:c5a85c00dbe3c6eb072755fb7d422035aaee6aa4bf2bf780746937208238df20",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:cinea-life:detail:10f50aaaddcb16eb",
       "evidence_type": "official_detail_page",
       "source_name": "cinea-life",
       "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/standard-action-projects-saps-nature-and-biodiversity-governance-and-information-0_en",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:56Z",
+      "observed_at": "2026-11-29T18:26:36Z",
       "observation_ids": [
         "cinea-life:success:200",
-        "cinea-life:detail:failed"
+        "cinea-life:detail:10f50aaaddcb16eb"
       ],
-      "content_hash": null,
+      "content_hash": "sha256:588ee395070286c8f84bf58c7f1fee4456ff9be146b95a0610f50aaaddcb16eb",
       "supports_claims": [
         "title",
         "description",
@@ -719,25 +859,53 @@
         "status",
         "official_pdf_url"
       ],
-      "reliability": "detail_fetch_failed",
+      "reliability": "official_detail_observed",
       "limitations": [
-        "Detail fetch returned HTTP 429."
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
       ],
-      "access_notes": "Detail fetch status: failed; HTTP 429.",
+      "access_notes": "Detail fetch status: success; HTTP 200.",
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:funbio-chamadas:detail:0358a280a9b01683",
+      "evidence_id": "evidence:fapesb-editais:detail:0ee469f7672394d1",
+      "evidence_type": "official_detail_page",
+      "source_name": "fapesb-editais",
+      "source_url": "https://www.fapesb.ba.gov.br/edital-fapesbsectiiel-no-0042026-chamada-estrategica-fapesbsectiiel/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:24Z",
+      "observation_ids": [
+        "fapesb-editais:success:200",
+        "fapesb-editais:detail:0ee469f7672394d1"
+      ],
+      "content_hash": "sha256:6bad034e45dbd0213d6846ecd3303f0445c97158a27dc7cf0ee469f7672394d1",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:funbio-chamadas:detail:638f015ba3ee3838",
       "evidence_type": "official_detail_page",
       "source_name": "funbio-chamadas",
       "source_url": "https://chamadas.funbio.org.br/articulacao-institucional",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:57Z",
+      "observed_at": "2026-11-29T18:26:37Z",
       "observation_ids": [
         "funbio-chamadas:success:200",
-        "funbio-chamadas:detail:0358a280a9b01683"
+        "funbio-chamadas:detail:638f015ba3ee3838"
       ],
-      "content_hash": "sha256:6256d71a831afe6c7a7126cb3495b50a5ae11649977ec4fb0358a280a9b01683",
+      "content_hash": "sha256:af506e26a0e3850080623791b59a90a4534ac7fc678f6d3d638f015ba3ee3838",
       "supports_claims": [
         "title",
         "description",
@@ -755,17 +923,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:7201fcf780d5d7f6",
+      "evidence_id": "evidence:funbio-chamadas:detail:f65252edac0a7bef",
       "evidence_type": "official_detail_page",
-      "source_name": "fundo-casa-editais",
-      "source_url": "https://casa.org.br/fundo-casa-lanca-programa-para-apoiar-projetos-na-mata-atlantica/",
+      "source_name": "funbio-chamadas",
+      "source_url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:58Z",
+      "observed_at": "2026-11-29T18:26:37Z",
       "observation_ids": [
-        "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:7201fcf780d5d7f6"
+        "funbio-chamadas:success:200",
+        "funbio-chamadas:detail:f65252edac0a7bef"
       ],
-      "content_hash": "sha256:10da556f8732762ab05c666a66354d419b933bed6d57cd817201fcf780d5d7f6",
+      "content_hash": "sha256:109410ae771f2cf54dedfb22c2614f81aa3f94df0663fa48f65252edac0a7bef",
       "supports_claims": [
         "title",
         "description",
@@ -783,17 +951,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:f0d192809209ce30",
+      "evidence_id": "evidence:cinea-life:detail:79b2aa8e4fe1ebda",
       "evidence_type": "official_detail_page",
-      "source_name": "fundo-casa-editais",
-      "source_url": "https://casa.org.br/premio-de-fotografia-povos-conectados-com-a-terra/",
+      "source_name": "cinea-life",
+      "source_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/standard-action-projects-saps-nature-and-biodiversity-nature-1_en",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:58Z",
+      "observed_at": "2026-11-29T18:26:36Z",
       "observation_ids": [
-        "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:f0d192809209ce30"
+        "cinea-life:success:200",
+        "cinea-life:detail:79b2aa8e4fe1ebda"
       ],
-      "content_hash": "sha256:56dab9b426a7c66ec33928ed5c40a2dbe78a902a3e84a81bf0d192809209ce30",
+      "content_hash": "sha256:887e7cca5114948dc5b47d255475185cb05ee8a6090936be79b2aa8e4fe1ebda",
       "supports_claims": [
         "title",
         "description",
@@ -811,17 +979,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:605e25e831ac554e",
+      "evidence_id": "evidence:fundo-casa-editais:detail:16d76c84c46b7f86",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-casa-editais",
       "source_url": "https://casa.org.br/fundo-casa-socioambiental-lanca-chamada-para-apoios-estruturantes-a-brigadas-voluntarias-e-comunitarias/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:57Z",
+      "observed_at": "2026-11-29T18:26:38Z",
       "observation_ids": [
         "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:605e25e831ac554e"
+        "fundo-casa-editais:detail:16d76c84c46b7f86"
       ],
-      "content_hash": "sha256:eb7544beb25733a7864b210ec5226b032fcd613eeb517646605e25e831ac554e",
+      "content_hash": "sha256:4a54f1c2cc7a91cf1c1392389546a2bbcda2150195daa71e16d76c84c46b7f86",
       "supports_claims": [
         "title",
         "description",
@@ -839,17 +1007,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:052ebfd3320a523b",
+      "evidence_id": "evidence:fundo-casa-editais:detail:cd282ec93be034ee",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-casa-editais",
-      "source_url": "https://casa.org.br/mulheres-liderando-a-acao-climatica-fundo-casa-e-embaixada-da-franca-lancam-chamada-conjunta-como-parte-da-alianca-gagga/",
+      "source_url": "https://casa.org.br/fundo-casa-lanca-programa-para-apoiar-projetos-na-mata-atlantica/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:58Z",
+      "observed_at": "2026-11-29T18:26:38Z",
       "observation_ids": [
         "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:052ebfd3320a523b"
+        "fundo-casa-editais:detail:cd282ec93be034ee"
       ],
-      "content_hash": "sha256:c17c67a6875c25cd1f71901c8852fc929eb087c9423e35ed052ebfd3320a523b",
+      "content_hash": "sha256:9a25a9a2408c4eed7ac0b98a38e3d03369de82fde1f28dc1cd282ec93be034ee",
       "supports_claims": [
         "title",
         "description",
@@ -867,17 +1035,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:a28d30a3e5122fc8",
+      "evidence_id": "evidence:fundo-casa-editais:detail:2804a86c033a8604",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-casa-editais",
       "source_url": "https://casa.org.br/chamada-de-projetos-fortalecimento-comunitario-e-defesa-de-direitos-territoriais-no-matopiba/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:58Z",
+      "observed_at": "2026-11-29T18:26:38Z",
       "observation_ids": [
         "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:a28d30a3e5122fc8"
+        "fundo-casa-editais:detail:2804a86c033a8604"
       ],
-      "content_hash": "sha256:9303d29637f7ba0cba47326b4d90e0d4fb3b06824f9c3ceca28d30a3e5122fc8",
+      "content_hash": "sha256:ccaf85ddad8c67ef3d520e95588048b007f6a6fb7a17cb722804a86c033a8604",
       "supports_claims": [
         "title",
         "description",
@@ -895,101 +1063,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:b7e07cd399a2daf8",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundacao-boticario-editais",
-      "source_url": "https://fundacaogrupoboticario.org.br/edital-conexao-oceano-define-os-cinco-projetos-contemplados-com-bolsas-de-jornalismo/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:59Z",
-      "observation_ids": [
-        "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:b7e07cd399a2daf8"
-      ],
-      "content_hash": "sha256:2f1b42e1bf14c2d861576df3e99f61cb8750bd83963a0fcdb7e07cd399a2daf8",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:592238b496325ffe",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundacao-boticario-editais",
-      "source_url": "https://fundacaogrupoboticario.org.br/edital-oferece-bolsas-de-r-10-mil-para-reportagens-sobre-adaptacao-climatica-em-cidades-costeiras/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:59Z",
-      "observation_ids": [
-        "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:592238b496325ffe"
-      ],
-      "content_hash": "sha256:48faa1cc62b7e0d7c9b15400352ca53c5652a4a81309c389592238b496325ffe",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:4eccea065c16d450",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundacao-boticario-editais",
-      "source_url": "https://fundacaogrupoboticario.org.br/edital-conexao-oceano-prorroga-inscricoes-ate-29-de-abril/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:59Z",
-      "observation_ids": [
-        "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:4eccea065c16d450"
-      ],
-      "content_hash": "sha256:cb952adde5648bf4b85923519e806a58ad6a998dba1b422a4eccea065c16d450",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:cinea-life:detail:eec2088eb1685d1d",
+      "evidence_id": "evidence:cinea-life:detail:ec2cceadc68c5f18",
       "evidence_type": "official_detail_page",
       "source_name": "cinea-life",
       "source_url": "https://cinea.ec.europa.eu/programmes/life/life-calls-proposals-2024/2019-life-calls-proposals_en",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:56Z",
+      "observed_at": "2026-11-29T18:26:37Z",
       "observation_ids": [
         "cinea-life:success:200",
-        "cinea-life:detail:eec2088eb1685d1d"
+        "cinea-life:detail:ec2cceadc68c5f18"
       ],
-      "content_hash": "sha256:db89531554eeb2b861fce0065f44756faedc4958a3f93ae2eec2088eb1685d1d",
+      "content_hash": "sha256:be2f33a635b816b2b5574ea67f193a126ac809e139be54beec2cceadc68c5f18",
       "supports_claims": [
         "title",
         "description",
@@ -1007,17 +1091,101 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:3c23e9052cf8abc6",
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:8d90a8c7c967a6b5",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundacao-boticario-editais",
+      "source_url": "https://fundacaogrupoboticario.org.br/edital-conexao-oceano-define-os-cinco-projetos-contemplados-com-bolsas-de-jornalismo/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:39Z",
+      "observation_ids": [
+        "fundacao-boticario-editais:success:200",
+        "fundacao-boticario-editais:detail:8d90a8c7c967a6b5"
+      ],
+      "content_hash": "sha256:60eec521220ff705a430ae3326b91b1e306380f3558bf81e8d90a8c7c967a6b5",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:40eb4906da66ad45",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundacao-boticario-editais",
+      "source_url": "https://fundacaogrupoboticario.org.br/edital-conexao-oceano-prorroga-inscricoes-ate-29-de-abril/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:39Z",
+      "observation_ids": [
+        "fundacao-boticario-editais:success:200",
+        "fundacao-boticario-editais:detail:40eb4906da66ad45"
+      ],
+      "content_hash": "sha256:eb71b98ea40685a9c4598b39c43411fd16ca281f1efa7f6640eb4906da66ad45",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundo-casa-editais:detail:341d404bfa34358b",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundo-casa-editais",
+      "source_url": "https://casa.org.br/mulheres-liderando-a-acao-climatica-fundo-casa-e-embaixada-da-franca-lancam-chamada-conjunta-como-parte-da-alianca-gagga/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:38Z",
+      "observation_ids": [
+        "fundo-casa-editais:success:200",
+        "fundo-casa-editais:detail:341d404bfa34358b"
+      ],
+      "content_hash": "sha256:11dbc65797cef27e3c9a96a1e49f9558c7fbf1fceef5995e341d404bfa34358b",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundo-casa-editais:detail:bfd5ead160133b32",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-casa-editais",
       "source_url": "https://casa.org.br/chamada-de-projetos-fortalecimento-da-autonomia-de-organizacoes-comunitarias/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:58Z",
+      "observed_at": "2026-11-29T18:26:39Z",
       "observation_ids": [
         "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:3c23e9052cf8abc6"
+        "fundo-casa-editais:detail:bfd5ead160133b32"
       ],
-      "content_hash": "sha256:801dd94f6adaae43b28ed5f4f9a82249e74521172e81372c3c23e9052cf8abc6",
+      "content_hash": "sha256:c59eb1fd1d8bf1204112b94e6c03426e823e5157f0511ee2bfd5ead160133b32",
       "supports_claims": [
         "title",
         "description",
@@ -1035,17 +1203,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:c5f7b2e37dc54548",
+      "evidence_id": "evidence:fundo-casa-editais:detail:3fe6e998593de91c",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-casa-editais",
-      "source_url": "https://casa.org.br/fundo-casa-abre-duas-chamadas-de-projetos-com-foco-em-organizacoes-comunitarias-do-nordeste/",
+      "source_url": "https://casa.org.br/premio-de-fotografia-povos-conectados-com-a-terra/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:58Z",
+      "observed_at": "2026-11-29T18:26:38Z",
       "observation_ids": [
         "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:c5f7b2e37dc54548"
+        "fundo-casa-editais:detail:3fe6e998593de91c"
       ],
-      "content_hash": "sha256:c4d7ce9d7de4b8d6e3349f0f645c46875bb0dba34b7da580c5f7b2e37dc54548",
+      "content_hash": "sha256:2fe0e485da957b33ec98075eddf4b0177e6fe5348e31e6433fe6e998593de91c",
       "supports_claims": [
         "title",
         "description",
@@ -1063,17 +1231,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:271588d292677789",
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:1d82176fc64e7d93",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundacao-boticario-editais",
+      "source_url": "https://fundacaogrupoboticario.org.br/edital-oferece-bolsas-de-r-10-mil-para-reportagens-sobre-adaptacao-climatica-em-cidades-costeiras/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:40Z",
+      "observation_ids": [
+        "fundacao-boticario-editais:success:200",
+        "fundacao-boticario-editais:detail:1d82176fc64e7d93"
+      ],
+      "content_hash": "sha256:953c7cba8a14982f0bcc2b18622df6e7c02feffbfe0a94271d82176fc64e7d93",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:aeaa20e9fc63d6fa",
       "evidence_type": "official_detail_page",
       "source_name": "fundacao-boticario-editais",
       "source_url": "https://fundacaogrupoboticario.org.br/resultado-chamada-recuperacao-pos-incendios-cerrado-e-pantanal/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:00Z",
+      "observed_at": "2026-11-29T18:26:40Z",
       "observation_ids": [
         "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:271588d292677789"
+        "fundacao-boticario-editais:detail:aeaa20e9fc63d6fa"
       ],
-      "content_hash": "sha256:4dbf480adefd6fbac21a09bbcdb5451f76acf5813e1c159a271588d292677789",
+      "content_hash": "sha256:732d7b0fe41bb8910d20679707628a975cc155c917bcfa3faeaa20e9fc63d6fa",
       "supports_claims": [
         "title",
         "description",
@@ -1091,73 +1287,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-casa-editais:detail:b6808383bb01af7c",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundo-casa-editais",
-      "source_url": "https://casa.org.br/chamada-emergencial-divulga-cinco-brigadas-selecionadas-e-recebe-novas-propostas-ate-26-de-novembro/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:59Z",
-      "observation_ids": [
-        "fundo-casa-editais:success:200",
-        "fundo-casa-editais:detail:b6808383bb01af7c"
-      ],
-      "content_hash": "sha256:abb6ce503018a93b414140fbe6b5dd9aec3795b264178237b6808383bb01af7c",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:1cf7e37809a2116b",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundacao-boticario-editais",
-      "source_url": "https://fundacaogrupoboticario.org.br/teia-de-solucoes-destina-mais-de-r-11-milhoes-a-16-projetos-de-reconstrucao-e-resiliencia-climatica-no-rio-grande-do-sul/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:00Z",
-      "observation_ids": [
-        "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:1cf7e37809a2116b"
-      ],
-      "content_hash": "sha256:c0f34dae28a3c570ea9f429fa66a3f52a8be36f0bdc8ce311cf7e37809a2116b",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:612455f7b1befdb3",
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:be7bdf27f71f6bd5",
       "evidence_type": "official_detail_page",
       "source_name": "fundacao-boticario-editais",
       "source_url": "https://fundacaogrupoboticario.org.br/edital-conexao-oceano-tem-novo-selecionado-na-categoria-jornalismo/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:00Z",
+      "observed_at": "2026-11-29T18:26:40Z",
       "observation_ids": [
         "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:612455f7b1befdb3"
+        "fundacao-boticario-editais:detail:be7bdf27f71f6bd5"
       ],
-      "content_hash": "sha256:240917771664dabf835cdfead11b9faa45a104421affca96612455f7b1befdb3",
+      "content_hash": "sha256:c4c766d549e9b814d5139a430cb067491be4822745eb00aabe7bdf27f71f6bd5",
       "supports_claims": [
         "title",
         "description",
@@ -1175,17 +1315,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:870ff9095bffcccd",
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:08f1aed5ec49c024",
       "evidence_type": "official_detail_page",
       "source_name": "fundacao-boticario-editais",
-      "source_url": "https://fundacaogrupoboticario.org.br/sprint-prevencao-ao-fogo-no-cerrado/",
+      "source_url": "https://fundacaogrupoboticario.org.br/teia-de-solucoes-destina-mais-de-r-11-milhoes-a-16-projetos-de-reconstrucao-e-resiliencia-climatica-no-rio-grande-do-sul/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:59Z",
+      "observed_at": "2026-11-29T18:26:40Z",
       "observation_ids": [
         "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:870ff9095bffcccd"
+        "fundacao-boticario-editais:detail:08f1aed5ec49c024"
       ],
-      "content_hash": "sha256:da030a793b76a1b9ea78a02208e415c9dffa85cb3087baaa870ff9095bffcccd",
+      "content_hash": "sha256:f81a54a5431741e0295a6f81c8c072ae92a98f1b597c8d2508f1aed5ec49c024",
       "supports_claims": [
         "title",
         "description",
@@ -1203,17 +1343,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:detail:5ae3dc341d1ec30a",
+      "evidence_id": "evidence:fundo-casa-editais:detail:8f925569aa345304",
       "evidence_type": "official_detail_page",
-      "source_name": "bnb-fundeci",
-      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2023/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=4938142&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D4938142",
+      "source_name": "fundo-casa-editais",
+      "source_url": "https://casa.org.br/fundo-casa-abre-duas-chamadas-de-projetos-com-foco-em-organizacoes-comunitarias-do-nordeste/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:01Z",
+      "observed_at": "2026-11-29T18:26:39Z",
       "observation_ids": [
-        "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:5ae3dc341d1ec30a"
+        "fundo-casa-editais:success:200",
+        "fundo-casa-editais:detail:8f925569aa345304"
       ],
-      "content_hash": "sha256:5b2e9e7a7ca6f7ea1c92687a068fdc202ee8b4ebdb8004825ae3dc341d1ec30a",
+      "content_hash": "sha256:774951d7138986ce9399856c861373a4e09f018d8a3a66678f925569aa345304",
       "supports_claims": [
         "title",
         "description",
@@ -1231,17 +1371,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:detail:1947c76bc8fc1cda",
+      "evidence_id": "evidence:fundo-casa-editais:detail:f17e7c306a8cf171",
       "evidence_type": "official_detail_page",
-      "source_name": "bnb-fundeci",
-      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundo-sustentabilidade-01-2025-recupera%25C3%25A7%25C3%25A3o-ambiental-e-uso-sustent%25C3%25A1vel-do-bioma-caatinga/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=8139179&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D8139179",
+      "source_name": "fundo-casa-editais",
+      "source_url": "https://casa.org.br/chamada-emergencial-divulga-cinco-brigadas-selecionadas-e-recebe-novas-propostas-ate-26-de-novembro/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:00Z",
+      "observed_at": "2026-11-29T18:26:39Z",
       "observation_ids": [
-        "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:1947c76bc8fc1cda"
+        "fundo-casa-editais:success:200",
+        "fundo-casa-editais:detail:f17e7c306a8cf171"
       ],
-      "content_hash": "sha256:5e53fc2412d1268e015da1ba3cd67e425c65650a45431b861947c76bc8fc1cda",
+      "content_hash": "sha256:34e71343f33e45315c04e201bb9388e3b382bb4c8e4f8c9bf17e7c306a8cf171",
       "supports_claims": [
         "title",
         "description",
@@ -1259,45 +1399,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:detail:34b7db2e30ba9e3f",
-      "evidence_type": "official_detail_page",
-      "source_name": "bnb-fundeci",
-      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2024-desenvolvimento-territorial-sustent%25C3%25A1vel-e-regenerativo-pdid/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=6649585&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D6649585",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:00Z",
-      "observation_ids": [
-        "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:34b7db2e30ba9e3f"
-      ],
-      "content_hash": "sha256:df895452130a3a3042013e29b5d595f19d63ba7234d1609534b7db2e30ba9e3f",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:bnb-fundeci:detail:1dd100ed44f2e077",
+      "evidence_id": "evidence:bnb-fundeci:detail:9b5984eaf486402a",
       "evidence_type": "official_detail_page",
       "source_name": "bnb-fundeci",
       "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2025-gest%25C3%25A3o-de-res%25C3%25ADduos-s%25C3%25B3lidos-3/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=8979402&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D8979402",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:00Z",
+      "observed_at": "2026-11-29T18:26:40Z",
       "observation_ids": [
         "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:1dd100ed44f2e077"
+        "bnb-fundeci:detail:9b5984eaf486402a"
       ],
-      "content_hash": "sha256:5beb7303f45dd03c4bff49e873f6e86041dba79b0d9888521dd100ed44f2e077",
+      "content_hash": "sha256:fb0ef91944cdd08489d4a7b6f96625e5725a74b3d9ccd5e89b5984eaf486402a",
       "supports_claims": [
         "title",
         "description",
@@ -1315,17 +1427,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:detail:681f4e2348951fa8",
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:c9331337c7ac61c0",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundacao-boticario-editais",
+      "source_url": "https://fundacaogrupoboticario.org.br/sprint-prevencao-ao-fogo-no-cerrado/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:40Z",
+      "observation_ids": [
+        "fundacao-boticario-editais:success:200",
+        "fundacao-boticario-editais:detail:c9331337c7ac61c0"
+      ],
+      "content_hash": "sha256:cab81b9ad6e2fa18b3f523f971c0948d163acd91854dda48c9331337c7ac61c0",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:bnb-fundeci:detail:2d08c013197a3b07",
       "evidence_type": "official_detail_page",
       "source_name": "bnb-fundeci",
-      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-02-2022-1/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=3186616&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D3186616",
+      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundo-sustentabilidade-01-2025-recupera%25C3%25A7%25C3%25A3o-ambiental-e-uso-sustent%25C3%25A1vel-do-bioma-caatinga/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=8139179&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D8139179",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:01Z",
+      "observed_at": "2026-11-29T18:26:41Z",
       "observation_ids": [
         "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:681f4e2348951fa8"
+        "bnb-fundeci:detail:2d08c013197a3b07"
       ],
-      "content_hash": "sha256:b3583052a389f0b31333c6a392950a3bed110fb5a0294393681f4e2348951fa8",
+      "content_hash": "sha256:bc118d0c80b67bc1d2d41abb80373b90b6491c7850341fee2d08c013197a3b07",
       "supports_claims": [
         "title",
         "description",
@@ -1343,17 +1483,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:detail:af7d2b49c6952af8",
+      "evidence_id": "evidence:bnb-fundeci:detail:0d621a21e800e56b",
+      "evidence_type": "official_detail_page",
+      "source_name": "bnb-fundeci",
+      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2024-desenvolvimento-territorial-sustent%25C3%25A1vel-e-regenerativo-pdid/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=6649585&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D6649585",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:41Z",
+      "observation_ids": [
+        "bnb-fundeci:success:200",
+        "bnb-fundeci:detail:0d621a21e800e56b"
+      ],
+      "content_hash": "sha256:e440900aa28706ae81ddb0753e2da12d857d37f21972af9c0d621a21e800e56b",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:bnb-fundeci:detail:5a6a5a21b6354cec",
       "evidence_type": "official_detail_page",
       "source_name": "bnb-fundeci",
       "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2022/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=2019715&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D2019715",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:01Z",
+      "observed_at": "2026-11-29T18:26:41Z",
       "observation_ids": [
         "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:af7d2b49c6952af8"
+        "bnb-fundeci:detail:5a6a5a21b6354cec"
       ],
-      "content_hash": "sha256:1f2595e11068fcee5fc3f772c845317145fab261e72a8458af7d2b49c6952af8",
+      "content_hash": "sha256:35c36709abe311813f51330865c1f7bff9fcb96ce510a4f85a6a5a21b6354cec",
       "supports_claims": [
         "title",
         "description",
@@ -1371,17 +1539,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundacao-boticario-editais:detail:ba745342e2b99455",
+      "evidence_id": "evidence:bnb-fundeci:detail:b4075d00f8c5dcfe",
       "evidence_type": "official_detail_page",
-      "source_name": "fundacao-boticario-editais",
-      "source_url": "https://fundacaogrupoboticario.org.br/chamada-para-acoes-urgentes-destina-ate-r-600-mil-para-resgate-e-reabilitacao-de-fauna-e-reestruturacao-pos-incendios-no-cerrado-e-pantanal/",
+      "source_name": "bnb-fundeci",
+      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-02-2022-1/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=3186616&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D3186616",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:00Z",
+      "observed_at": "2026-11-29T18:26:41Z",
       "observation_ids": [
-        "fundacao-boticario-editais:success:200",
-        "fundacao-boticario-editais:detail:ba745342e2b99455"
+        "bnb-fundeci:success:200",
+        "bnb-fundeci:detail:b4075d00f8c5dcfe"
       ],
-      "content_hash": "sha256:d68ae1dcd042318aa1011c295f1bca3c4929d41f25990ccfba745342e2b99455",
+      "content_hash": "sha256:bb1cd386c87075c2ca2ee1234748074cd97996df9dc224edb4075d00f8c5dcfe",
       "supports_claims": [
         "title",
         "description",
@@ -1399,17 +1567,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:detail:0317e0ec8d74fed6",
+      "evidence_id": "evidence:bnb-fundeci:detail:f8fb954160644f11",
+      "evidence_type": "official_detail_page",
+      "source_name": "bnb-fundeci",
+      "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2023/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=4938142&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D4938142",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:41Z",
+      "observation_ids": [
+        "bnb-fundeci:success:200",
+        "bnb-fundeci:detail:f8fb954160644f11"
+      ],
+      "content_hash": "sha256:9271acfd96704017e17e3a12e53b22c81b33f18e4d5c06eef8fb954160644f11",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:bnb-fundeci:detail:f74960e59d11393c",
       "evidence_type": "official_detail_page",
       "source_name": "bnb-fundeci",
       "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-02-2021/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=938015&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D938015",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:02Z",
+      "observed_at": "2026-11-29T18:26:42Z",
       "observation_ids": [
         "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:0317e0ec8d74fed6"
+        "bnb-fundeci:detail:f74960e59d11393c"
       ],
-      "content_hash": "sha256:e1485caaf15b2dc7289b57ce5474b61657a1a5a5780a634b0317e0ec8d74fed6",
+      "content_hash": "sha256:8f0a568501931669cfbf26d85aa5b5bfbb63b41670334692f74960e59d11393c",
       "supports_claims": [
         "title",
         "description",
@@ -1427,17 +1623,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:bnb-fundeci:detail:16371c589a452738",
+      "evidence_id": "evidence:fundacao-boticario-editais:detail:8e6064507d6fa0b9",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundacao-boticario-editais",
+      "source_url": "https://fundacaogrupoboticario.org.br/chamada-para-acoes-urgentes-destina-ate-r-600-mil-para-resgate-e-reabilitacao-de-fauna-e-reestruturacao-pos-incendios-no-cerrado-e-pantanal/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:40Z",
+      "observation_ids": [
+        "fundacao-boticario-editais:success:200",
+        "fundacao-boticario-editais:detail:8e6064507d6fa0b9"
+      ],
+      "content_hash": "sha256:5930986082fed53f9b06d5962e23ef108696c6f1a0517dd58e6064507d6fa0b9",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:bnb-fundeci:detail:0719eaa7cf773f10",
       "evidence_type": "official_detail_page",
       "source_name": "bnb-fundeci",
       "source_url": "https://bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2021/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=445884&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fbnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D445884",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:02Z",
+      "observed_at": "2026-11-29T18:26:42Z",
       "observation_ids": [
         "bnb-fundeci:success:200",
-        "bnb-fundeci:detail:16371c589a452738"
+        "bnb-fundeci:detail:0719eaa7cf773f10"
       ],
-      "content_hash": "sha256:601ab213c7f899edcdad6752312d5c338bcf5da1a993298716371c589a452738",
+      "content_hash": "sha256:13c35f299c6fd84a22c44fd4e646c74245c94839946f968f0719eaa7cf773f10",
       "supports_claims": [
         "title",
         "description",
@@ -1460,7 +1684,7 @@
       "source_name": "embratur-editais",
       "source_url": "https://embratur.com.br/arquivo/2026-02/Edital-de-Chamamento-Publico-03-2026.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:03Z",
+      "observed_at": "2026-11-29T18:26:43Z",
       "observation_ids": [
         "embratur-editais:success:200",
         "embratur-editais:detail:8e7ba2570bafbba6"
@@ -1483,17 +1707,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capta-editais:detail:eba90867dc7a8b3a",
+      "evidence_id": "evidence:capta-editais:detail:ea49b261ca6491d0",
       "evidence_type": "official_detail_page",
       "source_name": "capta-editais",
       "source_url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:04Z",
+      "observed_at": "2026-11-29T18:26:45Z",
       "observation_ids": [
         "capta-editais:success:200",
-        "capta-editais:detail:eba90867dc7a8b3a"
+        "capta-editais:detail:ea49b261ca6491d0"
       ],
-      "content_hash": "sha256:60a1cc1192367cdbde8be1e9f3b73e495c83eba094890a0deba90867dc7a8b3a",
+      "content_hash": "sha256:58a98776f73caab4885a87c6cdac99c9b955299abbf0a042ea49b261ca6491d0",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:capta-editais:detail:70999ab647f10fe7",
+      "evidence_type": "official_detail_page",
+      "source_name": "capta-editais",
+      "source_url": "https://www.impactarte.org.br/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:47Z",
+      "observation_ids": [
+        "capta-editais:success:200",
+        "capta-editais:detail:70999ab647f10fe7"
+      ],
+      "content_hash": "sha256:207765098f36d823614761472a3a42180c70e280e873c5a370999ab647f10fe7",
       "supports_claims": [
         "title",
         "description",
@@ -1516,7 +1768,7 @@
       "source_name": "embratur-editais",
       "source_url": "https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:02Z",
+      "observed_at": "2026-11-29T18:26:43Z",
       "observation_ids": [
         "embratur-editais:success:200",
         "embratur-editais:detail:66ad14bf9b3ecc7a"
@@ -1539,40 +1791,12 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capta-editais:detail:5cbde2270ec2e258",
-      "evidence_type": "official_detail_page",
-      "source_name": "capta-editais",
-      "source_url": "https://www.impactarte.org.br/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:05Z",
-      "observation_ids": [
-        "capta-editais:success:200",
-        "capta-editais:detail:5cbde2270ec2e258"
-      ],
-      "content_hash": "sha256:7c90727e43363925836b93aaaf98392d9a9caddcc71a36f25cbde2270ec2e258",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
       "evidence_id": "evidence:embratur-editais:detail:5115d388babe2df8",
       "evidence_type": "official_detail_page",
       "source_name": "embratur-editais",
       "source_url": "https://embratur.com.br/arquivo/2026-03/Edital-de-Chamamento-Publico-04-2026.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:03Z",
+      "observed_at": "2026-11-29T18:26:43Z",
       "observation_ids": [
         "embratur-editais:success:200",
         "embratur-editais:detail:5115d388babe2df8"
@@ -1595,40 +1819,12 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:embratur-editais:detail:775494d175bac9c8",
-      "evidence_type": "official_detail_page",
-      "source_name": "embratur-editais",
-      "source_url": "https://embratur.com.br/arquivo/2025-12/SEI_EMBRATUR-1293936-Edital.pdf",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:04Z",
-      "observation_ids": [
-        "embratur-editais:success:200",
-        "embratur-editais:detail:775494d175bac9c8"
-      ],
-      "content_hash": "sha256:f81fa8fa12674121d43f810c990a4ee154e29543ed2b4eb8775494d175bac9c8",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Official PDF was fetched directly and claims were extracted without republishing the complete document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
       "evidence_id": "evidence:embratur-editais:detail:1770fac9baaeb93e",
       "evidence_type": "official_detail_page",
       "source_name": "embratur-editais",
       "source_url": "https://embratur.com.br/arquivo/2026-07/SEI_1427400_Edital_06.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:02Z",
+      "observed_at": "2026-11-29T18:26:43Z",
       "observation_ids": [
         "embratur-editais:success:200",
         "embratur-editais:detail:1770fac9baaeb93e"
@@ -1651,12 +1847,40 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
+      "evidence_id": "evidence:embratur-editais:detail:775494d175bac9c8",
+      "evidence_type": "official_detail_page",
+      "source_name": "embratur-editais",
+      "source_url": "https://embratur.com.br/arquivo/2025-12/SEI_EMBRATUR-1293936-Edital.pdf",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:44Z",
+      "observation_ids": [
+        "embratur-editais:success:200",
+        "embratur-editais:detail:775494d175bac9c8"
+      ],
+      "content_hash": "sha256:f81fa8fa12674121d43f810c990a4ee154e29543ed2b4eb8775494d175bac9c8",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Official PDF was fetched directly and claims were extracted without republishing the complete document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
       "evidence_id": "evidence:embratur-editais:detail:48e2559c2287c10f",
       "evidence_type": "official_detail_page",
       "source_name": "embratur-editais",
       "source_url": "https://embratur.com.br/arquivo/2025-12/SEI_EMBRATUR-1293794-Edital.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:03Z",
+      "observed_at": "2026-11-29T18:26:44Z",
       "observation_ids": [
         "embratur-editais:success:200",
         "embratur-editais:detail:48e2559c2287c10f"
@@ -1679,12 +1903,68 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
+      "evidence_id": "evidence:capta-editais:detail:73fe5c1d010c034b",
+      "evidence_type": "official_detail_page",
+      "source_name": "capta-editais",
+      "source_url": "https://www.nossacidade.net/pt",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:51Z",
+      "observation_ids": [
+        "capta-editais:success:200",
+        "capta-editais:detail:73fe5c1d010c034b"
+      ],
+      "content_hash": "sha256:dfae8d140850710f7ab3ad55438c473329edb6a9801a470173fe5c1d010c034b",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:prosas-editais:detail:85b45e58af21c19e",
+      "evidence_type": "official_detail_page",
+      "source_name": "prosas-editais",
+      "source_url": "https://somos.globo.com/movimento-led/premio-led/noticia/inscricoes-abertas-para-o-premio-led-globo-2027.ghtml",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:44Z",
+      "observation_ids": [
+        "prosas-editais:success:200",
+        "prosas-editais:detail:85b45e58af21c19e"
+      ],
+      "content_hash": "sha256:803504fe96692f74478ff44511230d8254d0c4d520f87a1085b45e58af21c19e",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
       "evidence_id": "evidence:capta-editais:detail:nohash",
       "evidence_type": "official_detail_page",
       "source_name": "capta-editais",
       "source_url": "https://sistemas.tjes.jus.br/ediario/index.php/component/ediario/?view=content&id=1830975",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:09Z",
+      "observed_at": "2026-11-29T18:26:52Z",
       "observation_ids": [
         "capta-editais:success:200",
         "capta-editais:detail:failed"
@@ -1707,73 +1987,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:prosas-editais:detail:9fb2de7ee7ed171b",
-      "evidence_type": "official_detail_page",
-      "source_name": "prosas-editais",
-      "source_url": "https://somos.globo.com/movimento-led/premio-led/noticia/inscricoes-abertas-para-o-premio-led-globo-2027.ghtml",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:04Z",
-      "observation_ids": [
-        "prosas-editais:success:200",
-        "prosas-editais:detail:9fb2de7ee7ed171b"
-      ],
-      "content_hash": "sha256:c5265c092d3aca3a28a6568811215820f53265ed3ae3cddb9fb2de7ee7ed171b",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:capta-editais:detail:2f4f08513279833d",
-      "evidence_type": "official_detail_page",
-      "source_name": "capta-editais",
-      "source_url": "https://www.nossacidade.net/pt",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:09Z",
-      "observation_ids": [
-        "capta-editais:success:200",
-        "capta-editais:detail:2f4f08513279833d"
-      ],
-      "content_hash": "sha256:a62aab44203a75b0e83f56f1d7eda4bb41ea9a45ffaf49662f4f08513279833d",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:capta-editais:detail:352edf9641f15ea9",
+      "evidence_id": "evidence:capta-editais:detail:219035e59df81a8d",
       "evidence_type": "official_detail_page",
       "source_name": "capta-editais",
       "source_url": "https://www.florestamaisamazonia.org.br/editais/edital-de-psa-para-conservacao-da-vegetacao-nativa-em-territorios-coletivos/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:06Z",
+      "observed_at": "2026-11-29T18:26:50Z",
       "observation_ids": [
         "capta-editais:success:200",
-        "capta-editais:detail:352edf9641f15ea9"
+        "capta-editais:detail:219035e59df81a8d"
       ],
-      "content_hash": "sha256:5f9d584b0ba51fcc159bfb3eeb254cef8c62be0fd47233a5352edf9641f15ea9",
+      "content_hash": "sha256:7565601b98edec9754017a42e7b08af7ae8588a7bc3812a1219035e59df81a8d",
       "supports_claims": [
         "title",
         "description",
@@ -1791,45 +2015,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:f8eafba25aa9ef9c",
-      "evidence_type": "official_detail_page",
-      "source_name": "capitaai-meio-ambiente",
-      "source_url": "https://capitaai.com.br/captacao/prospera-amazonia-bndes-ministerio-meio-ambiente-mudanca-clima-20q7zq",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:10Z",
-      "observation_ids": [
-        "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:f8eafba25aa9ef9c"
-      ],
-      "content_hash": "sha256:5d6b81a917bae45e06fd590271b3d29c4ff7e29a91663836f8eafba25aa9ef9c",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:771806f1fd81ca30",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:f497b698f2899968",
       "evidence_type": "official_detail_page",
       "source_name": "capitaai-meio-ambiente",
       "source_url": "https://capitaai.com.br/captacao/floresta-viva-aguas-sao-francisco-bndes-dgztj1",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:11Z",
+      "observed_at": "2026-11-29T18:26:52Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:771806f1fd81ca30"
+        "capitaai-meio-ambiente:detail:f497b698f2899968"
       ],
-      "content_hash": "sha256:55604845a94cb46e27a9f9e812d236c5300cfcc7c2a7f3e1771806f1fd81ca30",
+      "content_hash": "sha256:c54bea7a261ef860f8f034194cc5755cafd1672bb1223dc4f497b698f2899968",
       "supports_claims": [
         "title",
         "description",
@@ -1847,45 +2043,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capta-editais:detail:404aea1c41857396",
-      "evidence_type": "official_detail_page",
-      "source_name": "capta-editais",
-      "source_url": "https://simbi.social",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:08Z",
-      "observation_ids": [
-        "capta-editais:success:200",
-        "capta-editais:detail:404aea1c41857396"
-      ],
-      "content_hash": "sha256:e2c132d1676629b91b6a0115fff90a5e928b4a7d0b6f21ea404aea1c41857396",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:8c709e022ebb22a6",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:7ea109146a771c6e",
       "evidence_type": "official_detail_page",
       "source_name": "capitaai-meio-ambiente",
-      "source_url": "https://capitaai.com.br/captacao/diretrizes-fapes-chamada-transnacional-conjunta-confap-forest-2026-x2heze",
+      "source_url": "https://capitaai.com.br/captacao/prospera-amazonia-bndes-ministerio-meio-ambiente-mudanca-clima-20q7zq",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:11Z",
+      "observed_at": "2026-11-29T18:26:52Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:8c709e022ebb22a6"
+        "capitaai-meio-ambiente:detail:7ea109146a771c6e"
       ],
-      "content_hash": "sha256:a93176161b3e5de5e0134ad0b5863c3c213efb53e2e4569d8c709e022ebb22a6",
+      "content_hash": "sha256:2ecee1de8e31bf12529d41d3a73609477769858cda7710b27ea109146a771c6e",
       "supports_claims": [
         "title",
         "description",
@@ -1903,17 +2071,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:f23718a2047f252b",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:83bedde3128ea7ea",
       "evidence_type": "official_detail_page",
       "source_name": "capitaai-meio-ambiente",
       "source_url": "https://capitaai.com.br/captacao/edital-042026-floresta-viva-aguas-sao-francisco-funbio-x5i4wf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:11Z",
+      "observed_at": "2026-11-29T18:26:52Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:f23718a2047f252b"
+        "capitaai-meio-ambiente:detail:83bedde3128ea7ea"
       ],
-      "content_hash": "sha256:58e802d9d11daf8fb14fe20887da1cfe932227fc73ea790cf23718a2047f252b",
+      "content_hash": "sha256:93a7221521bab53d557a6698c229ea084c930c3cc53bb13c83bedde3128ea7ea",
       "supports_claims": [
         "title",
         "description",
@@ -1931,17 +2099,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capta-editais:detail:ed80b4e18ad32838",
+      "evidence_id": "evidence:capta-editais:detail:4940b274cd2eda76",
+      "evidence_type": "official_detail_page",
+      "source_name": "capta-editais",
+      "source_url": "https://simbi.social",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:50Z",
+      "observation_ids": [
+        "capta-editais:success:200",
+        "capta-editais:detail:4940b274cd2eda76"
+      ],
+      "content_hash": "sha256:bd9fe3a3e79f6e08ce0a7ae12d2c817f5741cacf8fa73a654940b274cd2eda76",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:capta-editais:detail:b0574ddabdf31a90",
       "evidence_type": "official_detail_page",
       "source_name": "capta-editais",
       "source_url": "https://www.acelen.com.br/incentiva",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:10Z",
+      "observed_at": "2026-11-29T18:26:52Z",
       "observation_ids": [
         "capta-editais:success:200",
-        "capta-editais:detail:ed80b4e18ad32838"
+        "capta-editais:detail:b0574ddabdf31a90"
       ],
-      "content_hash": "sha256:fa6b27fd3ace5650d6557697bfd4dc8f579353450496a1afed80b4e18ad32838",
+      "content_hash": "sha256:382b8e09382dfb2f82053ee92d7f466dbb53640214d0484cb0574ddabdf31a90",
       "supports_claims": [
         "title",
         "description",
@@ -1959,17 +2155,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:61725577e5e5483a",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:a6d700ec59855314",
       "evidence_type": "official_detail_page",
       "source_name": "capitaai-meio-ambiente",
       "source_url": "https://capitaai.com.br/captacao/fapeam-resolucao-0382026-chamada-forest-2026-trajetorias-florestas-7ftw5g",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:12Z",
+      "observed_at": "2026-11-29T18:26:53Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:61725577e5e5483a"
+        "capitaai-meio-ambiente:detail:a6d700ec59855314"
       ],
-      "content_hash": "sha256:8777c284d6fba62504001aa144d24380a4ce9466df3c278d61725577e5e5483a",
+      "content_hash": "sha256:59a4ac37ec7731171c1e9a3c2ca11eb865cbdeb93e88fa7da6d700ec59855314",
       "supports_claims": [
         "title",
         "description",
@@ -1987,17 +2183,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:92b3a0cb6dbda0a5",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:2a852119ab78425c",
       "evidence_type": "official_detail_page",
       "source_name": "capitaai-meio-ambiente",
-      "source_url": "https://capitaai.com.br/captacao/diretrizes-fundacao-araucaria-chamada-transnacional-conjunta-confap-fo-of4nog",
+      "source_url": "https://capitaai.com.br/captacao/diretrizes-fapes-chamada-transnacional-conjunta-confap-forest-2026-x2heze",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:11Z",
+      "observed_at": "2026-11-29T18:26:53Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:92b3a0cb6dbda0a5"
+        "capitaai-meio-ambiente:detail:2a852119ab78425c"
       ],
-      "content_hash": "sha256:b004a3d1cb5fc4ebd946966a83af96cb9a79c73d3f1da06092b3a0cb6dbda0a5",
+      "content_hash": "sha256:af1b33c36525af4d00f1f0b2c4a328de6ca408c34cc1dab92a852119ab78425c",
       "supports_claims": [
         "title",
         "description",
@@ -2015,17 +2211,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:7528db9a9bf42966",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:5767290bd758c3c5",
       "evidence_type": "official_detail_page",
       "source_name": "capitaai-meio-ambiente",
       "source_url": "https://capitaai.com.br/captacao/chamada-projetos-112026-articulacao-institucional-funbio-zaq289",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:12Z",
+      "observed_at": "2026-11-29T18:26:53Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:7528db9a9bf42966"
+        "capitaai-meio-ambiente:detail:5767290bd758c3c5"
       ],
-      "content_hash": "sha256:e5587906588797fdb6519dfa2fc4583f52414147b94efe207528db9a9bf42966",
+      "content_hash": "sha256:f6751398214911c7a72f826d7dd2a1da1ce8a39b3445b0ed5767290bd758c3c5",
       "supports_claims": [
         "title",
         "description",
@@ -2043,45 +2239,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:gife-editais:detail:33b41cc006fe0cb9",
-      "evidence_type": "official_detail_page",
-      "source_name": "gife-editais",
-      "source_url": "https://gife.org.br/projetos/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:12Z",
-      "observation_ids": [
-        "gife-editais:success:200",
-        "gife-editais:detail:33b41cc006fe0cb9"
-      ],
-      "content_hash": "sha256:afc95b1616298817f40a8d15c2e01b73e2b06c45de9161fb33b41cc006fe0cb9",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:f95147018a8b4b49",
+      "evidence_id": "evidence:fundo-brasil-editais:detail:a60e658291bfd0e4",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-brasil-editais",
       "source_url": "https://www.fundobrasil.org.br/nosso-trabalho/apoio-a-sociedade-civil/programas-encerrados/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:13Z",
+      "observed_at": "2026-11-29T18:26:54Z",
       "observation_ids": [
         "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:f95147018a8b4b49"
+        "fundo-brasil-editais:detail:a60e658291bfd0e4"
       ],
-      "content_hash": "sha256:e4d533a2b98d88bf86d7d547f54e3392f7853bc03004cd84f95147018a8b4b49",
+      "content_hash": "sha256:fc4d33e851796da16265332f45d9f2cac5e8cc309f4cc116a60e658291bfd0e4",
       "supports_claims": [
         "title",
         "description",
@@ -2099,17 +2267,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:959acb034e8e6690",
+      "evidence_id": "evidence:fundo-brasil-editais:detail:e920d21076f1265d",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-brasil-editais",
       "source_url": "https://www.fundobrasil.org.br/edital/2021-seguir-com-direitos/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:13Z",
+      "observed_at": "2026-11-29T18:26:54Z",
       "observation_ids": [
         "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:959acb034e8e6690"
+        "fundo-brasil-editais:detail:e920d21076f1265d"
       ],
-      "content_hash": "sha256:3c78bb0ec94a58c64e7ed1230ff4b927aa3b7d2945722b1b959acb034e8e6690",
+      "content_hash": "sha256:482aa91c5405a008e79f7fcbeca16c1f6baf181e8a90b7f4e920d21076f1265d",
       "supports_claims": [
         "title",
         "description",
@@ -2127,17 +2295,185 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:a3856f8ff10e7d78",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:f5c10e0fefa8c218",
+      "evidence_type": "official_detail_page",
+      "source_name": "capitaai-meio-ambiente",
+      "source_url": "https://capitaai.com.br/captacao/diretrizes-fundacao-araucaria-chamada-transnacional-conjunta-confap-fo-of4nog",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:53Z",
+      "observation_ids": [
+        "capitaai-meio-ambiente:success:200",
+        "capitaai-meio-ambiente:detail:f5c10e0fefa8c218"
+      ],
+      "content_hash": "sha256:84d65cc4fdfce413bc3ca6bf7bcf05937bd25b0d2c957607f5c10e0fefa8c218",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:gife-editais:detail:2f0b936ec07de325",
+      "evidence_type": "official_detail_page",
+      "source_name": "gife-editais",
+      "source_url": "https://gife.org.br/projetos/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:54Z",
+      "observation_ids": [
+        "gife-editais:success:200",
+        "gife-editais:detail:2f0b936ec07de325"
+      ],
+      "content_hash": "sha256:5add1b64ef4263ea284328e11ae84710a38ad7a71c8c0e8b2f0b936ec07de325",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundo-brasil-editais:detail:612fc07267e48826",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-brasil-editais",
       "source_url": "https://www.fundobrasil.org.br/edital/direitos-humanos-e-justica-criminal-combatendo-o-encarceramento-em-massa-no-brasil/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:14Z",
+      "observed_at": "2026-11-29T18:26:55Z",
       "observation_ids": [
         "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:a3856f8ff10e7d78"
+        "fundo-brasil-editais:detail:612fc07267e48826"
       ],
-      "content_hash": "sha256:c102428b64f805396d6cd9746fd5339bfa8b1d30cc62a122a3856f8ff10e7d78",
+      "content_hash": "sha256:cdd24849431a2762e83f925f52634a972bd99af695650bb9612fc07267e48826",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundo-brasil-editais:detail:2a260556902c6be0",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundo-brasil-editais",
+      "source_url": "https://www.fundobrasil.org.br/edital/edital-comunidades-tradicionais-lutando-por-justica-climatica/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:54Z",
+      "observation_ids": [
+        "fundo-brasil-editais:success:200",
+        "fundo-brasil-editais:detail:2a260556902c6be0"
+      ],
+      "content_hash": "sha256:c249e885be0b2396d845954eb0e24e29235686fcd69c9b342a260556902c6be0",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundo-brasil-editais:detail:f47489854408f0ee",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundo-brasil-editais",
+      "source_url": "https://www.fundobrasil.org.br/edital/democracia-e-direitos-construindo-o-futuro-com-justica-e-igualdade/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:54Z",
+      "observation_ids": [
+        "fundo-brasil-editais:success:200",
+        "fundo-brasil-editais:detail:f47489854408f0ee"
+      ],
+      "content_hash": "sha256:76c8cfe669e380a1e34c7980cae1c71ec77ea0d9504e6601f47489854408f0ee",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:sos-mata-atlantica-editais:detail:2875150ad642ac35",
+      "evidence_type": "official_detail_page",
+      "source_name": "sos-mata-atlantica-editais",
+      "source_url": "https://www.sosma.org.br/noticias/sos-mata-atlantica-recebe-premio-camara-ambiental-e-desenvolvimento-sustentavel",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:56Z",
+      "observation_ids": [
+        "sos-mata-atlantica-editais:success:200",
+        "sos-mata-atlantica-editais:detail:2875150ad642ac35"
+      ],
+      "content_hash": "sha256:7151322e2d43d13b10ca7011886bb6dc49901a4eeed704462875150ad642ac35",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundo-brasil-editais:detail:17216b9b07146b6f",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundo-brasil-editais",
+      "source_url": "https://www.fundobrasil.org.br/edital/defensoras-es-de-direitos-humanos-desenvolvimento-institucional-para-seguranca-integral/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:54Z",
+      "observation_ids": [
+        "fundo-brasil-editais:success:200",
+        "fundo-brasil-editais:detail:17216b9b07146b6f"
+      ],
+      "content_hash": "sha256:719acf9579fb897a16fb7e436a345be98b00db2e9312469917216b9b07146b6f",
       "supports_claims": [
         "title",
         "description",
@@ -2160,7 +2496,7 @@
       "source_name": "capta-editais",
       "source_url": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/sanear-amazonia-indigena/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:05Z",
+      "observed_at": "2026-11-29T18:26:48Z",
       "observation_ids": [
         "capta-editais:success:200",
         "capta-editais:detail:failed"
@@ -2183,129 +2519,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:sos-mata-atlantica-editais:detail:2228f32810d009aa",
-      "evidence_type": "official_detail_page",
-      "source_name": "sos-mata-atlantica-editais",
-      "source_url": "https://www.sosma.org.br/noticias/sos-mata-atlantica-recebe-premio-camara-ambiental-e-desenvolvimento-sustentavel",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:14Z",
-      "observation_ids": [
-        "sos-mata-atlantica-editais:success:200",
-        "sos-mata-atlantica-editais:detail:2228f32810d009aa"
-      ],
-      "content_hash": "sha256:475f29d75b23240ff62c7a423f6b8a4adb2e21689eb730042228f32810d009aa",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:40fb9cb92c86ec84",
+      "evidence_id": "evidence:fundo-brasil-editais:detail:3771a0790ac9dd31",
       "evidence_type": "official_detail_page",
       "source_name": "fundo-brasil-editais",
-      "source_url": "https://www.fundobrasil.org.br/edital/democracia-e-direitos-construindo-o-futuro-com-justica-e-igualdade/",
+      "source_url": "https://www.fundobrasil.org.br/edital/direitos-digitais-2026/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:14Z",
+      "observed_at": "2026-11-29T18:26:55Z",
       "observation_ids": [
         "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:40fb9cb92c86ec84"
+        "fundo-brasil-editais:detail:3771a0790ac9dd31"
       ],
-      "content_hash": "sha256:b134bd7c0c7bc8dd03b931f909adb9afa0605835ae643d2e40fb9cb92c86ec84",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:f7121fdab8ef79ce",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundo-brasil-editais",
-      "source_url": "https://www.fundobrasil.org.br/edital/defensoras-es-de-direitos-humanos-desenvolvimento-institucional-para-seguranca-integral/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:13Z",
-      "observation_ids": [
-        "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:f7121fdab8ef79ce"
-      ],
-      "content_hash": "sha256:cdb6711ff00932fe238b2d28fb6304ce51093bdcef574f3cf7121fdab8ef79ce",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:a6c474c68469271f",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundo-brasil-editais",
-      "source_url": "https://www.fundobrasil.org.br/edital/edital-comunidades-tradicionais-lutando-por-justica-climatica/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:13Z",
-      "observation_ids": [
-        "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:a6c474c68469271f"
-      ],
-      "content_hash": "sha256:bc9eb139b25314ee3e076088058a10d9fb7dbfb428f025eba6c474c68469271f",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fapesp-oportunidades:detail:7d5d53f03d28f3b6",
-      "evidence_type": "official_detail_page",
-      "source_name": "fapesp-oportunidades",
-      "source_url": "https://oportunidades.fapesp.br/programacao-nao-linear-e-problemas-inversos-em-imagem/9900/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:15Z",
-      "observation_ids": [
-        "fapesp-oportunidades:success:200",
-        "fapesp-oportunidades:detail:7d5d53f03d28f3b6"
-      ],
-      "content_hash": "sha256:bbbe0ab24bf22f5036bb9f9c8b06230e990de7206c26080c7d5d53f03d28f3b6",
+      "content_hash": "sha256:eede7083aa70567d3be2c715fb837a8dd9b727df3d20fe1c3771a0790ac9dd31",
       "supports_claims": [
         "title",
         "description",
@@ -2328,7 +2552,7 @@
       "source_name": "fapesp-oportunidades",
       "source_url": "https://oportunidades.fapesp.br/problemas-de-corte-empacotamento-dimensionamento-de-lotes-programacao-da-producao-roteamento-e-localizacao-e-suas-integracoes-em-contextos-industriais-e-logisticos/9993/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:15Z",
+      "observed_at": "2026-11-29T18:26:57Z",
       "observation_ids": [
         "fapesp-oportunidades:success:200",
         "fapesp-oportunidades:detail:6dce99ae997ecf26"
@@ -2351,73 +2575,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:daa8e7be0191d89c",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundo-brasil-editais",
-      "source_url": "https://www.fundobrasil.org.br/edital/direitos-digitais-2026/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:14Z",
-      "observation_ids": [
-        "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:daa8e7be0191d89c"
-      ],
-      "content_hash": "sha256:398f240d31f814e10dd0b68d046f8b6629a9f0a58b5808dcdaa8e7be0191d89c",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fundo-brasil-editais:detail:531b9ec1908aae76",
-      "evidence_type": "official_detail_page",
-      "source_name": "fundo-brasil-editais",
-      "source_url": "https://www.fundobrasil.org.br/edital/direitos-humanos-e-justica-criminal-2026-enfrentamento-ao-estado-de-coisas-inconstitucional/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:14Z",
-      "observation_ids": [
-        "fundo-brasil-editais:success:200",
-        "fundo-brasil-editais:detail:531b9ec1908aae76"
-      ],
-      "content_hash": "sha256:21c0fb935aed051ebc638c742ca1b7055b5c8a9ac9ae7e36531b9ec1908aae76",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:fapesp-oportunidades:detail:ec4ced4a7e153074",
+      "evidence_id": "evidence:fapesp-oportunidades:detail:7d5d53f03d28f3b6",
       "evidence_type": "official_detail_page",
       "source_name": "fapesp-oportunidades",
-      "source_url": "https://oportunidades.fapesp.br/escalonamento-e-validacao-tecnologica-do-coffeecoa-ingrediente-sustentavel-a-base-de-casca-de-cafe-cascara-para-substituicao-do-cacau-e-reducao-de-impactos-ambientais/10044/",
+      "source_url": "https://oportunidades.fapesp.br/programacao-nao-linear-e-problemas-inversos-em-imagem/9900/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:16Z",
+      "observed_at": "2026-11-29T18:26:56Z",
       "observation_ids": [
         "fapesp-oportunidades:success:200",
-        "fapesp-oportunidades:detail:ec4ced4a7e153074"
+        "fapesp-oportunidades:detail:7d5d53f03d28f3b6"
       ],
-      "content_hash": "sha256:9513f54fc1f0a5e6a62c47821c18db864092e838c32a58f1ec4ced4a7e153074",
+      "content_hash": "sha256:bbbe0ab24bf22f5036bb9f9c8b06230e990de7206c26080c7d5d53f03d28f3b6",
       "supports_claims": [
         "title",
         "description",
@@ -2440,7 +2608,7 @@
       "source_name": "fapesp-oportunidades",
       "source_url": "https://oportunidades.fapesp.br/plataforma-digital-de-monitoramento-e-inteligencia-agroflorestal/9988/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:16Z",
+      "observed_at": "2026-11-29T18:26:57Z",
       "observation_ids": [
         "fapesp-oportunidades:success:200",
         "fapesp-oportunidades:detail:ec433dbea96ac545"
@@ -2468,7 +2636,7 @@
       "source_name": "fapesp-oportunidades",
       "source_url": "https://oportunidades.fapesp.br/escalonamento-e-validacao-tecnologica-do-coffeecoa-ingrediente-sustentavel-a-base-de-casca-de-cafe-cascara-para-substituicao-do-cacau-e-reducao-de-impactos-ambientais/10045/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:16Z",
+      "observed_at": "2026-11-29T18:26:57Z",
       "observation_ids": [
         "fapesp-oportunidades:success:200",
         "fapesp-oportunidades:detail:04d4216a52f8e701"
@@ -2491,12 +2659,96 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
+      "evidence_id": "evidence:fapesp-oportunidades:detail:ec4ced4a7e153074",
+      "evidence_type": "official_detail_page",
+      "source_name": "fapesp-oportunidades",
+      "source_url": "https://oportunidades.fapesp.br/escalonamento-e-validacao-tecnologica-do-coffeecoa-ingrediente-sustentavel-a-base-de-casca-de-cafe-cascara-para-substituicao-do-cacau-e-reducao-de-impactos-ambientais/10044/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:57Z",
+      "observation_ids": [
+        "fapesp-oportunidades:success:200",
+        "fapesp-oportunidades:detail:ec4ced4a7e153074"
+      ],
+      "content_hash": "sha256:9513f54fc1f0a5e6a62c47821c18db864092e838c32a58f1ec4ced4a7e153074",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fundo-brasil-editais:detail:2cfde714ff589304",
+      "evidence_type": "official_detail_page",
+      "source_name": "fundo-brasil-editais",
+      "source_url": "https://www.fundobrasil.org.br/edital/direitos-humanos-e-justica-criminal-2026-enfrentamento-ao-estado-de-coisas-inconstitucional/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:56Z",
+      "observation_ids": [
+        "fundo-brasil-editais:success:200",
+        "fundo-brasil-editais:detail:2cfde714ff589304"
+      ],
+      "content_hash": "sha256:ac843f3eb7db9436084fb1f55e99556fe1208b7b3c7725a62cfde714ff589304",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:fapesp-oportunidades:detail:99c9af2fc401d6f0",
+      "evidence_type": "official_detail_page",
+      "source_name": "fapesp-oportunidades",
+      "source_url": "https://oportunidades.fapesp.br/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:58Z",
+      "observation_ids": [
+        "fapesp-oportunidades:success:200",
+        "fapesp-oportunidades:detail:99c9af2fc401d6f0"
+      ],
+      "content_hash": "sha256:01c4f161f155fb990613b0be1463ef3dfa99176a1074049999c9af2fc401d6f0",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
       "evidence_id": "evidence:fapesp-oportunidades:detail:3bef8ac25bca99bb",
       "evidence_type": "official_detail_page",
       "source_name": "fapesp-oportunidades",
       "source_url": "https://oportunidades.fapesp.br/centro-de-tecnologias-assistivas-para-as-atividades-da-vida-diaria-ctecvida/10023/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:16Z",
+      "observed_at": "2026-11-29T18:26:58Z",
       "observation_ids": [
         "fapesp-oportunidades:success:200",
         "fapesp-oportunidades:detail:3bef8ac25bca99bb"
@@ -2524,7 +2776,7 @@
       "source_name": "fapesp-oportunidades",
       "source_url": "https://oportunidades.fapesp.br/mecanismos-dependentes-de-opsinas-em-fotorrecepcao-termorrecepcao-e-fotoenvelhecimento-na-pele/9905/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:16Z",
+      "observed_at": "2026-11-29T18:26:58Z",
       "observation_ids": [
         "fapesp-oportunidades:success:200",
         "fapesp-oportunidades:detail:748dc5840e95f055"
@@ -2547,40 +2799,12 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:fapesp-oportunidades:detail:99c9af2fc401d6f0",
-      "evidence_type": "official_detail_page",
-      "source_name": "fapesp-oportunidades",
-      "source_url": "https://oportunidades.fapesp.br/associacao-prospectiva-entre-metais-e-metaloides-na-urina-e-no-plasma-com-a-incidencia-de-doencas-cronicas-e-com-a-mortalidade-geral-e-cardiovascular-resultados-do-estudo-longitudinal-de-saude-do-adulto-elsa-brasil/10039/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:16Z",
-      "observation_ids": [
-        "fapesp-oportunidades:success:200",
-        "fapesp-oportunidades:detail:99c9af2fc401d6f0"
-      ],
-      "content_hash": "sha256:01c4f161f155fb990613b0be1463ef3dfa99176a1074049999c9af2fc401d6f0",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
       "evidence_id": "evidence:faperj-editais:detail:0052ca5dd057fb92",
       "evidence_type": "official_detail_page",
       "source_name": "faperj-editais",
       "source_url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_N%C2%B0_38_2025_%E2%80%93_Programa_de_Apoio_a_Projetos_Cient%C3%ADficos_e_Tecnol%C3%B3gicos_em_Ci%C3%AAncias_Agr%C3%A1rias_no_RJ.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:17Z",
+      "observed_at": "2026-11-29T18:26:59Z",
       "observation_ids": [
         "faperj-editais:success:200",
         "faperj-editais:detail:0052ca5dd057fb92"
@@ -2608,7 +2832,7 @@
       "source_name": "faperj-editais",
       "source_url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_N%C2%B0_30_2026_%E2%80%93_Programa_de_Apoio_a_Projetos_para_Manuten%C3%A7%C3%A3o_de_Biot%C3%A9rios_de_Pesquisa_NB-3.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:17Z",
+      "observed_at": "2026-11-29T18:26:58Z",
       "observation_ids": [
         "faperj-editais:success:200",
         "faperj-editais:detail:b43c10ec3127c240"
@@ -2631,17 +2855,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:capitaai-meio-ambiente:detail:16b6063af84ee515",
+      "evidence_id": "evidence:capitaai-meio-ambiente:detail:1dcad28fbed74ca0",
       "evidence_type": "official_detail_page",
       "source_name": "capitaai-meio-ambiente",
       "source_url": "https://capitaai.com.br/captacao/chamada-publica-cnpqpetrobras-312026-projeto-inspiracao-cnpq-grs4bb",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:12Z",
+      "observed_at": "2026-11-29T18:26:54Z",
       "observation_ids": [
         "capitaai-meio-ambiente:success:200",
-        "capitaai-meio-ambiente:detail:16b6063af84ee515"
+        "capitaai-meio-ambiente:detail:1dcad28fbed74ca0"
       ],
-      "content_hash": "sha256:1a4adc85186a3dbd6eedb79daaddd73744f0800407caaf8016b6063af84ee515",
+      "content_hash": "sha256:27e9242799c80d619ed3fc07ad409dcd8f398242cffe0d471dcad28fbed74ca0",
       "supports_claims": [
         "title",
         "description",
@@ -2660,68 +2884,12 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:32fb1b8a4cbb2013",
-      "evidence_type": "official_detail_page",
-      "source_name": "observatorio-3setor-editais",
-      "source_url": "https://observatorio3setor.org.br/ambev-lanca-edital-de-r-500-mil-para-apoiar-projetos-de-impacto-socioambiental/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:24Z",
-      "observation_ids": [
-        "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:32fb1b8a4cbb2013"
-      ],
-      "content_hash": "sha256:93f34a4acb2cf727e6505ce0435bb1187135c7a1ab16c73d32fb1b8a4cbb2013",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:faperj-editais:detail:169d4306c5f7e837",
-      "evidence_type": "official_detail_page",
-      "source_name": "faperj-editais",
-      "source_url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_30_2026_%E2%80%93_Programa_de_Apoio_a_Projetos_para_Manuten%C3%A7%C3%A3o_de_Biot%C3%A9rios_de_Pesquisa_NB-3.pdf",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:18Z",
-      "observation_ids": [
-        "faperj-editais:success:200",
-        "faperj-editais:detail:169d4306c5f7e837"
-      ],
-      "content_hash": "sha256:63ee5a6c82449dc8acd44e21c3698a03cd1733af55076073169d4306c5f7e837",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Official PDF was fetched directly and claims were extracted without republishing the complete document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
       "evidence_id": "evidence:faperj-editais:detail:042f321b472835dc",
       "evidence_type": "official_detail_page",
       "source_name": "faperj-editais",
       "source_url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_N%C2%BA_02_2026_%E2%80%93_Programa_de_Apoio_a_Projetos_de_Inova%C3%A7%C3%A3o_no_Campo_da_Seguran%C3%A7a_P%C3%BAblica.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:17Z",
+      "observed_at": "2026-11-29T18:26:58Z",
       "observation_ids": [
         "faperj-editais:success:200",
         "faperj-editais:detail:042f321b472835dc"
@@ -2744,17 +2912,45 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:a5761cc14f0f8540",
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:4a883891d7f81192",
+      "evidence_type": "official_detail_page",
+      "source_name": "observatorio-3setor-editais",
+      "source_url": "https://observatorio3setor.org.br/ambev-lanca-edital-de-r-500-mil-para-apoiar-projetos-de-impacto-socioambiental/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:27:05Z",
+      "observation_ids": [
+        "observatorio-3setor-editais:success:200",
+        "observatorio-3setor-editais:detail:4a883891d7f81192"
+      ],
+      "content_hash": "sha256:cb375455f3567172f4ff53813e7268abd022744b09bab7484a883891d7f81192",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:5f3e80903e91c982",
       "evidence_type": "official_detail_page",
       "source_name": "observatorio-3setor-editais",
       "source_url": "https://observatorio3setor.org.br/edital-incentiva-projetos-educacionais-com-abordagem-steam/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:25Z",
+      "observed_at": "2026-11-29T18:27:06Z",
       "observation_ids": [
         "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:a5761cc14f0f8540"
+        "observatorio-3setor-editais:detail:5f3e80903e91c982"
       ],
-      "content_hash": "sha256:a10e08db3547cd828bc0b86e59948c49a8e4b5ba90618af2a5761cc14f0f8540",
+      "content_hash": "sha256:f13491c882b1a457a22ef19fe9dec12aaad2a5e7c8bfa9cd5f3e80903e91c982",
       "supports_claims": [
         "title",
         "description",
@@ -2772,17 +2968,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:3841e91427b02065",
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:cc0cca6c72860a0e",
       "evidence_type": "official_detail_page",
       "source_name": "observatorio-3setor-editais",
       "source_url": "https://observatorio3setor.org.br/edital-destina-r-177-milhoes-a-projetos-de-restauracao-ecologica-na-bacia-do-rio-sao-francisco/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:25Z",
+      "observed_at": "2026-11-29T18:27:06Z",
       "observation_ids": [
         "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:3841e91427b02065"
+        "observatorio-3setor-editais:detail:cc0cca6c72860a0e"
       ],
-      "content_hash": "sha256:e031aa9b155a138cb1cb93933317616365645d8ab43ff6c53841e91427b02065",
+      "content_hash": "sha256:2928e6b8fa1ea711d923bcb1d89c3bb5d62b513e6afa0252cc0cca6c72860a0e",
       "supports_claims": [
         "title",
         "description",
@@ -2800,73 +2996,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:f29cfcd8abc275bd",
-      "evidence_type": "official_detail_page",
-      "source_name": "observatorio-3setor-editais",
-      "source_url": "https://observatorio3setor.org.br/edital-oferece-ate-r-50-mil-para-projetos-contra-poluicao-plastica-no-nordeste/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:26Z",
-      "observation_ids": [
-        "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:f29cfcd8abc275bd"
-      ],
-      "content_hash": "sha256:36126d60f349feb9ac9013dfbc01d9f21937a4d7ef5ec82af29cfcd8abc275bd",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:42bb1dbb395ee8f3",
-      "evidence_type": "official_detail_page",
-      "source_name": "observatorio-3setor-editais",
-      "source_url": "https://observatorio3setor.org.br/pague-menos-abre-edital-para-apoiar-projetos-sociais-na-area-da-saude/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:26Z",
-      "observation_ids": [
-        "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:42bb1dbb395ee8f3"
-      ],
-      "content_hash": "sha256:9c376b8ea4c1db7c156929245d9b921d9f4f2fcdcf2ffdd942bb1dbb395ee8f3",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:faperj-editais:detail:38de2a7920c04b7f",
+      "evidence_id": "evidence:faperj-editais:detail:169d4306c5f7e837",
       "evidence_type": "official_detail_page",
       "source_name": "faperj-editais",
-      "source_url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%B0_38_2025_Programa_de_Apoio_a_Projetos_Cientificos_e_Tecnol%C3%B3gicos_em_Ciencias_Agrarias_no_Estado_do_RJ.pdf",
+      "source_url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_30_2026_%E2%80%93_Programa_de_Apoio_a_Projetos_para_Manuten%C3%A7%C3%A3o_de_Biot%C3%A9rios_de_Pesquisa_NB-3.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:18Z",
+      "observed_at": "2026-11-29T18:26:59Z",
       "observation_ids": [
         "faperj-editais:success:200",
-        "faperj-editais:detail:38de2a7920c04b7f"
+        "faperj-editais:detail:169d4306c5f7e837"
       ],
-      "content_hash": "sha256:1be3eea71ee33d1c5c0533ed2334a80952bf1cb5fa728c8238de2a7920c04b7f",
+      "content_hash": "sha256:63ee5a6c82449dc8acd44e21c3698a03cd1733af55076073169d4306c5f7e837",
       "supports_claims": [
         "title",
         "description",
@@ -2884,17 +3024,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:678909439f2a1e8e",
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:17fd1ee44d90d8c8",
       "evidence_type": "official_detail_page",
       "source_name": "observatorio-3setor-editais",
-      "source_url": "https://observatorio3setor.org.br/banco-da-amazonia-destina-r-75-milhoes-a-projetos-de-bioeconomia-na-amazonia-legal/",
+      "source_url": "https://observatorio3setor.org.br/edital-oferece-ate-r-50-mil-para-projetos-contra-poluicao-plastica-no-nordeste/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:27Z",
+      "observed_at": "2026-11-29T18:27:08Z",
       "observation_ids": [
         "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:678909439f2a1e8e"
+        "observatorio-3setor-editais:detail:17fd1ee44d90d8c8"
       ],
-      "content_hash": "sha256:c0191025b62180d23a8a9b6ddcf9c497510dd7c7b833d947678909439f2a1e8e",
+      "content_hash": "sha256:8c3e0a6bb7fb149882d4d8c0d9402aab8fbfbe9493e2475617fd1ee44d90d8c8",
       "supports_claims": [
         "title",
         "description",
@@ -2917,7 +3057,7 @@
       "source_name": "faperj-editais",
       "source_url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_02_2026_%E2%80%93_Programa_de_Apoio_a_Projetos_de_Inova%C3%A7%C3%A3o_no_Campo_da_Seguran%C3%A7a_P%C3%BAblica_-_Ci%C3%AAncias_Forenses,_Ci%C3%AAncias_Policiais_e_Sa%C3%BAde_Policial.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:18Z",
+      "observed_at": "2026-11-29T18:26:59Z",
       "observation_ids": [
         "faperj-editais:success:200",
         "faperj-editais:detail:1dc4af13da090776"
@@ -2945,7 +3085,7 @@
       "source_name": "faperj-editais",
       "source_url": "https://www.faperj.br/rp/downloads/Resultado_Final_%E2%80%93_Complemento_Edital_FAPERJ_N%C2%BA_04_2025_%E2%80%93_Programa_HUB_RJ_STARTUP.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:23Z",
+      "observed_at": "2026-11-29T18:27:03Z",
       "observation_ids": [
         "faperj-editais:success:200",
         "faperj-editais:detail:3dbd542170477258"
@@ -2968,17 +3108,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:8e1a9e28fe7e0011",
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:123334122d4d0d32",
       "evidence_type": "official_detail_page",
       "source_name": "observatorio-3setor-editais",
-      "source_url": "https://observatorio3setor.org.br/engaja-brasil-abre-chamamento-para-projetos-sociais-captarem-recursos-sem-pagar-comissao/",
+      "source_url": "https://observatorio3setor.org.br/pague-menos-abre-edital-para-apoiar-projetos-sociais-na-area-da-saude/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:28Z",
+      "observed_at": "2026-11-29T18:27:08Z",
       "observation_ids": [
         "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:8e1a9e28fe7e0011"
+        "observatorio-3setor-editais:detail:123334122d4d0d32"
       ],
-      "content_hash": "sha256:1181ccb93335374ce0039a53a5a89d96a160274f10854e818e1a9e28fe7e0011",
+      "content_hash": "sha256:68ed7e83fb427c6307396d6432d744719ee7616c78d835ea123334122d4d0d32",
       "supports_claims": [
         "title",
         "description",
@@ -2996,17 +3136,17 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:ingesto-editais:detail:nohash",
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:1a3eeaed7555513e",
       "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://phomenta.com.br/",
+      "source_name": "observatorio-3setor-editais",
+      "source_url": "https://observatorio3setor.org.br/banco-da-amazonia-destina-r-75-milhoes-a-projetos-de-bioeconomia-na-amazonia-legal/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:29Z",
+      "observed_at": "2026-11-29T18:27:09Z",
       "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:failed"
+        "observatorio-3setor-editais:success:200",
+        "observatorio-3setor-editais:detail:1a3eeaed7555513e"
       ],
-      "content_hash": null,
+      "content_hash": "sha256:82d3fbad589c62db73199fb75f297aa61d22e677e57b58541a3eeaed7555513e",
       "supports_claims": [
         "title",
         "description",
@@ -3016,25 +3156,81 @@
         "status",
         "official_pdf_url"
       ],
-      "reliability": "detail_fetch_failed",
+      "reliability": "official_detail_observed",
       "limitations": [
-        "Detail network failure: ConnectionError."
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
       ],
-      "access_notes": "Detail fetch status: failed; HTTP None.",
+      "access_notes": "Detail fetch status: success; HTTP 200.",
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:observatorio-3setor-editais:detail:9fa2deab3b6e590a",
+      "evidence_id": "evidence:faperj-editais:detail:38de2a7920c04b7f",
+      "evidence_type": "official_detail_page",
+      "source_name": "faperj-editais",
+      "source_url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%B0_38_2025_Programa_de_Apoio_a_Projetos_Cientificos_e_Tecnol%C3%B3gicos_em_Ciencias_Agrarias_no_Estado_do_RJ.pdf",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:26:59Z",
+      "observation_ids": [
+        "faperj-editais:success:200",
+        "faperj-editais:detail:38de2a7920c04b7f"
+      ],
+      "content_hash": "sha256:1be3eea71ee33d1c5c0533ed2334a80952bf1cb5fa728c8238de2a7920c04b7f",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Official PDF was fetched directly and claims were extracted without republishing the complete document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:6efd38b31ec4ca8a",
+      "evidence_type": "official_detail_page",
+      "source_name": "observatorio-3setor-editais",
+      "source_url": "https://observatorio3setor.org.br/engaja-brasil-abre-chamamento-para-projetos-sociais-captarem-recursos-sem-pagar-comissao/",
+      "source_role": "primary",
+      "observed_at": "2026-11-29T18:27:09Z",
+      "observation_ids": [
+        "observatorio-3setor-editais:success:200",
+        "observatorio-3setor-editais:detail:6efd38b31ec4ca8a"
+      ],
+      "content_hash": "sha256:7a5208b0b853296136350592f862f4321357b93f777e527c6efd38b31ec4ca8a",
+      "supports_claims": [
+        "title",
+        "description",
+        "organization",
+        "deadline",
+        "eligibility",
+        "status",
+        "official_pdf_url"
+      ],
+      "reliability": "official_detail_observed",
+      "limitations": [
+        "Detail extraction is claim-preserving and does not publish the complete third-party document."
+      ],
+      "access_notes": "Detail fetch status: success; HTTP 200.",
+      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
+    },
+    {
+      "evidence_id": "evidence:observatorio-3setor-editais:detail:675ec0dcb4fe9fbf",
       "evidence_type": "official_detail_page",
       "source_name": "observatorio-3setor-editais",
       "source_url": "https://observatorio3setor.org.br/plan-international-brasil-abre-edital-de-r-600-mil-para-projetos-de-igualdade-de-genero/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:27Z",
+      "observed_at": "2026-11-29T18:27:08Z",
       "observation_ids": [
         "observatorio-3setor-editais:success:200",
-        "observatorio-3setor-editais:detail:9fa2deab3b6e590a"
+        "observatorio-3setor-editais:detail:675ec0dcb4fe9fbf"
       ],
-      "content_hash": "sha256:3fe07994c025d0815d0f5bf8ee6dea2a514b2a71ed5e765a9fa2deab3b6e590a",
+      "content_hash": "sha256:b35233ba7900404ed415cac981bd802725937baea241bfb9675ec0dcb4fe9fbf",
       "supports_claims": [
         "title",
         "description",
@@ -3057,7 +3253,7 @@
       "source_name": "faperj-editais",
       "source_url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_32_2026_%E2%80%93_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_%C3%81rea_de_Humanidades.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:23Z",
+      "observed_at": "2026-11-29T18:27:03Z",
       "observation_ids": [
         "faperj-editais:success:200",
         "faperj-editais:detail:23ed10622f5521ad"
@@ -3080,68 +3276,12 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:ingesto-editais:detail:ad82467dcbaf1e46",
-      "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/rascunho-edital-do-pronas-pcd-recebe-propostas-ate-26-10-2026-com-valores-entre-r-250-mil-a-r-4-milhoes-por-projetoautomatico/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:28Z",
-      "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:ad82467dcbaf1e46"
-      ],
-      "content_hash": "sha256:0457acd72788cb88a727fc7d859f08ab81bdcad7ffd29e9ead82467dcbaf1e46",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:ingesto-editais:detail:e6583f9645b29a83",
-      "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/portfolio/programa-nacional-de-alimentacao-escolar-pnae/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:28Z",
-      "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:e6583f9645b29a83"
-      ],
-      "content_hash": "sha256:acd84367e86c3e6bdf8f83d98e9afa12441c66095783242ee6583f9645b29a83",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
       "evidence_id": "evidence:embratur-editais:detail:52715d8102386526",
       "evidence_type": "official_detail_page",
       "source_name": "embratur-editais",
       "source_url": "https://embratur.com.br/arquivo/2026-08/Edital-07-2026.pdf",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:02Z",
+      "observed_at": "2026-11-29T18:26:43Z",
       "observation_ids": [
         "embratur-editais:success:200",
         "embratur-editais:detail:52715d8102386526"
@@ -3164,152 +3304,12 @@
       "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
     },
     {
-      "evidence_id": "evidence:ingesto-editais:detail:5b4219a979dce3b4",
-      "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/indicacoes-parlamentares-a-oscs-em-propostas-de-2026-veja-quem-lidera-entre-deputados-e-entre-senadores/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:32Z",
-      "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:5b4219a979dce3b4"
-      ],
-      "content_hash": "sha256:27d194b4d7fb84fec40fee8e4cc37fe56e136b2d9fc0d2d95b4219a979dce3b4",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:ingesto-editais:detail:975348f7ebb08c47",
-      "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/analise-tecnico-juridica-do-edital-de-chamamento-publico-conanda-sndca/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:29Z",
-      "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:975348f7ebb08c47"
-      ],
-      "content_hash": "sha256:8c18dd403b6d95c1ddd234aed1269e2166dd3dcdf6afe6ca975348f7ebb08c47",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:ingesto-editais:detail:2044fc762b5542f7",
-      "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/google-ad-grants/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:31Z",
-      "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:2044fc762b5542f7"
-      ],
-      "content_hash": "sha256:f354e85b391919036fd924b356328759bf926b8d232d2f902044fc762b5542f7",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:ingesto-editais:detail:1149f9a92c6d686c",
-      "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/portfolio/programa-caminho-da-escola/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:29Z",
-      "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:1149f9a92c6d686c"
-      ],
-      "content_hash": "sha256:cb4d9e41efcff21cb76f4b11e295bdc7991523f1ca7948ed1149f9a92c6d686c",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
-      "evidence_id": "evidence:ingesto-editais:detail:4dbbd1672ef8230f",
-      "evidence_type": "official_detail_page",
-      "source_name": "ingesto-editais",
-      "source_url": "https://ingesto.org.br/portfolio/progredir/",
-      "source_role": "primary",
-      "observed_at": "2026-11-28T17:55:29Z",
-      "observation_ids": [
-        "ingesto-editais:success:200",
-        "ingesto-editais:detail:4dbbd1672ef8230f"
-      ],
-      "content_hash": "sha256:c348ab65f3010451aea639fd55051d028c056897f5452ee84dbbd1672ef8230f",
-      "supports_claims": [
-        "title",
-        "description",
-        "organization",
-        "deadline",
-        "eligibility",
-        "status",
-        "official_pdf_url"
-      ],
-      "reliability": "official_detail_observed",
-      "limitations": [
-        "Detail extraction is claim-preserving and does not publish the complete third-party document."
-      ],
-      "access_notes": "Detail fetch status: success; HTTP 200.",
-      "license_notes": "Reference URL and selected claims only; complete third-party content is not redistributed."
-    },
-    {
       "evidence_id": "evidence:ibge-localidades-api:environment:76ce107a1a239ef7",
       "evidence_type": "official_structured_observation",
       "source_name": "ibge-localidades-api",
       "source_url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios?orderBy=nome&view=nivelado",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:47Z",
+      "observed_at": "2026-11-29T18:26:14Z",
       "observation_ids": [
         "ibge-localidades-api:success:200"
       ],
@@ -3330,16 +3330,16 @@
       "license_notes": "Reference URLs and selected structured claims only; source terms remain applicable."
     },
     {
-      "evidence_id": "evidence:inpe-queimadas:environment:997877f1cbe0c5f7",
+      "evidence_id": "evidence:inpe-queimadas:environment:d7d120fc800ea097",
       "evidence_type": "official_structured_observation",
       "source_name": "inpe-queimadas",
       "source_url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:49Z",
+      "observed_at": "2026-11-29T18:26:15Z",
       "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261128.csv"
+        "inpe-queimadas:success:focos_diario_br_20261129.csv"
       ],
-      "content_hash": "sha256:c37b7cbf0b7e70b5e599a1e1379f593025c7da87893e368c997877f1cbe0c5f7",
+      "content_hash": "sha256:9553550b43ac55bbf904feb9e03c21dd706ba995ced5668bd7d120fc800ea097",
       "supports_claims": [
         "environmental.entity_items",
         "environmental.entity_key",
@@ -3358,16 +3358,16 @@
       "license_notes": "Official INPE public data endpoint; preserve source URL, observation time and file hash; review terms before redistribution."
     },
     {
-      "evidence_id": "evidence:gbif-occurrences:environment:3e8f269fa0479707",
+      "evidence_id": "evidence:gbif-occurrences:environment:250bbe3d4f76ca87",
       "evidence_type": "official_structured_observation",
       "source_name": "gbif-occurrences",
       "source_url": "https://api.gbif.org/v1/occurrence/search?country=BR&limit=100&offset=0",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:52Z",
+      "observed_at": "2026-11-29T18:26:20Z",
       "observation_ids": [
         "gbif-occurrences:success:200"
       ],
-      "content_hash": "sha256:517d0235fc8054c5c539a5d68af6a1b7a8d00b1548454b133e8f269fa0479707",
+      "content_hash": "sha256:d994bb62f32517f3f41dba2ac97dea7781c86051d5c721c1250bbe3d4f76ca87",
       "supports_claims": [
         "api.reported_count",
         "environmental.entity_items",
@@ -3391,7 +3391,7 @@
       "source_name": "nasa-eonet",
       "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&limit=50",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:54Z",
+      "observed_at": "2026-11-29T18:26:21Z",
       "observation_ids": [
         "nasa-eonet:success:200"
       ],
@@ -3412,16 +3412,16 @@
       "license_notes": "Preserve EONET event identifiers, source links, category and geometry provenance; review NASA EONET documentation and source terms."
     },
     {
-      "evidence_id": "evidence:open-meteo:environment:43fc46e4bd8e6a54",
+      "evidence_id": "evidence:open-meteo:environment:d48161e90c5b19fc",
       "evidence_type": "official_structured_observation",
       "source_name": "open-meteo",
       "source_url": "https://api.open-meteo.com/v1/forecast",
       "source_role": "primary",
-      "observed_at": "2026-11-28T17:54:55Z",
+      "observed_at": "2026-11-29T18:26:24Z",
       "observation_ids": [
         "open-meteo:success:4locations"
       ],
-      "content_hash": "sha256:bbf07890b2f6119a32eac52b319d7946f50316f9410b092a43fc46e4bd8e6a54",
+      "content_hash": "sha256:b48432f474cd479dbedbacfb0eabfb8cac5b081fbcaddcaad48161e90c5b19fc",
       "supports_claims": [
         "environmental.entity_items",
         "environmental.entity_key",
