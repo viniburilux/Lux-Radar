@@ -1,37 +1,221 @@
 {
-  "release_id": "weekly-46532398652",
+  "release_id": "weekly-46832216345",
   "opportunities": [
     {
-      "opportunity_id": "opportunity-60103cab02314564",
-      "canonical_key": "url:https://chamadas.funbio.org.br/articulacao-institucional",
-      "title": "Chamada de Projetos 11/2026 - Articulação Institucional",
-      "description": "Articulação Institucional e Governança Ambiental para o Desenvolvimento Sustentável do Litoral Paranaense",
-      "organization": "FUNBIO",
-      "type": "research_call",
-      "domains": [
-        "education",
-        "research",
-        "sustainability"
-      ],
+      "opportunity_id": "opportunity-5f189704ef5856a7",
+      "canonical_key": "pdf:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "title": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026 - Alteração",
+      "description": "COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR CHAMADA PÚBLICA PARA ENVIO DE PROPOSTA DE CURSO NOVO EDITAL N° 20/2026 - ALTERAÇÃO PROCESSO Nº 23038.000631/2023-00 A COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR (CAPES), instituída como Fundação Pública pela Lei nº 8.405, de 09 de janeiro de 1992, regida pelo Estatuto aprovado pelo Decreto nº 12.802, de 26 de dezembro de 2025, neste ato representada por seu Presidente Substituto, torna pública a alteração do Edital nº 20/2026 - Chamada Pública para Envio de Proposta de Curso Novo (APCN), publicado no Diário Oficial da União, Seção 3, nº 119, de 29 de junho de 2026. 1 . NO ITEM 2.8 1 . 1 . Onde se lê: As solicitações de cadastro ou de atualização cadastral deverão ser encaminhadas até as 18h do dia 19 de novembro de 2026 . 1 . 2 . Leia-se: As solicitações de cadastro ou de atualização cadastral deverão ser encaminhadas até as 18h do dia 18 de janeiro de 2027 . 2 . NO ITEM 4.3 2 . 1 . Onde se lê: A submissão deverá ser feita no período de 24 de agosto de 2026 até as 18h do dia 18 de dezembro de 2026. 2 . 2 . Leia-se: A submissão deverá ser feita no período de 24 de agosto de 2026 até as 18h do dia 17 de fevereiro de 2027 . 3 . NO ITEM 5.2.3. 3 . 1 . Onde se lê: Esta etapa ocorrerá a partir de janeiro de 2027 3 . 2 . Leia-se: Esta etapa ocorrerá a partir de março de 2027 . 4 . NO ITEM 5.3.2. 4 . 1 . Onde se lê: Esta etapa ocorrerá a partir de janeiro de 2027. 4 . 2 . Leia-se: Esta etapa ocorrerá a partir de março de 2027 . 5 . NO ANEXO Edital 20/2026 - Alteração (2930362) SEI 23038.000631/2023-00 / pg",
+      "organization": "CAPES",
+      "type": "call",
+      "domains": [],
       "source_domains": [
-        "biodiversity",
-        "communities",
-        "conservation",
-        "sustainability",
-        "water"
+        "education",
+        "innovation",
+        "research"
       ],
       "territories": [
         "BR"
       ],
+      "eligibility": [],
+      "funding": {},
+      "deadline": "2026-12-18T23:59:59Z",
+      "status": "OPEN",
+      "verification": {
+        "state": "OPEN",
+        "reason": "Official evidence establishes that the opportunity is temporally open; secondary enrichment fields may remain unknown.",
+        "critical_fields": {
+          "title": true,
+          "organization": true,
+          "deadline": true,
+          "eligibility": false,
+          "official_url": true
+        }
+      },
+      "official_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "official_pdf_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "source_id": "capes-editais",
+      "source_role": "primary",
+      "source_roles": [
+        "primary"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-02T07:23:31Z",
+      "first_seen_at": "2026-08-26T03:39:09Z",
+      "last_seen_at": "2026-12-02T07:23:31Z",
+      "evidence": [
+        "evidence:capes-editais:detail:1b21d9101af0a9cf",
+        "evidence:capes-editais:detail:8d46773935fe64ac"
+      ],
+      "evidence_ids": [
+        "evidence:capes-editais:detail:1b21d9101af0a9cf",
+        "evidence:capes-editais:detail:8d46773935fe64ac"
+      ],
+      "provenance": {
+        "observation_ids": [
+          "capes-editais:detail:1b21d9101af0a9cf",
+          "capes-editais:detail:8d46773935fe64ac",
+          "capes-editais:success:200"
+        ],
+        "method": "detail follow-up and claim-preserving extraction",
+        "limitations": [
+          "Official PDF was fetched directly and claims were extracted without republishing the complete document."
+        ]
+      },
+      "confidence": 0.55,
+      "sources": [
+        "capes-editais"
+      ],
+      "history": [
+        {
+          "at": "2026-08-26T03:39:09Z",
+          "event": "first_seen",
+          "status": "CANDIDATE"
+        },
+        {
+          "at": "2026-08-26T17:48:11Z",
+          "event": "updated",
+          "before": {
+            "status": "CANDIDATE"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-09-08T13:59:18Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-09-09T14:01:36Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-03T17:26:27Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-04T17:38:36Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-21T17:00:14Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-22T17:28:57Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-23T21:49:11Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-24T20:25:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-25T19:39:46Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-26T19:20:32Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-27T19:15:10Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-28T17:52:02Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-29T18:23:24Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-30T22:59:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-12-02T07:23:31Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        }
+      ],
+      "lens_matches": [],
+      "lifecycle_state": "CLOSING_SOON",
+      "experience_type": "OPPORTUNITY",
+      "current_view": true,
+      "reason_code": "current_opportunity",
+      "change_type": "UPDATED"
+    },
+    {
+      "opportunity_id": "opportunity-b49d91da43e099ef",
+      "canonical_key": "pdf:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-20-2026/chamada_publica_20_2026_atlanticas_2714776.pdf",
+      "title": "Chamada Pública MCTI/CNPq/MIR/MMulheres/MPI Nº 20/2026 Atlânticas - Programa Beatriz Nascimento de Mulheres na Ciência",
+      "description": "Trata-se da segunda edição da Chamada, que tem por objetivo selecionar mulheres negras (pretas e pardas), mulheres quilombolas, mulheres indígenas e mulheres ciganas para a realização de parte de suas pesquisas de doutorado ou de projetos de pós-doutorado em instituições no exterior, mediante a concessão de bolsas nas modalidades Desenvolvimento Tecnológico e Inovação no Exterior Júnior (DEJ), Desenvolvimento Tecnológico e Inovação no Exterior Sênior (DES) e Pós-Doutorado no Exterior (PDE)",
+      "organization": "CNPq",
+      "type": "grant",
+      "domains": [
+        "culture",
+        "education",
+        "financing",
+        "innovation",
+        "research"
+      ],
+      "source_domains": [
+        "innovation",
+        "research",
+        "sustainability"
+      ],
+      "territories": [
+        "Brasil"
+      ],
       "eligibility": [
-        "Público-alvo Organizações da sociedade civil, instituições de pesquisa, universidades, fundações, associações e dema Prazo para submissão Até 04 de dezembro de 2026, às 23h45 (horário de Brasília) 20 de outubro de 2026 Publicação da Chamada de Projetos 11/2026 27 de novembro de 2026 Prazo para dúvidas 04 de dez"
+        "público alvo Cidadãos Empresas Órgãos e Entidades Públicas Demais segmentos (ONGs, organizações sociais, etc) Servidor Público Temas em Destaque Orçamento Nacional Redes de Atendimento da Administração Pública Federal Proteção de Dados Pessoais Serviços para Imigrantes Política e Orçamento Educacionais Educação"
       ],
       "funding": {
-        "amount": 1000000.0,
+        "amount": 4925000.0,
         "currency": "BRL",
-        "raw": "R$ 1.000.000,00"
+        "raw": "R$ 4.925.000,00"
       },
-      "deadline": "2026-12-04T23:59:59Z",
+      "deadline": "2026-12-15T23:59:59Z",
       "status": "OPEN",
       "verification": {
         "state": "OPEN",
@@ -44,27 +228,27 @@
           "official_url": true
         }
       },
-      "official_url": "https://chamadas.funbio.org.br/articulacao-institucional",
-      "official_pdf_url": null,
-      "source_id": "funbio-chamadas",
+      "official_url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-20-2026/chamada-publica-cnpq-N-20-2026",
+      "official_pdf_url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-20-2026/chamada_publica_20_2026_atlanticas_2714776.pdf",
+      "source_id": "cnpq-chamadas",
       "source_role": "primary",
       "source_roles": [
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-11-30T22:59:42Z",
-      "first_seen_at": "2026-10-21T14:45:23Z",
-      "last_seen_at": "2026-11-30T22:59:42Z",
+      "updated_at": "2026-12-02T07:23:31Z",
+      "first_seen_at": "2026-08-26T03:47:16Z",
+      "last_seen_at": "2026-12-02T07:23:31Z",
       "evidence": [
-        "evidence:funbio-chamadas:detail:51c31e7bb91c574f"
+        "evidence:cnpq-chamadas:detail:686d96cad2975e29"
       ],
       "evidence_ids": [
-        "evidence:funbio-chamadas:detail:51c31e7bb91c574f"
+        "evidence:cnpq-chamadas:detail:686d96cad2975e29"
       ],
       "provenance": {
         "observation_ids": [
-          "funbio-chamadas:success:200",
-          "funbio-chamadas:detail:51c31e7bb91c574f"
+          "cnpq-chamadas:success:200",
+          "cnpq-chamadas:detail:686d96cad2975e29"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -73,25 +257,322 @@
       },
       "confidence": 0.55,
       "sources": [
-        "funbio-chamadas"
+        "cnpq-chamadas"
       ],
       "history": [
         {
-          "at": "2026-10-21T14:45:23Z",
+          "at": "2026-08-26T03:47:16Z",
           "event": "first_seen",
-          "status": "OPEN"
+          "status": "VERIFIED"
+        },
+        {
+          "at": "2026-08-26T05:01:48Z",
+          "event": "updated",
+          "before": {
+            "status": "VERIFIED"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-09-08T13:59:18Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-09-09T14:01:36Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-21T17:00:14Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-22T17:28:57Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-23T21:49:11Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-24T20:25:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-25T19:39:46Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-26T19:20:32Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-27T19:15:10Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-28T17:52:02Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-29T18:23:24Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-30T22:59:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-12-02T07:23:31Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
         }
       ],
       "lens_matches": [
+        "culture",
         "education",
-        "research",
-        "sustainability"
+        "financing",
+        "innovation",
+        "research"
       ],
       "lifecycle_state": "CLOSING_SOON",
       "experience_type": "OPPORTUNITY",
       "current_view": true,
       "reason_code": "current_opportunity",
-      "change_type": "UNCHANGED"
+      "change_type": "UPDATED"
+    },
+    {
+      "opportunity_id": "opportunity-38ffcc5c9d88ba5c",
+      "canonical_key": "url:https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+      "title": "Programa Capes/MES-Cuba - Projetos",
+      "description": "Informamos que a Capes passará a exigir de todos os candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais o registro no ORCID (orcid.org). Essa exigência será feita não só nas candidaturas a novos editais, como também de todos os beneficiários ativos.",
+      "organization": "CAPES",
+      "type": "research_call",
+      "domains": [
+        "research"
+      ],
+      "source_domains": [
+        "education",
+        "innovation",
+        "research"
+      ],
+      "territories": [
+        "Brasil"
+      ],
+      "eligibility": [],
+      "funding": {},
+      "deadline": "2026-12-31T23:59:59Z",
+      "status": "OPEN",
+      "verification": {
+        "state": "OPEN",
+        "reason": "Official evidence establishes that the opportunity is temporally open; secondary enrichment fields may remain unknown.",
+        "critical_fields": {
+          "title": true,
+          "organization": true,
+          "deadline": true,
+          "eligibility": false,
+          "official_url": true
+        }
+      },
+      "official_url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+      "official_pdf_url": null,
+      "source_id": "capes-editais",
+      "source_role": "primary",
+      "source_roles": [
+        "primary"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-02T07:23:31Z",
+      "first_seen_at": "2026-08-26T00:12:06Z",
+      "last_seen_at": "2026-12-02T07:23:31Z",
+      "evidence": [
+        "evidence:capes-editais:detail:2d7dd319dcb58c7f"
+      ],
+      "evidence_ids": [
+        "evidence:capes-editais:detail:2d7dd319dcb58c7f"
+      ],
+      "provenance": {
+        "observation_ids": [
+          "capes-editais:success:200",
+          "capes-editais:detail:2d7dd319dcb58c7f"
+        ],
+        "method": "detail follow-up and claim-preserving extraction",
+        "limitations": [
+          "Detail extraction is claim-preserving and does not publish the complete third-party document."
+        ]
+      },
+      "confidence": 0.55,
+      "sources": [
+        "capes-editais"
+      ],
+      "history": [
+        {
+          "at": "2026-08-26T00:12:06Z",
+          "event": "first_seen",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:23:39Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:24:29Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:28:04Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:29:47Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:30:54Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:32:21Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "CANDIDATE"
+          }
+        },
+        {
+          "at": "2026-08-26T17:48:11Z",
+          "event": "updated",
+          "before": {
+            "status": "CANDIDATE"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-09-08T13:59:18Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-09-09T14:01:36Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-21T17:00:14Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-22T17:28:57Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-23T21:49:11Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-24T20:25:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-25T19:39:46Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-26T19:20:32Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-27T19:15:10Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-28T17:52:02Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-29T18:23:24Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-30T22:59:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-12-02T07:23:31Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        }
+      ],
+      "lens_matches": [
+        "research"
+      ],
+      "lifecycle_state": "CLOSING_SOON",
+      "experience_type": "OPPORTUNITY",
+      "current_view": true,
+      "reason_code": "current_opportunity",
+      "change_type": "UPDATED"
     },
     {
       "opportunity_id": "opportunity-ae4c285a815b4fad",
@@ -139,9 +620,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-11-30T22:59:42Z",
+      "updated_at": "2026-12-02T07:23:31Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-11-30T22:59:42Z",
+      "last_seen_at": "2026-12-02T07:23:31Z",
       "evidence": [
         "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
       ],
@@ -245,9 +726,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-11-30T22:59:42Z",
+      "updated_at": "2026-12-02T07:23:31Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-11-30T22:59:42Z",
+      "last_seen_at": "2026-12-02T07:23:31Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
@@ -291,10 +772,9 @@
       "title": "Edital CNPq Petrobras 31/2026 – Projeto Inspiração 2026",
       "description": "Instituições de ciência, universidades sem fins lucrativos e ONGs podem captar R$ 30,2 mi no edital CHAMADA PÚBLICA CNPq/Petrobras 31/2026, com inscrições até",
       "organization": "Capitaai",
-      "type": "grant",
+      "type": "research_call",
       "domains": [
         "education",
-        "financing",
         "research"
       ],
       "source_domains": [
@@ -308,7 +788,9 @@
         "Bahia",
         "Brasil"
       ],
-      "eligibility": [],
+      "eligibility": [
+        "Elegibilidade 4"
+      ],
       "funding": {
         "amount": 30.2,
         "currency": "BRL",
@@ -323,7 +805,7 @@
           "title": true,
           "organization": true,
           "deadline": true,
-          "eligibility": false,
+          "eligibility": true,
           "official_url": true
         }
       },
@@ -335,24 +817,23 @@
         "curator"
       ],
       "published_at": null,
-      "updated_at": "2026-11-30T22:59:42Z",
+      "updated_at": "2026-12-02T07:23:31Z",
       "first_seen_at": "2026-10-28T16:21:11Z",
-      "last_seen_at": "2026-11-30T22:59:42Z",
+      "last_seen_at": "2026-12-02T07:23:31Z",
       "evidence": [
-        "evidence:capitaai-meio-ambiente:detail:4dd1a86c40a4b419"
+        "evidence:capitaai-meio-ambiente:detail:c8f589fc5e8ea60d"
       ],
       "evidence_ids": [
-        "evidence:capitaai-meio-ambiente:detail:4dd1a86c40a4b419"
+        "evidence:capitaai-meio-ambiente:detail:c8f589fc5e8ea60d"
       ],
       "provenance": {
         "observation_ids": [
           "capitaai-meio-ambiente:success:200",
-          "capitaai-meio-ambiente:detail:4dd1a86c40a4b419"
+          "capitaai-meio-ambiente:detail:c8f589fc5e8ea60d"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
-          "Detail extraction is claim-preserving and does not publish the complete third-party document.",
-          "Official PDF network failure: ConnectionError."
+          "Detail extraction is claim-preserving and does not publish the complete third-party document."
         ]
       },
       "confidence": 0.55,
@@ -598,7 +1079,6 @@
       ],
       "lens_matches": [
         "education",
-        "financing",
         "research"
       ],
       "lifecycle_state": "CLOSING_SOON",

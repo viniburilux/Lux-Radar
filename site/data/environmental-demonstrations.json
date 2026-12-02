@@ -1,16 +1,16 @@
 {
-  "release_id": "weekly-46532398652",
+  "release_id": "weekly-46832216345",
   "demonstrations": [
     {
       "signal_id": "signal:composite:fire-territory-climate",
       "canonical_key": "composite:fire-territory-climate",
       "signal_type": "COMPOSITE_ENVIRONMENTAL",
       "title": "Atividade de fogo recente + território + clima",
-      "summary": "Foram observados 1127 focos no município Almeirim (PA); o sistema associou contexto meteorológico por proximidade de 106.65 km, sem afirmar causalidade.",
+      "summary": "Foram observados 361 focos no município Portel (PA); o sistema associou contexto meteorológico por proximidade de 1.84 km, sem afirmar causalidade.",
       "source_id": "inpe-queimadas+ibge-localidades-api+open-meteo",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-11-30T22:59:42Z",
-      "occurred_at": "2026-11-30T00:02:00Z",
+      "observed_at": "2026-12-02T07:23:31Z",
+      "occurred_at": "2026-12-02T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
       "domains": [
@@ -28,21 +28,21 @@
         }
       ],
       "observed_fields": {
-        "fire_count": 1127,
+        "fire_count": 361,
         "biome": "Amazônia",
-        "territory_id": "1500503",
+        "territory_id": "1505809",
         "climate_context": {
-          "distance_km": 106.65,
-          "observed_at": "2026-11-30T00:00",
+          "distance_km": 1.84,
+          "observed_at": "2026-12-02T00:00",
           "location": {
-            "latitude": -1.2302285,
-            "longitude": -51.712708
+            "latitude": -2.28471,
+            "longitude": -51.90097
           },
           "values": {
-            "temperature_2m": 26.7,
+            "temperature_2m": 27.7,
             "precipitation": 0.0,
-            "relative_humidity_2m": 86,
-            "wind_speed_10m": 11.5
+            "relative_humidity_2m": 72,
+            "wind_speed_10m": 10.1
           },
           "units": {
             "time": "iso8601",
@@ -55,12 +55,12 @@
         }
       },
       "location": {
-        "latitude": -1.33191,
-        "longitude": -52.66671
+        "latitude": -2.2711,
+        "longitude": -51.9104
       },
       "territory": {
-        "municipality_id": "1500503",
-        "municipality": "Almeirim",
+        "municipality_id": "1505809",
+        "municipality": "Portel",
         "state": "PA",
         "state_name": "Pará",
         "region": "N",
@@ -71,14 +71,16 @@
         "entity_type": "composite_environmental_signal",
         "key": "fire-territory-climate"
       },
-      "related_signals": [],
+      "related_signals": [
+        "signal:environment:inpe-queimadas:ca84e04dc51334db"
+      ],
       "evidence_ids": [
-        "evidence:inpe-queimadas:environment:17262fda8d53cfdc",
+        "evidence:inpe-queimadas:environment:fcde08d0cf1c0bc2",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7",
-        "evidence:open-meteo:environment:b7ae6212e1c07398"
+        "evidence:open-meteo:environment:d87f05ed546e3a4d"
       ],
       "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261130.csv",
+        "inpe-queimadas:success:focos_diario_br_20261202.csv",
         "ibge-localidades-api:success:200",
         "open-meteo:success:4locations"
       ],
@@ -95,11 +97,11 @@
       "canonical_key": "composite:fire-concentration-territory",
       "signal_type": "COMPOSITE_ENVIRONMENTAL",
       "title": "Concentração de fogo por território",
-      "summary": "O agrupamento do arquivo diário encontrou 1127 focos no município Almeirim (PA), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
+      "summary": "O agrupamento do arquivo diário encontrou 361 focos no município Portel (PA), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
       "source_id": "inpe-queimadas+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-11-30T22:59:42Z",
-      "occurred_at": "2026-11-30T00:02:00Z",
+      "observed_at": "2026-12-02T07:23:31Z",
+      "occurred_at": "2026-12-02T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
       "domains": [
@@ -117,19 +119,19 @@
         }
       ],
       "observed_fields": {
-        "fire_count": 1127,
-        "territory_id": "1500503",
+        "fire_count": 361,
+        "territory_id": "1505809",
         "biome": "Amazônia",
-        "frp_total": 6019.8,
-        "latest_occurred_at": "2026-11-30T17:30:00Z"
+        "frp_total": 14167.0,
+        "latest_occurred_at": "2026-12-02T06:40:00Z"
       },
       "location": {
-        "latitude": -1.33191,
-        "longitude": -52.66671
+        "latitude": -2.2711,
+        "longitude": -51.9104
       },
       "territory": {
-        "municipality_id": "1500503",
-        "municipality": "Almeirim",
+        "municipality_id": "1505809",
+        "municipality": "Portel",
         "state": "PA",
         "state_name": "Pará",
         "region": "N",
@@ -140,13 +142,15 @@
         "entity_type": "composite_environmental_signal",
         "key": "fire-concentration-territory"
       },
-      "related_signals": [],
+      "related_signals": [
+        "signal:environment:inpe-queimadas:ca84e04dc51334db"
+      ],
       "evidence_ids": [
-        "evidence:inpe-queimadas:environment:17262fda8d53cfdc",
+        "evidence:inpe-queimadas:environment:fcde08d0cf1c0bc2",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261130.csv",
+        "inpe-queimadas:success:focos_diario_br_20261202.csv",
         "ibge-localidades-api:success:200"
       ],
       "limitations": [
@@ -165,7 +169,7 @@
       "summary": "O snapshot GBIF contém 1 ocorrência(s) associada(s) ao município Alto Caparaó; taxonomia, data, licença e proveniência permanecem nos sinais individuais.",
       "source_id": "gbif-occurrences+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-11-30T22:59:42Z",
+      "observed_at": "2026-12-02T07:23:31Z",
       "occurred_at": "2026-01-31T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
@@ -209,7 +213,7 @@
       },
       "related_signals": [],
       "evidence_ids": [
-        "evidence:gbif-occurrences:environment:d3582989b9c42afe",
+        "evidence:gbif-occurrences:environment:3888a0cd8cfe9e79",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
