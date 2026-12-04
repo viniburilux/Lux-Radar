@@ -1,16 +1,108 @@
 {
-  "release_id": "weekly-47102671056",
+  "release_id": "weekly-47398798721",
   "demonstrations": [
+    {
+      "signal_id": "signal:composite:fire-territory-climate",
+      "canonical_key": "composite:fire-territory-climate",
+      "signal_type": "COMPOSITE_ENVIRONMENTAL",
+      "title": "Atividade de fogo recente + território + clima",
+      "summary": "Foram observados 312 focos no município Prainha (PA); o sistema associou contexto meteorológico por proximidade de 60.67 km, sem afirmar causalidade.",
+      "source_id": "inpe-queimadas+ibge-localidades-api+open-meteo",
+      "source_url": "https://github.com/viniburilux/Lux-Radar",
+      "observed_at": "2026-12-04T18:32:40Z",
+      "occurred_at": "2026-12-04T00:00:00Z",
+      "status": "OBSERVED",
+      "change_type": "UNCHANGED",
+      "domains": [
+        "sustainability"
+      ],
+      "lens_matches": [
+        "sustainability"
+      ],
+      "current_view": false,
+      "observed_item_count": 1,
+      "observed_items": [
+        {
+          "key": "fire-territory-climate",
+          "label": "Atividade de fogo recente + território + clima"
+        }
+      ],
+      "observed_fields": {
+        "fire_count": 312,
+        "biome": "Amazônia",
+        "territory_id": "1506005",
+        "climate_context": {
+          "distance_km": 60.67,
+          "observed_at": "2026-12-04T00:00",
+          "location": {
+            "latitude": -1.1599298,
+            "longitude": -53.23343
+          },
+          "values": {
+            "temperature_2m": 27.3,
+            "precipitation": 0.0,
+            "relative_humidity_2m": 81,
+            "wind_speed_10m": 7.1
+          },
+          "units": {
+            "time": "iso8601",
+            "temperature_2m": "°C",
+            "precipitation": "mm",
+            "relative_humidity_2m": "%",
+            "wind_speed_10m": "km/h"
+          },
+          "forecast": true
+        }
+      },
+      "location": {
+        "latitude": -1.2016,
+        "longitude": -53.7776
+      },
+      "territory": {
+        "municipality_id": "1506005",
+        "municipality": "Prainha",
+        "state": "PA",
+        "state_name": "Pará",
+        "region": "N",
+        "region_name": "Norte",
+        "match_method": "municipality_id"
+      },
+      "subject": {
+        "entity_type": "composite_environmental_signal",
+        "key": "fire-territory-climate"
+      },
+      "related_signals": [
+        "signal:environment:inpe-queimadas:b81b4dea69d4c26b",
+        "signal:environment:inpe-queimadas:8ded5c328b8a6d7b"
+      ],
+      "evidence_ids": [
+        "evidence:inpe-queimadas:environment:6603ebf47060b89e",
+        "evidence:ibge-localidades-api:environment:76ce107a1a239ef7",
+        "evidence:open-meteo:environment:3d4981c4ab870a62"
+      ],
+      "observation_ids": [
+        "inpe-queimadas:success:focos_diario_br_20261204.csv",
+        "ibge-localidades-api:success:200",
+        "open-meteo:success:4locations"
+      ],
+      "limitations": [
+        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
+      ],
+      "provenance": {
+        "method": "deterministic cross-source composition",
+        "source_role": "derived"
+      }
+    },
     {
       "signal_id": "signal:composite:fire-concentration-territory",
       "canonical_key": "composite:fire-concentration-territory",
       "signal_type": "COMPOSITE_ENVIRONMENTAL",
       "title": "Concentração de fogo por território",
-      "summary": "O agrupamento do arquivo diário encontrou 335 focos no município Caracaraí (RR), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
+      "summary": "O agrupamento do arquivo diário encontrou 312 focos no município Prainha (PA), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
       "source_id": "inpe-queimadas+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-03T12:08:39Z",
-      "occurred_at": "2026-12-03T00:00:00Z",
+      "observed_at": "2026-12-04T18:32:40Z",
+      "occurred_at": "2026-12-04T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
       "domains": [
@@ -28,21 +120,21 @@
         }
       ],
       "observed_fields": {
-        "fire_count": 335,
-        "territory_id": "1400209",
+        "fire_count": 312,
+        "territory_id": "1506005",
         "biome": "Amazônia",
-        "frp_total": 9035.4,
-        "latest_occurred_at": "2026-12-03T09:00:00Z"
+        "frp_total": 9427.3,
+        "latest_occurred_at": "2026-12-04T08:10:00Z"
       },
       "location": {
-        "latitude": 1.6315,
-        "longitude": -60.5754
+        "latitude": -1.2016,
+        "longitude": -53.7776
       },
       "territory": {
-        "municipality_id": "1400209",
-        "municipality": "Caracaraí",
-        "state": "RR",
-        "state_name": "Roraima",
+        "municipality_id": "1506005",
+        "municipality": "Prainha",
+        "state": "PA",
+        "state_name": "Pará",
         "region": "N",
         "region_name": "Norte",
         "match_method": "municipality_id"
@@ -52,14 +144,15 @@
         "key": "fire-concentration-territory"
       },
       "related_signals": [
-        "signal:environment:inpe-queimadas:e6ad69e1d099bb00"
+        "signal:environment:inpe-queimadas:b81b4dea69d4c26b",
+        "signal:environment:inpe-queimadas:8ded5c328b8a6d7b"
       ],
       "evidence_ids": [
-        "evidence:inpe-queimadas:environment:ddeff45b36e8207e",
+        "evidence:inpe-queimadas:environment:6603ebf47060b89e",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261203.csv",
+        "inpe-queimadas:success:focos_diario_br_20261204.csv",
         "ibge-localidades-api:success:200"
       ],
       "limitations": [
@@ -78,7 +171,7 @@
       "summary": "O snapshot GBIF contém 1 ocorrência(s) associada(s) ao município Alto Caparaó; taxonomia, data, licença e proveniência permanecem nos sinais individuais.",
       "source_id": "gbif-occurrences+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-03T12:08:39Z",
+      "observed_at": "2026-12-04T18:32:40Z",
       "occurred_at": "2026-01-31T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
@@ -122,7 +215,7 @@
       },
       "related_signals": [],
       "evidence_ids": [
-        "evidence:gbif-occurrences:environment:f1e5386e4911f86d",
+        "evidence:gbif-occurrences:environment:0fe794e21d49efe8",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
