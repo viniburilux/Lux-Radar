@@ -1,5 +1,5 @@
 {
-  "release_id": "weekly-47398798721",
+  "release_id": "weekly-47554092919",
   "opportunities": [
     {
       "opportunity_id": "opportunity-b49d91da43e099ef",
@@ -52,9 +52,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-04T18:32:40Z",
+      "updated_at": "2026-12-05T18:30:32Z",
       "first_seen_at": "2026-08-26T03:47:16Z",
-      "last_seen_at": "2026-12-04T18:32:40Z",
+      "last_seen_at": "2026-12-05T18:30:32Z",
       "evidence": [
         "evidence:cnpq-chamadas:detail:686d96cad2975e29"
       ],
@@ -186,17 +186,13 @@
       "change_type": "UNCHANGED"
     },
     {
-      "opportunity_id": "opportunity-7f9057cba96257f6",
-      "canonical_key": "pdf:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
-      "title": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
-      "description": "COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR CHAMADA PÚBLICA PARA ENVIO DE PROPOSTA DE CURSO NOVO EDITAL N° 20/2026 PROCESSO Nº 23038.000631/2023-00 A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR - CAPES , no uso das atribuições que lhes são conferidas pelo art. 39, do Anexo I, do Estatuto da CAPES, aprovado pelo Decreto nº 12.802, de 26 de dezembro de 2025, torna pública a submissão de propostas de curso novos, conforme a legislação vigente e as condições a seguir estabelecidas. 1 . OBJETIVO 1 . 1 . Avaliar proposta de curso novo em nível de mestrado e/ou doutorado por esta Fundação como condição para o recebimento de autorização para oferta de programa de pós-graduação stricto sensu em território nacional. 1 . 2 . Será aceita proposta de curso novo para a modalidade de programa acadêmico ou profissional. 1 . 3 . Será aceita proposta de curso novo para a modalidade de ensino presencial ou a distância. 1 . 4 . Será aceita proposta de curso novo na forma de atuação singular ou em forma associativa. 1 . 5 . Os programas de pós-graduação stricto sensu aprovados pela CAPES que tenham somente um nível e ainda não passaram por Avaliação Quadrienal poderão apresentar propostas de curso novo para o nível complementar, seja ele de mestrado ou de doutorado. 1 . 6 . A proposta de curso novo vinculada a programa de pós-graduação stricto sensu - PPG preexistente deverá ser submetida na mesma modalidade de programa e na mesma modalidade de ensino à qual se vincula. 1 . 6 . 1 . Quando a proposta apresentada for em forma associativa, a Instituiçã",
+      "opportunity_id": "opportunity-5f189704ef5856a7",
+      "canonical_key": "pdf:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "title": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026 - Alteração",
+      "description": "COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR CHAMADA PÚBLICA PARA ENVIO DE PROPOSTA DE CURSO NOVO EDITAL N° 20/2026 - ALTERAÇÃO PROCESSO Nº 23038.000631/2023-00 A COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR (CAPES), instituída como Fundação Pública pela Lei nº 8.405, de 09 de janeiro de 1992, regida pelo Estatuto aprovado pelo Decreto nº 12.802, de 26 de dezembro de 2025, neste ato representada por seu Presidente Substituto, torna pública a alteração do Edital nº 20/2026 - Chamada Pública para Envio de Proposta de Curso Novo (APCN), publicado no Diário Oficial da União, Seção 3, nº 119, de 29 de junho de 2026. 1 . NO ITEM 2.8 1 . 1 . Onde se lê: As solicitações de cadastro ou de atualização cadastral deverão ser encaminhadas até as 18h do dia 19 de novembro de 2026 . 1 . 2 . Leia-se: As solicitações de cadastro ou de atualização cadastral deverão ser encaminhadas até as 18h do dia 18 de janeiro de 2027 . 2 . NO ITEM 4.3 2 . 1 . Onde se lê: A submissão deverá ser feita no período de 24 de agosto de 2026 até as 18h do dia 18 de dezembro de 2026. 2 . 2 . Leia-se: A submissão deverá ser feita no período de 24 de agosto de 2026 até as 18h do dia 17 de fevereiro de 2027 . 3 . NO ITEM 5.2.3. 3 . 1 . Onde se lê: Esta etapa ocorrerá a partir de janeiro de 2027 3 . 2 . Leia-se: Esta etapa ocorrerá a partir de março de 2027 . 4 . NO ITEM 5.3.2. 4 . 1 . Onde se lê: Esta etapa ocorrerá a partir de janeiro de 2027. 4 . 2 . Leia-se: Esta etapa ocorrerá a partir de março de 2027 . 5 . NO ANEXO Edital 20/2026 - Alteração (2930362) SEI 23038.000631/2023-00 / pg",
       "organization": "CAPES",
-      "type": "research_call",
-      "domains": [
-        "education",
-        "research",
-        "territory"
-      ],
+      "type": "call",
+      "domains": [],
       "source_domains": [
         "education",
         "innovation",
@@ -220,17 +216,17 @@
           "official_url": true
         }
       },
-      "official_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
-      "official_pdf_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "official_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "official_pdf_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
       "source_id": "capes-editais",
       "source_role": "primary",
       "source_roles": [
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-04T18:32:40Z",
+      "updated_at": "2026-12-05T18:30:32Z",
       "first_seen_at": "2026-08-26T03:39:09Z",
-      "last_seen_at": "2026-12-04T18:32:40Z",
+      "last_seen_at": "2026-12-05T18:30:32Z",
       "evidence": [
         "evidence:capes-editais:detail:1b21d9101af0a9cf",
         "evidence:capes-editais:detail:8d46773935fe64ac"
@@ -374,13 +370,19 @@
           "after": {
             "status": "OPEN"
           }
+        },
+        {
+          "at": "2026-12-05T18:30:32Z",
+          "event": "updated",
+          "before": {
+            "status": "OPEN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
         }
       ],
-      "lens_matches": [
-        "education",
-        "research",
-        "territory"
-      ],
+      "lens_matches": [],
       "lifecycle_state": "CLOSING_SOON",
       "experience_type": "OPPORTUNITY",
       "current_view": true,
@@ -428,19 +430,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-04T18:32:40Z",
+      "updated_at": "2026-12-05T18:30:32Z",
       "first_seen_at": "2026-08-26T00:12:06Z",
-      "last_seen_at": "2026-12-04T18:32:40Z",
+      "last_seen_at": "2026-12-05T18:30:32Z",
       "evidence": [
-        "evidence:capes-editais:detail:709c6df0ceaf9299"
+        "evidence:capes-editais:detail:f642736fa4682a1e"
       ],
       "evidence_ids": [
-        "evidence:capes-editais:detail:709c6df0ceaf9299"
+        "evidence:capes-editais:detail:f642736fa4682a1e"
       ],
       "provenance": {
         "observation_ids": [
           "capes-editais:success:200",
-          "capes-editais:detail:709c6df0ceaf9299"
+          "capes-editais:detail:f642736fa4682a1e"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -593,113 +595,6 @@
       "change_type": "UNCHANGED"
     },
     {
-      "opportunity_id": "opportunity-60103cab02314564",
-      "canonical_key": "url:https://chamadas.funbio.org.br/articulacao-institucional",
-      "title": "Chamada de Projetos 11/2026 - Articulação Institucional",
-      "description": "Articulação Institucional e Governança Ambiental para o Desenvolvimento Sustentável do Litoral Paranaense",
-      "organization": "FUNBIO",
-      "type": "research_call",
-      "domains": [
-        "education",
-        "research",
-        "sustainability"
-      ],
-      "source_domains": [
-        "biodiversity",
-        "communities",
-        "conservation",
-        "sustainability",
-        "water"
-      ],
-      "territories": [
-        "BR"
-      ],
-      "eligibility": [
-        "Público-alvo Organizações da sociedade civil, instituições de pesquisa, universidades, fundações, associações e dema Prazo para submissão Até 04 de dezembro de 2026, às 23h45 (horário de Brasília) 20 de outubro de 2026 Publicação da Chamada de Projetos 11/2026 27 de novembro de 2026 Prazo para dúvidas 04 de dez"
-      ],
-      "funding": {
-        "amount": 1000000.0,
-        "currency": "BRL",
-        "raw": "R$ 1.000.000,00"
-      },
-      "deadline": "2026-12-04T23:59:59Z",
-      "status": "OPEN",
-      "verification": {
-        "state": "OPEN",
-        "reason": "Official evidence establishes that the opportunity is temporally open; secondary enrichment fields may remain unknown.",
-        "critical_fields": {
-          "title": true,
-          "organization": true,
-          "deadline": true,
-          "eligibility": true,
-          "official_url": true
-        }
-      },
-      "official_url": "https://chamadas.funbio.org.br/articulacao-institucional",
-      "official_pdf_url": null,
-      "source_id": "funbio-chamadas",
-      "source_role": "primary",
-      "source_roles": [
-        "primary"
-      ],
-      "published_at": null,
-      "updated_at": "2026-12-04T18:32:40Z",
-      "first_seen_at": "2026-10-21T14:45:23Z",
-      "last_seen_at": "2026-12-04T18:32:40Z",
-      "evidence": [
-        "evidence:funbio-chamadas:detail:717183c065ae9570"
-      ],
-      "evidence_ids": [
-        "evidence:funbio-chamadas:detail:717183c065ae9570"
-      ],
-      "provenance": {
-        "observation_ids": [
-          "funbio-chamadas:success:200",
-          "funbio-chamadas:detail:717183c065ae9570"
-        ],
-        "method": "detail follow-up and claim-preserving extraction",
-        "limitations": [
-          "Detail extraction is claim-preserving and does not publish the complete third-party document."
-        ]
-      },
-      "confidence": 0.55,
-      "sources": [
-        "funbio-chamadas"
-      ],
-      "history": [
-        {
-          "at": "2026-10-21T14:45:23Z",
-          "event": "first_seen",
-          "status": "OPEN"
-        },
-        {
-          "at": "2026-12-02T07:23:31Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-12-03T12:08:39Z",
-          "event": "updated",
-          "before": {
-            "status": "UNKNOWN"
-          },
-          "after": {
-            "status": "OPEN"
-          }
-        }
-      ],
-      "lens_matches": [
-        "education",
-        "research",
-        "sustainability"
-      ],
-      "lifecycle_state": "CLOSING_SOON",
-      "experience_type": "OPPORTUNITY",
-      "current_view": true,
-      "reason_code": "current_opportunity",
-      "change_type": "UNCHANGED"
-    },
-    {
       "opportunity_id": "opportunity-ae4c285a815b4fad",
       "canonical_key": "pdf:https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
       "title": "Edital de Chamamento Público nº 05/2026 — Feiras de multiprodutos",
@@ -745,9 +640,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-04T18:32:40Z",
+      "updated_at": "2026-12-05T18:30:32Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-04T18:32:40Z",
+      "last_seen_at": "2026-12-05T18:30:32Z",
       "evidence": [
         "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
       ],
@@ -851,9 +746,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-04T18:32:40Z",
+      "updated_at": "2026-12-05T18:30:32Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-04T18:32:40Z",
+      "last_seen_at": "2026-12-05T18:30:32Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
@@ -897,10 +792,9 @@
       "title": "Edital CNPq Petrobras 31/2026 – Projeto Inspiração 2026",
       "description": "Instituições de ciência, universidades sem fins lucrativos e ONGs podem captar R$ 30,2 mi no edital CHAMADA PÚBLICA CNPq/Petrobras 31/2026, com inscrições até",
       "organization": "Capitaai",
-      "type": "grant",
+      "type": "research_call",
       "domains": [
         "education",
-        "financing",
         "research"
       ],
       "source_domains": [
@@ -943,19 +837,19 @@
         "curator"
       ],
       "published_at": null,
-      "updated_at": "2026-12-04T18:32:40Z",
+      "updated_at": "2026-12-05T18:30:32Z",
       "first_seen_at": "2026-10-28T16:21:11Z",
-      "last_seen_at": "2026-12-04T18:32:40Z",
+      "last_seen_at": "2026-12-05T18:30:32Z",
       "evidence": [
-        "evidence:capitaai-meio-ambiente:detail:58bc3ba84639330a"
+        "evidence:capitaai-meio-ambiente:detail:6a4d847617976ef4"
       ],
       "evidence_ids": [
-        "evidence:capitaai-meio-ambiente:detail:58bc3ba84639330a"
+        "evidence:capitaai-meio-ambiente:detail:6a4d847617976ef4"
       ],
       "provenance": {
         "observation_ids": [
           "capitaai-meio-ambiente:success:200",
-          "capitaai-meio-ambiente:detail:58bc3ba84639330a"
+          "capitaai-meio-ambiente:detail:6a4d847617976ef4"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -1205,7 +1099,6 @@
       ],
       "lens_matches": [
         "education",
-        "financing",
         "research"
       ],
       "lifecycle_state": "CLOSING_SOON",
