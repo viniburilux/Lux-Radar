@@ -1,5 +1,5 @@
 {
-  "release_id": "weekly-47554092919",
+  "release_id": "weekly-47684902140",
   "opportunities": [
     {
       "opportunity_id": "opportunity-b49d91da43e099ef",
@@ -52,9 +52,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-05T18:30:32Z",
+      "updated_at": "2026-12-06T18:23:13Z",
       "first_seen_at": "2026-08-26T03:47:16Z",
-      "last_seen_at": "2026-12-05T18:30:32Z",
+      "last_seen_at": "2026-12-06T18:23:13Z",
       "evidence": [
         "evidence:cnpq-chamadas:detail:686d96cad2975e29"
       ],
@@ -224,9 +224,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-05T18:30:32Z",
+      "updated_at": "2026-12-06T18:23:13Z",
       "first_seen_at": "2026-08-26T03:39:09Z",
-      "last_seen_at": "2026-12-05T18:30:32Z",
+      "last_seen_at": "2026-12-06T18:23:13Z",
       "evidence": [
         "evidence:capes-editais:detail:1b21d9101af0a9cf",
         "evidence:capes-editais:detail:8d46773935fe64ac"
@@ -387,7 +387,7 @@
       "experience_type": "OPPORTUNITY",
       "current_view": true,
       "reason_code": "current_opportunity",
-      "change_type": "UPDATED"
+      "change_type": "UNCHANGED"
     },
     {
       "opportunity_id": "opportunity-38ffcc5c9d88ba5c",
@@ -430,19 +430,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-05T18:30:32Z",
+      "updated_at": "2026-12-06T18:23:13Z",
       "first_seen_at": "2026-08-26T00:12:06Z",
-      "last_seen_at": "2026-12-05T18:30:32Z",
+      "last_seen_at": "2026-12-06T18:23:13Z",
       "evidence": [
-        "evidence:capes-editais:detail:f642736fa4682a1e"
+        "evidence:capes-editais:detail:ff548f65fb8ea97e"
       ],
       "evidence_ids": [
-        "evidence:capes-editais:detail:f642736fa4682a1e"
+        "evidence:capes-editais:detail:ff548f65fb8ea97e"
       ],
       "provenance": {
         "observation_ids": [
           "capes-editais:success:200",
-          "capes-editais:detail:f642736fa4682a1e"
+          "capes-editais:detail:ff548f65fb8ea97e"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -640,9 +640,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-05T18:30:32Z",
+      "updated_at": "2026-12-06T18:23:13Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-05T18:30:32Z",
+      "last_seen_at": "2026-12-06T18:23:13Z",
       "evidence": [
         "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
       ],
@@ -746,9 +746,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-05T18:30:32Z",
+      "updated_at": "2026-12-06T18:23:13Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-05T18:30:32Z",
+      "last_seen_at": "2026-12-06T18:23:13Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
@@ -837,19 +837,19 @@
         "curator"
       ],
       "published_at": null,
-      "updated_at": "2026-12-05T18:30:32Z",
+      "updated_at": "2026-12-06T18:23:13Z",
       "first_seen_at": "2026-10-28T16:21:11Z",
-      "last_seen_at": "2026-12-05T18:30:32Z",
+      "last_seen_at": "2026-12-06T18:23:13Z",
       "evidence": [
-        "evidence:capitaai-meio-ambiente:detail:6a4d847617976ef4"
+        "evidence:capitaai-meio-ambiente:detail:9fc0ac251e3efa14"
       ],
       "evidence_ids": [
-        "evidence:capitaai-meio-ambiente:detail:6a4d847617976ef4"
+        "evidence:capitaai-meio-ambiente:detail:9fc0ac251e3efa14"
       ],
       "provenance": {
         "observation_ids": [
           "capitaai-meio-ambiente:success:200",
-          "capitaai-meio-ambiente:detail:6a4d847617976ef4"
+          "capitaai-meio-ambiente:detail:9fc0ac251e3efa14"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
