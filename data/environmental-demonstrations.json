@@ -1,16 +1,105 @@
 {
-  "release_id": "weekly-47684902140",
+  "release_id": "weekly-47944463500",
   "demonstrations": [
+    {
+      "signal_id": "signal:composite:fire-territory-climate",
+      "canonical_key": "composite:fire-territory-climate",
+      "signal_type": "COMPOSITE_ENVIRONMENTAL",
+      "title": "Atividade de fogo recente + território + clima",
+      "summary": "Foram observados 313 focos no município Vila Bela da Santíssima Trindade (MT); o sistema associou contexto meteorológico por proximidade de 1.91 km, sem afirmar causalidade.",
+      "source_id": "inpe-queimadas+ibge-localidades-api+open-meteo",
+      "source_url": "https://github.com/viniburilux/Lux-Radar",
+      "observed_at": "2026-12-07T23:27:12Z",
+      "occurred_at": "2026-12-07T00:00:00Z",
+      "status": "OBSERVED",
+      "change_type": "UNCHANGED",
+      "domains": [
+        "sustainability"
+      ],
+      "lens_matches": [
+        "sustainability"
+      ],
+      "current_view": false,
+      "observed_item_count": 1,
+      "observed_items": [
+        {
+          "key": "fire-territory-climate",
+          "label": "Atividade de fogo recente + território + clima"
+        }
+      ],
+      "observed_fields": {
+        "fire_count": 313,
+        "biome": "Amazônia",
+        "territory_id": "5105507",
+        "climate_context": {
+          "distance_km": 1.91,
+          "observed_at": "2026-12-07T00:00",
+          "location": {
+            "latitude": -16.063269,
+            "longitude": -60.085236
+          },
+          "values": {
+            "temperature_2m": 28.1,
+            "precipitation": 0.0,
+            "relative_humidity_2m": 74,
+            "wind_speed_10m": 13.3
+          },
+          "units": {
+            "time": "iso8601",
+            "temperature_2m": "°C",
+            "precipitation": "mm",
+            "relative_humidity_2m": "%",
+            "wind_speed_10m": "km/h"
+          },
+          "forecast": true
+        }
+      },
+      "location": {
+        "latitude": -16.0471,
+        "longitude": -60.0792
+      },
+      "territory": {
+        "municipality_id": "5105507",
+        "municipality": "Vila Bela da Santíssima Trindade",
+        "state": "MT",
+        "state_name": "Mato Grosso",
+        "region": "CO",
+        "region_name": "Centro-Oeste",
+        "match_method": "municipality_id"
+      },
+      "subject": {
+        "entity_type": "composite_environmental_signal",
+        "key": "fire-territory-climate"
+      },
+      "related_signals": [],
+      "evidence_ids": [
+        "evidence:inpe-queimadas:environment:1e0fc00de976b6ab",
+        "evidence:ibge-localidades-api:environment:76ce107a1a239ef7",
+        "evidence:open-meteo:environment:06e6fde0fe8b430e"
+      ],
+      "observation_ids": [
+        "inpe-queimadas:success:focos_diario_br_20261207.csv",
+        "ibge-localidades-api:success:200",
+        "open-meteo:success:4locations"
+      ],
+      "limitations": [
+        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
+      ],
+      "provenance": {
+        "method": "deterministic cross-source composition",
+        "source_role": "derived"
+      }
+    },
     {
       "signal_id": "signal:composite:fire-concentration-territory",
       "canonical_key": "composite:fire-concentration-territory",
       "signal_type": "COMPOSITE_ENVIRONMENTAL",
       "title": "Concentração de fogo por território",
-      "summary": "O agrupamento do arquivo diário encontrou 78 focos no município Pacajá (PA), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
+      "summary": "O agrupamento do arquivo diário encontrou 313 focos no município Vila Bela da Santíssima Trindade (MT), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
       "source_id": "inpe-queimadas+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-06T18:23:13Z",
-      "occurred_at": "2026-12-06T00:00:00Z",
+      "observed_at": "2026-12-07T23:27:12Z",
+      "occurred_at": "2026-12-07T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
       "domains": [
@@ -28,40 +117,36 @@
         }
       ],
       "observed_fields": {
-        "fire_count": 78,
-        "territory_id": "1505486",
+        "fire_count": 313,
+        "territory_id": "5105507",
         "biome": "Amazônia",
-        "frp_total": 2548.8,
-        "latest_occurred_at": "2026-12-06T04:38:00Z"
+        "frp_total": 43503.2,
+        "latest_occurred_at": "2026-12-07T22:20:00Z"
       },
       "location": {
-        "latitude": -3.5663,
-        "longitude": -50.5889
+        "latitude": -16.0471,
+        "longitude": -60.0792
       },
       "territory": {
-        "municipality_id": "1505486",
-        "municipality": "Pacajá",
-        "state": "PA",
-        "state_name": "Pará",
-        "region": "N",
-        "region_name": "Norte",
+        "municipality_id": "5105507",
+        "municipality": "Vila Bela da Santíssima Trindade",
+        "state": "MT",
+        "state_name": "Mato Grosso",
+        "region": "CO",
+        "region_name": "Centro-Oeste",
         "match_method": "municipality_id"
       },
       "subject": {
         "entity_type": "composite_environmental_signal",
         "key": "fire-concentration-territory"
       },
-      "related_signals": [
-        "signal:environment:inpe-queimadas:dbe09ceda303ae66",
-        "signal:environment:inpe-queimadas:f261191aa047dfde",
-        "signal:environment:inpe-queimadas:03143e5144722095"
-      ],
+      "related_signals": [],
       "evidence_ids": [
-        "evidence:inpe-queimadas:environment:2e4885bcce5261e6",
+        "evidence:inpe-queimadas:environment:1e0fc00de976b6ab",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261206.csv",
+        "inpe-queimadas:success:focos_diario_br_20261207.csv",
         "ibge-localidades-api:success:200"
       ],
       "limitations": [
@@ -80,7 +165,7 @@
       "summary": "O snapshot GBIF contém 1 ocorrência(s) associada(s) ao município Alto Caparaó; taxonomia, data, licença e proveniência permanecem nos sinais individuais.",
       "source_id": "gbif-occurrences+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-06T18:23:13Z",
+      "observed_at": "2026-12-07T23:27:12Z",
       "occurred_at": "2026-01-31T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
@@ -124,7 +209,7 @@
       },
       "related_signals": [],
       "evidence_ids": [
-        "evidence:gbif-occurrences:environment:babfd520250eb218",
+        "evidence:gbif-occurrences:environment:da8a247764cad6d2",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
