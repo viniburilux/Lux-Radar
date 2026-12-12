@@ -1,4 +1,145 @@
 {
-  "release_id": "weekly-48702116625",
-  "demonstrations": []
+  "release_id": "weekly-48922247126",
+  "demonstrations": [
+    {
+      "signal_id": "signal:composite:fire-concentration-territory",
+      "canonical_key": "composite:fire-concentration-territory",
+      "signal_type": "COMPOSITE_ENVIRONMENTAL",
+      "title": "Concentração de fogo por território",
+      "summary": "O agrupamento do arquivo diário encontrou 38 focos no município Caracaraí (RR), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
+      "source_id": "inpe-queimadas+ibge-localidades-api",
+      "source_url": "https://github.com/viniburilux/Lux-Radar",
+      "observed_at": "2026-12-12T02:57:34Z",
+      "occurred_at": "2026-12-12T00:00:00Z",
+      "status": "OBSERVED",
+      "change_type": "UNCHANGED",
+      "domains": [
+        "sustainability"
+      ],
+      "lens_matches": [
+        "sustainability"
+      ],
+      "current_view": false,
+      "observed_item_count": 1,
+      "observed_items": [
+        {
+          "key": "fire-concentration-territory",
+          "label": "Concentração de fogo por território"
+        }
+      ],
+      "observed_fields": {
+        "fire_count": 38,
+        "territory_id": "1400209",
+        "biome": "Amazônia",
+        "frp_total": 2062.1,
+        "latest_occurred_at": "2026-12-12T01:40:00Z"
+      },
+      "location": {
+        "latitude": 1.5586,
+        "longitude": -60.5381
+      },
+      "territory": {
+        "municipality_id": "1400209",
+        "municipality": "Caracaraí",
+        "state": "RR",
+        "state_name": "Roraima",
+        "region": "N",
+        "region_name": "Norte",
+        "match_method": "municipality_id"
+      },
+      "subject": {
+        "entity_type": "composite_environmental_signal",
+        "key": "fire-concentration-territory"
+      },
+      "related_signals": [
+        "signal:environment:inpe-queimadas:e817f2cf6aa25b32",
+        "signal:environment:inpe-queimadas:c85291ad7b237eb8",
+        "signal:environment:inpe-queimadas:b9efa3b008de4dd2",
+        "signal:environment:inpe-queimadas:bd2c94a7aa6d147d",
+        "signal:environment:inpe-queimadas:c6fd7a640085364f"
+      ],
+      "evidence_ids": [
+        "evidence:inpe-queimadas:environment:7839a4b0df56df1c",
+        "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
+      ],
+      "observation_ids": [
+        "inpe-queimadas:success:focos_diario_br_20261212.csv",
+        "ibge-localidades-api:success:200"
+      ],
+      "limitations": [
+        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
+      ],
+      "provenance": {
+        "method": "deterministic cross-source composition",
+        "source_role": "derived"
+      }
+    },
+    {
+      "signal_id": "signal:composite:biodiversity-territory",
+      "canonical_key": "composite:biodiversity-territory",
+      "signal_type": "COMPOSITE_ENVIRONMENTAL",
+      "title": "Ocorrências de biodiversidade + território",
+      "summary": "O snapshot GBIF contém 1 ocorrência(s) associada(s) ao município Alto Caparaó; taxonomia, data, licença e proveniência permanecem nos sinais individuais.",
+      "source_id": "gbif-occurrences+ibge-localidades-api",
+      "source_url": "https://github.com/viniburilux/Lux-Radar",
+      "observed_at": "2026-12-12T02:57:34Z",
+      "occurred_at": "2026-01-31T00:00:00Z",
+      "status": "OBSERVED",
+      "change_type": "UNCHANGED",
+      "domains": [
+        "sustainability"
+      ],
+      "lens_matches": [
+        "sustainability"
+      ],
+      "current_view": false,
+      "observed_item_count": 1,
+      "observed_items": [
+        {
+          "key": "biodiversity-territory",
+          "label": "Ocorrências de biodiversidade + território"
+        }
+      ],
+      "observed_fields": {
+        "occurrence_count": 1,
+        "territory_id": "3102050",
+        "taxa": [
+          "Rhinella Fitzinger, 1826"
+        ]
+      },
+      "location": {
+        "latitude": -20.445528,
+        "longitude": -41.873111
+      },
+      "territory": {
+        "municipality_id": "3102050",
+        "municipality": "Alto Caparaó",
+        "state": "MG",
+        "state_name": "Minas Gerais",
+        "region": "SE",
+        "region_name": "Sudeste",
+        "match_method": "municipality_name_state"
+      },
+      "subject": {
+        "entity_type": "composite_environmental_signal",
+        "key": "biodiversity-territory"
+      },
+      "related_signals": [],
+      "evidence_ids": [
+        "evidence:gbif-occurrences:environment:bf188e2a96cd3aee",
+        "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
+      ],
+      "observation_ids": [
+        "gbif-occurrences:success:200",
+        "ibge-localidades-api:success:200"
+      ],
+      "limitations": [
+        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
+      ],
+      "provenance": {
+        "method": "deterministic cross-source composition",
+        "source_role": "derived"
+      }
+    }
+  ]
 }
