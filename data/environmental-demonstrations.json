@@ -1,79 +1,6 @@
 {
-  "release_id": "weekly-48922247126",
+  "release_id": "weekly-49052269404",
   "demonstrations": [
-    {
-      "signal_id": "signal:composite:fire-concentration-territory",
-      "canonical_key": "composite:fire-concentration-territory",
-      "signal_type": "COMPOSITE_ENVIRONMENTAL",
-      "title": "Concentração de fogo por território",
-      "summary": "O agrupamento do arquivo diário encontrou 38 focos no município Caracaraí (RR), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
-      "source_id": "inpe-queimadas+ibge-localidades-api",
-      "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-12T02:57:34Z",
-      "occurred_at": "2026-12-12T00:00:00Z",
-      "status": "OBSERVED",
-      "change_type": "UNCHANGED",
-      "domains": [
-        "sustainability"
-      ],
-      "lens_matches": [
-        "sustainability"
-      ],
-      "current_view": false,
-      "observed_item_count": 1,
-      "observed_items": [
-        {
-          "key": "fire-concentration-territory",
-          "label": "Concentração de fogo por território"
-        }
-      ],
-      "observed_fields": {
-        "fire_count": 38,
-        "territory_id": "1400209",
-        "biome": "Amazônia",
-        "frp_total": 2062.1,
-        "latest_occurred_at": "2026-12-12T01:40:00Z"
-      },
-      "location": {
-        "latitude": 1.5586,
-        "longitude": -60.5381
-      },
-      "territory": {
-        "municipality_id": "1400209",
-        "municipality": "Caracaraí",
-        "state": "RR",
-        "state_name": "Roraima",
-        "region": "N",
-        "region_name": "Norte",
-        "match_method": "municipality_id"
-      },
-      "subject": {
-        "entity_type": "composite_environmental_signal",
-        "key": "fire-concentration-territory"
-      },
-      "related_signals": [
-        "signal:environment:inpe-queimadas:e817f2cf6aa25b32",
-        "signal:environment:inpe-queimadas:c85291ad7b237eb8",
-        "signal:environment:inpe-queimadas:b9efa3b008de4dd2",
-        "signal:environment:inpe-queimadas:bd2c94a7aa6d147d",
-        "signal:environment:inpe-queimadas:c6fd7a640085364f"
-      ],
-      "evidence_ids": [
-        "evidence:inpe-queimadas:environment:7839a4b0df56df1c",
-        "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
-      ],
-      "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261212.csv",
-        "ibge-localidades-api:success:200"
-      ],
-      "limitations": [
-        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
-      ],
-      "provenance": {
-        "method": "deterministic cross-source composition",
-        "source_role": "derived"
-      }
-    },
     {
       "signal_id": "signal:composite:biodiversity-territory",
       "canonical_key": "composite:biodiversity-territory",
@@ -82,7 +9,7 @@
       "summary": "O snapshot GBIF contém 1 ocorrência(s) associada(s) ao município Alto Caparaó; taxonomia, data, licença e proveniência permanecem nos sinais individuais.",
       "source_id": "gbif-occurrences+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-12T02:57:34Z",
+      "observed_at": "2026-12-13T01:40:09Z",
       "occurred_at": "2026-01-31T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
@@ -126,12 +53,166 @@
       },
       "related_signals": [],
       "evidence_ids": [
-        "evidence:gbif-occurrences:environment:bf188e2a96cd3aee",
+        "evidence:gbif-occurrences:environment:e9312c82d6a871b8",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
         "gbif-occurrences:success:200",
         "ibge-localidades-api:success:200"
+      ],
+      "limitations": [
+        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
+      ],
+      "provenance": {
+        "method": "deterministic cross-source composition",
+        "source_role": "derived"
+      }
+    },
+    {
+      "signal_id": "signal:composite:eonet-climate-EONET_27005",
+      "canonical_key": "composite:eonet-climate-EONET_27005",
+      "signal_type": "COMPOSITE_ENVIRONMENTAL",
+      "title": "Evento natural + contexto climático",
+      "summary": "O evento natural Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington foi associado a um ponto climático próximo (1.27 km) apenas como contexto temporal/espacial.",
+      "source_id": "nasa-eonet+open-meteo",
+      "source_url": "https://github.com/viniburilux/Lux-Radar",
+      "observed_at": "2026-12-13T01:40:09Z",
+      "occurred_at": "2026-12-08T12:38:00Z",
+      "status": "OBSERVED",
+      "change_type": "UNCHANGED",
+      "domains": [
+        "sustainability"
+      ],
+      "lens_matches": [
+        "sustainability"
+      ],
+      "current_view": false,
+      "observed_item_count": 1,
+      "observed_items": [
+        {
+          "key": "eonet-climate-EONET_27005",
+          "label": "Evento natural + contexto climático"
+        }
+      ],
+      "observed_fields": {
+        "event_id": "EONET_27005",
+        "climate_context": {
+          "distance_km": 1.27,
+          "observed_at": "2026-12-13T00:00",
+          "location": {
+            "latitude": 48.80318,
+            "longitude": -117.51564
+          },
+          "values": {
+            "temperature_2m": -6.5,
+            "precipitation": 0.0,
+            "relative_humidity_2m": 67,
+            "wind_speed_10m": 11.2
+          },
+          "units": {
+            "time": "iso8601",
+            "temperature_2m": "°C",
+            "precipitation": "mm",
+            "relative_humidity_2m": "%",
+            "wind_speed_10m": "km/h"
+          },
+          "forecast": true
+        }
+      },
+      "location": {
+        "latitude": 48.808126,
+        "longitude": -117.531232
+      },
+      "territory": null,
+      "subject": {
+        "entity_type": "composite_environmental_signal",
+        "key": "eonet-climate-EONET_27005"
+      },
+      "related_signals": [],
+      "evidence_ids": [
+        "evidence:nasa-eonet:environment:a29eaa87ebd74b62",
+        "evidence:open-meteo:environment:32c77e6cf4c17010"
+      ],
+      "observation_ids": [
+        "nasa-eonet:success:200",
+        "open-meteo:success:4locations"
+      ],
+      "limitations": [
+        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
+      ],
+      "provenance": {
+        "method": "deterministic cross-source composition",
+        "source_role": "derived"
+      }
+    },
+    {
+      "signal_id": "signal:composite:eonet-climate-EONET_26968",
+      "canonical_key": "composite:eonet-climate-EONET_26968",
+      "signal_type": "COMPOSITE_ENVIRONMENTAL",
+      "title": "Evento natural + contexto climático",
+      "summary": "O evento natural Tropical Cyclone Kaani foi associado a um ponto climático próximo (2.75 km) apenas como contexto temporal/espacial.",
+      "source_id": "nasa-eonet+open-meteo",
+      "source_url": "https://github.com/viniburilux/Lux-Radar",
+      "observed_at": "2026-12-13T01:40:09Z",
+      "occurred_at": "2026-12-11T06:00:00Z",
+      "status": "OBSERVED",
+      "change_type": "UNCHANGED",
+      "domains": [
+        "sustainability"
+      ],
+      "lens_matches": [
+        "sustainability"
+      ],
+      "current_view": false,
+      "observed_item_count": 1,
+      "observed_items": [
+        {
+          "key": "eonet-climate-EONET_26968",
+          "label": "Evento natural + contexto climático"
+        }
+      ],
+      "observed_fields": {
+        "event_id": "EONET_26968",
+        "climate_context": {
+          "distance_km": 2.75,
+          "observed_at": "2026-12-13T00:00",
+          "location": {
+            "latitude": 2.28471,
+            "longitude": 72.81949
+          },
+          "values": {
+            "temperature_2m": 27.0,
+            "precipitation": 2.0,
+            "relative_humidity_2m": 83,
+            "wind_speed_10m": 14.1
+          },
+          "units": {
+            "time": "iso8601",
+            "temperature_2m": "°C",
+            "precipitation": "mm",
+            "relative_humidity_2m": "%",
+            "wind_speed_10m": "km/h"
+          },
+          "forecast": true
+        }
+      },
+      "location": {
+        "latitude": 2.3,
+        "longitude": 72.8
+      },
+      "territory": null,
+      "subject": {
+        "entity_type": "composite_environmental_signal",
+        "key": "eonet-climate-EONET_26968"
+      },
+      "related_signals": [],
+      "evidence_ids": [
+        "evidence:nasa-eonet:environment:a29eaa87ebd74b62",
+        "evidence:open-meteo:environment:32c77e6cf4c17010"
+      ],
+      "observation_ids": [
+        "nasa-eonet:success:200",
+        "open-meteo:success:4locations"
       ],
       "limitations": [
         "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."

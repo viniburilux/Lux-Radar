@@ -1,5 +1,5 @@
 {
-  "release_id": "weekly-48922247126",
+  "release_id": "weekly-49052269404",
   "opportunities": [
     {
       "opportunity_id": "opportunity-b49d91da43e099ef",
@@ -52,9 +52,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-12T02:57:34Z",
+      "updated_at": "2026-12-13T01:40:09Z",
       "first_seen_at": "2026-08-26T03:47:16Z",
-      "last_seen_at": "2026-12-12T02:57:34Z",
+      "last_seen_at": "2026-12-13T01:40:09Z",
       "evidence": [
         "evidence:cnpq-chamadas:detail:808261e3af8be80f"
       ],
@@ -224,9 +224,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-12T02:57:34Z",
+      "updated_at": "2026-12-13T01:40:09Z",
       "first_seen_at": "2026-08-26T03:39:09Z",
-      "last_seen_at": "2026-12-12T02:57:34Z",
+      "last_seen_at": "2026-12-13T01:40:09Z",
       "evidence": [
         "evidence:capes-editais:detail:1b21d9101af0a9cf",
         "evidence:capes-editais:detail:5c92169a106adb4a",
@@ -453,19 +453,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-12T02:57:34Z",
+      "updated_at": "2026-12-13T01:40:09Z",
       "first_seen_at": "2026-08-26T00:12:06Z",
-      "last_seen_at": "2026-12-12T02:57:34Z",
+      "last_seen_at": "2026-12-13T01:40:09Z",
       "evidence": [
-        "evidence:capes-editais:detail:ecf754e89b6bbc38"
+        "evidence:capes-editais:detail:720c75d55a75be9f"
       ],
       "evidence_ids": [
-        "evidence:capes-editais:detail:ecf754e89b6bbc38"
+        "evidence:capes-editais:detail:720c75d55a75be9f"
       ],
       "provenance": {
         "observation_ids": [
           "capes-editais:success:200",
-          "capes-editais:detail:ecf754e89b6bbc38"
+          "capes-editais:detail:720c75d55a75be9f"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -663,9 +663,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-12T02:57:34Z",
+      "updated_at": "2026-12-13T01:40:09Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-12T02:57:34Z",
+      "last_seen_at": "2026-12-13T01:40:09Z",
       "evidence": [
         "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
       ],
@@ -769,9 +769,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-12T02:57:34Z",
+      "updated_at": "2026-12-13T01:40:09Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-12T02:57:34Z",
+      "last_seen_at": "2026-12-13T01:40:09Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
