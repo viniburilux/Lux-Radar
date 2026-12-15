@@ -1,111 +1,16 @@
 {
-  "release_id": "weekly-49191823074",
+  "release_id": "weekly-49485700697",
   "demonstrations": [
-    {
-      "signal_id": "signal:composite:fire-territory-climate",
-      "canonical_key": "composite:fire-territory-climate",
-      "signal_type": "COMPOSITE_ENVIRONMENTAL",
-      "title": "Atividade de fogo recente + território + clima",
-      "summary": "Foram observados 33 focos no município Paragominas (PA); o sistema associou contexto meteorológico por proximidade de 3.74 km, sem afirmar causalidade.",
-      "source_id": "inpe-queimadas+ibge-localidades-api+open-meteo",
-      "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-14T01:27:43Z",
-      "occurred_at": "2026-12-14T00:00:00Z",
-      "status": "OBSERVED",
-      "change_type": "UNCHANGED",
-      "domains": [
-        "sustainability"
-      ],
-      "lens_matches": [
-        "sustainability"
-      ],
-      "current_view": false,
-      "observed_item_count": 1,
-      "observed_items": [
-        {
-          "key": "fire-territory-climate",
-          "label": "Atividade de fogo recente + território + clima"
-        }
-      ],
-      "observed_fields": {
-        "fire_count": 33,
-        "biome": "Amazônia",
-        "territory_id": "1505502",
-        "climate_context": {
-          "distance_km": 3.74,
-          "observed_at": "2026-12-14T00:00",
-          "location": {
-            "latitude": -2.917399,
-            "longitude": -46.701508
-          },
-          "values": {
-            "temperature_2m": 27.8,
-            "precipitation": 0.0,
-            "relative_humidity_2m": 77,
-            "wind_speed_10m": 12.2
-          },
-          "units": {
-            "time": "iso8601",
-            "temperature_2m": "°C",
-            "precipitation": "mm",
-            "relative_humidity_2m": "%",
-            "wind_speed_10m": "km/h"
-          },
-          "forecast": true
-        }
-      },
-      "location": {
-        "latitude": -2.8985,
-        "longitude": -46.7294
-      },
-      "territory": {
-        "municipality_id": "1505502",
-        "municipality": "Paragominas",
-        "state": "PA",
-        "state_name": "Pará",
-        "region": "N",
-        "region_name": "Norte",
-        "match_method": "municipality_id"
-      },
-      "subject": {
-        "entity_type": "composite_environmental_signal",
-        "key": "fire-territory-climate"
-      },
-      "related_signals": [
-        "signal:environment:inpe-queimadas:c394052ab905205a",
-        "signal:environment:inpe-queimadas:c22893e3cc872266",
-        "signal:environment:inpe-queimadas:43631e4cbcbde8cb",
-        "signal:environment:inpe-queimadas:a7f80bf5cbb21f4c",
-        "signal:environment:inpe-queimadas:fad3f04116569913"
-      ],
-      "evidence_ids": [
-        "evidence:inpe-queimadas:environment:d49839ec77677fe4",
-        "evidence:ibge-localidades-api:environment:76ce107a1a239ef7",
-        "evidence:open-meteo:environment:9bcfe8931e344003"
-      ],
-      "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261214.csv",
-        "ibge-localidades-api:success:200",
-        "open-meteo:success:4locations"
-      ],
-      "limitations": [
-        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
-      ],
-      "provenance": {
-        "method": "deterministic cross-source composition",
-        "source_role": "derived"
-      }
-    },
     {
       "signal_id": "signal:composite:fire-concentration-territory",
       "canonical_key": "composite:fire-concentration-territory",
       "signal_type": "COMPOSITE_ENVIRONMENTAL",
       "title": "Concentração de fogo por território",
-      "summary": "O agrupamento do arquivo diário encontrou 33 focos no município Paragominas (PA), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
+      "summary": "O agrupamento do arquivo diário encontrou 355 focos no município Prainha (PA), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
       "source_id": "inpe-queimadas+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-14T01:27:43Z",
-      "occurred_at": "2026-12-14T00:00:00Z",
+      "observed_at": "2026-12-15T07:11:24Z",
+      "occurred_at": "2026-12-15T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
       "domains": [
@@ -123,19 +28,19 @@
         }
       ],
       "observed_fields": {
-        "fire_count": 33,
-        "territory_id": "1505502",
+        "fire_count": 355,
+        "territory_id": "1506005",
         "biome": "Amazônia",
-        "frp_total": 5103.2,
-        "latest_occurred_at": "2026-12-14T00:40:00Z"
+        "frp_total": 17613.6,
+        "latest_occurred_at": "2026-12-15T06:40:00Z"
       },
       "location": {
-        "latitude": -2.8985,
-        "longitude": -46.7294
+        "latitude": -2.6713,
+        "longitude": -53.4715
       },
       "territory": {
-        "municipality_id": "1505502",
-        "municipality": "Paragominas",
+        "municipality_id": "1506005",
+        "municipality": "Prainha",
         "state": "PA",
         "state_name": "Pará",
         "region": "N",
@@ -147,18 +52,16 @@
         "key": "fire-concentration-territory"
       },
       "related_signals": [
-        "signal:environment:inpe-queimadas:c394052ab905205a",
-        "signal:environment:inpe-queimadas:c22893e3cc872266",
-        "signal:environment:inpe-queimadas:43631e4cbcbde8cb",
-        "signal:environment:inpe-queimadas:a7f80bf5cbb21f4c",
-        "signal:environment:inpe-queimadas:fad3f04116569913"
+        "signal:environment:inpe-queimadas:0ff9d6ec69955050",
+        "signal:environment:inpe-queimadas:5b7e49cea718f9f2",
+        "signal:environment:inpe-queimadas:09b29c283bf65a03"
       ],
       "evidence_ids": [
-        "evidence:inpe-queimadas:environment:d49839ec77677fe4",
+        "evidence:inpe-queimadas:environment:736bd55dd54f211f",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261214.csv",
+        "inpe-queimadas:success:focos_diario_br_20261215.csv",
         "ibge-localidades-api:success:200"
       ],
       "limitations": [
@@ -177,7 +80,7 @@
       "summary": "O snapshot GBIF contém 1 ocorrência(s) associada(s) ao município Alto Caparaó; taxonomia, data, licença e proveniência permanecem nos sinais individuais.",
       "source_id": "gbif-occurrences+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-14T01:27:43Z",
+      "observed_at": "2026-12-15T07:11:24Z",
       "occurred_at": "2026-01-31T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
@@ -221,7 +124,7 @@
       },
       "related_signals": [],
       "evidence_ids": [
-        "evidence:gbif-occurrences:environment:f18441acd7a9206e",
+        "evidence:gbif-occurrences:environment:8ac590a85a4aaed3",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
