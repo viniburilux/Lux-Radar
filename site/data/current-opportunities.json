@@ -1,18 +1,14 @@
 {
-  "release_id": "weekly-49887826964",
+  "release_id": "weekly-50096948492",
   "opportunities": [
     {
-      "opportunity_id": "opportunity-7f9057cba96257f6",
-      "canonical_key": "pdf:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
-      "title": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
-      "description": "COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR CHAMADA PÚBLICA PARA ENVIO DE PROPOSTA DE CURSO NOVO EDITAL N° 20/2026 PROCESSO Nº 23038.000631/2023-00 A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR - CAPES , no uso das atribuições que lhes são conferidas pelo art. 39, do Anexo I, do Estatuto da CAPES, aprovado pelo Decreto nº 12.802, de 26 de dezembro de 2025, torna pública a submissão de propostas de curso novos, conforme a legislação vigente e as condições a seguir estabelecidas. 1 . OBJETIVO 1 . 1 . Avaliar proposta de curso novo em nível de mestrado e/ou doutorado por esta Fundação como condição para o recebimento de autorização para oferta de programa de pós-graduação stricto sensu em território nacional. 1 . 2 . Será aceita proposta de curso novo para a modalidade de programa acadêmico ou profissional. 1 . 3 . Será aceita proposta de curso novo para a modalidade de ensino presencial ou a distância. 1 . 4 . Será aceita proposta de curso novo na forma de atuação singular ou em forma associativa. 1 . 5 . Os programas de pós-graduação stricto sensu aprovados pela CAPES que tenham somente um nível e ainda não passaram por Avaliação Quadrienal poderão apresentar propostas de curso novo para o nível complementar, seja ele de mestrado ou de doutorado. 1 . 6 . A proposta de curso novo vinculada a programa de pós-graduação stricto sensu - PPG preexistente deverá ser submetida na mesma modalidade de programa e na mesma modalidade de ensino à qual se vincula. 1 . 6 . 1 . Quando a proposta apresentada for em forma associativa, a Instituiçã",
+      "opportunity_id": "opportunity-5f189704ef5856a7",
+      "canonical_key": "pdf:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "title": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026 - Alteração",
+      "description": "COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR CHAMADA PÚBLICA PARA ENVIO DE PROPOSTA DE CURSO NOVO EDITAL N° 20/2026 - ALTERAÇÃO PROCESSO Nº 23038.000631/2023-00 A COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR (CAPES), instituída como Fundação Pública pela Lei nº 8.405, de 09 de janeiro de 1992, regida pelo Estatuto aprovado pelo Decreto nº 12.802, de 26 de dezembro de 2025, neste ato representada por seu Presidente Substituto, torna pública a alteração do Edital nº 20/2026 - Chamada Pública para Envio de Proposta de Curso Novo (APCN), publicado no Diário Oficial da União, Seção 3, nº 119, de 29 de junho de 2026. 1 . NO ITEM 2.8 1 . 1 . Onde se lê: As solicitações de cadastro ou de atualização cadastral deverão ser encaminhadas até as 18h do dia 19 de novembro de 2026 . 1 . 2 . Leia-se: As solicitações de cadastro ou de atualização cadastral deverão ser encaminhadas até as 18h do dia 18 de janeiro de 2027 . 2 . NO ITEM 4.3 2 . 1 . Onde se lê: A submissão deverá ser feita no período de 24 de agosto de 2026 até as 18h do dia 18 de dezembro de 2026. 2 . 2 . Leia-se: A submissão deverá ser feita no período de 24 de agosto de 2026 até as 18h do dia 17 de fevereiro de 2027 . 3 . NO ITEM 5.2.3. 3 . 1 . Onde se lê: Esta etapa ocorrerá a partir de janeiro de 2027 3 . 2 . Leia-se: Esta etapa ocorrerá a partir de março de 2027 . 4 . NO ITEM 5.3.2. 4 . 1 . Onde se lê: Esta etapa ocorrerá a partir de janeiro de 2027. 4 . 2 . Leia-se: Esta etapa ocorrerá a partir de março de 2027 . 5 . NO ANEXO Edital 20/2026 - Alteração (2930362) SEI 23038.000631/2023-00 / pg",
       "organization": "CAPES",
-      "type": "research_call",
-      "domains": [
-        "education",
-        "research",
-        "territory"
-      ],
+      "type": "call",
+      "domains": [],
       "source_domains": [
         "education",
         "innovation",
@@ -36,17 +32,17 @@
           "official_url": true
         }
       },
-      "official_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
-      "official_pdf_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "official_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+      "official_pdf_url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
       "source_id": "capes-editais",
       "source_role": "primary",
       "source_roles": [
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-16T19:43:22Z",
+      "updated_at": "2026-12-17T16:09:18Z",
       "first_seen_at": "2026-08-26T03:39:09Z",
-      "last_seen_at": "2026-12-16T19:43:22Z",
+      "last_seen_at": "2026-12-17T16:09:18Z",
       "evidence": [
         "evidence:capes-editais:detail:1b21d9101af0a9cf",
         "evidence:capes-editais:detail:5c92169a106adb4a",
@@ -253,18 +249,24 @@
           "after": {
             "status": "OPEN"
           }
+        },
+        {
+          "at": "2026-12-17T16:09:18Z",
+          "event": "updated",
+          "before": {
+            "status": "OPEN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
         }
       ],
-      "lens_matches": [
-        "education",
-        "research",
-        "territory"
-      ],
+      "lens_matches": [],
       "lifecycle_state": "CLOSING_SOON",
       "experience_type": "OPPORTUNITY",
       "current_view": true,
       "reason_code": "current_opportunity",
-      "change_type": "UNCHANGED"
+      "change_type": "UPDATED"
     },
     {
       "opportunity_id": "opportunity-38ffcc5c9d88ba5c",
@@ -307,19 +309,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-16T19:43:22Z",
+      "updated_at": "2026-12-17T16:09:18Z",
       "first_seen_at": "2026-08-26T00:12:06Z",
-      "last_seen_at": "2026-12-16T19:43:22Z",
+      "last_seen_at": "2026-12-17T16:09:18Z",
       "evidence": [
-        "evidence:capes-editais:detail:f65a336a65e2e38e"
+        "evidence:capes-editais:detail:e35185063de59342"
       ],
       "evidence_ids": [
-        "evidence:capes-editais:detail:f65a336a65e2e38e"
+        "evidence:capes-editais:detail:e35185063de59342"
       ],
       "provenance": {
         "observation_ids": [
           "capes-editais:success:200",
-          "capes-editais:detail:f65a336a65e2e38e"
+          "capes-editais:detail:e35185063de59342"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -522,19 +524,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-16T19:43:22Z",
+      "updated_at": "2026-12-17T16:09:18Z",
       "first_seen_at": "2026-12-16T19:43:22Z",
-      "last_seen_at": "2026-12-16T19:43:22Z",
+      "last_seen_at": "2026-12-17T16:09:18Z",
       "evidence": [
-        "evidence:fundo-casa-editais:detail:c5aac57e61b3e3b9"
+        "evidence:fundo-casa-editais:detail:81f16ac7acaec5e9"
       ],
       "evidence_ids": [
-        "evidence:fundo-casa-editais:detail:c5aac57e61b3e3b9"
+        "evidence:fundo-casa-editais:detail:81f16ac7acaec5e9"
       ],
       "provenance": {
         "observation_ids": [
           "fundo-casa-editais:success:200",
-          "fundo-casa-editais:detail:c5aac57e61b3e3b9"
+          "fundo-casa-editais:detail:81f16ac7acaec5e9"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -558,112 +560,6 @@
         "sustainability"
       ],
       "lifecycle_state": "UPCOMING",
-      "experience_type": "OPPORTUNITY",
-      "current_view": true,
-      "reason_code": "current_opportunity",
-      "change_type": "NEW"
-    },
-    {
-      "opportunity_id": "opportunity-ae4c285a815b4fad",
-      "canonical_key": "pdf:https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
-      "title": "Edital de Chamamento Público nº 05/2026 — Feiras de multiprodutos",
-      "description": "AGÊNCIA BRASILEIRA DE PROMOÇÃO INTERNACIONAL DO TURISMO SCN Quadra 2 - Bloco G, - Bairro Asa Norte, Brasília/DF, CEP 70712-907 Telefone: 61 2023-8500 - http://www.embratur.com.br EDITAL Nº 05/2026 Processo nº 272100.001016/2026-59 Brasília, 30 de abril de 2026. EDITAL DE CHAMAMENTO PÚBLICO - 05/2026 Embratur - Agência Brasileira de Promoção Internacional do Turismo INSCRIÇÃO DE INTERESSADOS EM PARTICIPAR DAS FEIRAS DA AGENDA DE PROMOÇÃO COMERCIAL DA EMBRATUR - 2º SEMESTRE 2026 A Embratur - Agência Brasileira de Promoção Internacional do Turismo, por meio de seu Diretor-Presidente que, no uso de suas atribuições, conferidas pelo art. 5º, II da Lei nº 14.002, de 22 de maio de 2020, e pelo art. 20 da Resolução nº 4, de 28 de dezembro de 2023, aprovada pelo Conselho Deliberativo da organização, faz saber que irá realizar a seleção de interessados em participar, como coexpositores, dos estandes do Brasil nas feiras internacionais do segmento de multiprodutos que compõem a Agenda de Promoção Comercial da Agência no segundo semestre de 2026. 1. DO OBJETO 1.1. Seleção e inscrição de interessados em participar das feiras multiprodutos do segundo semestre de 2026 que compõem a Agenda de Promoção Comercial da Embratur. 1.2. A participação se dará em posto de trabalho a ser disponibilizado para cada interessado confirmado, no estande da Embratur. 2. DA ESTRATÉGIA DA EMBRATUR, NO SEGMENTO E NA FEIRA 2.1. Em maio de 2025, a Embratur lança o Plano Brasis – Plano Internacional de Marketing Turístico 2025-2027, formalmente instituído pela Portaria nº 11/2025 do Ministério do Turismo. O Plan",
-      "organization": "Embratur",
-      "type": "research_call",
-      "domains": [
-        "research",
-        "tourism"
-      ],
-      "source_domains": [
-        "communities",
-        "innovation",
-        "sustainability",
-        "territory",
-        "tourism"
-      ],
-      "territories": [
-        "Brasil"
-      ],
-      "eligibility": [
-        "PÚBLICO ALVO IDIOMA IFTM Top Resa 15 a 17/09/2026 Paris, França Trade Francês FIT América Latina26 a 29/09/2026 Buenos Aires, Argentina Trade e Público Final Espanhol (Latino- americano) TTG Travel Experience 14 a 16/10/2026 Rimini, Itália Trade Italiano FITPAR 16 a 18/10/2026Assunção, Paraguai Trade e Público"
-      ],
-      "funding": {},
-      "deadline": "",
-      "status": "OPEN",
-      "verification": {
-        "state": "OPEN",
-        "reason": "Official evidence establishes that the opportunity is temporally open; secondary enrichment fields may remain unknown.",
-        "critical_fields": {
-          "title": true,
-          "organization": true,
-          "deadline": false,
-          "eligibility": true,
-          "official_url": true
-        }
-      },
-      "official_url": "https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
-      "official_pdf_url": "https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
-      "source_id": "embratur-editais",
-      "source_role": "primary",
-      "source_roles": [
-        "primary"
-      ],
-      "published_at": null,
-      "updated_at": "2026-12-16T19:43:22Z",
-      "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-16T19:43:22Z",
-      "evidence": [
-        "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
-      ],
-      "evidence_ids": [
-        "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
-      ],
-      "provenance": {
-        "observation_ids": [
-          "embratur-editais:success:200",
-          "embratur-editais:detail:66ad14bf9b3ecc7a"
-        ],
-        "method": "detail follow-up and claim-preserving extraction",
-        "limitations": [
-          "Official PDF was fetched directly and claims were extracted without republishing the complete document."
-        ]
-      },
-      "confidence": 0.55,
-      "sources": [
-        "embratur-editais"
-      ],
-      "history": [
-        {
-          "at": "2026-09-05T13:05:59Z",
-          "event": "first_seen",
-          "status": "OPEN"
-        },
-        {
-          "at": "2026-10-06T16:22:56Z",
-          "event": "updated",
-          "before": {
-            "status": "OPEN"
-          },
-          "after": {
-            "status": "CANDIDATE"
-          }
-        },
-        {
-          "at": "2026-10-07T17:05:10Z",
-          "event": "updated",
-          "before": {
-            "status": "CANDIDATE"
-          },
-          "after": {
-            "status": "OPEN"
-          }
-        }
-      ],
-      "lens_matches": [
-        "research",
-        "tourism"
-      ],
-      "lifecycle_state": "ACTIVE",
       "experience_type": "OPPORTUNITY",
       "current_view": true,
       "reason_code": "current_opportunity",
@@ -715,9 +611,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-16T19:43:22Z",
+      "updated_at": "2026-12-17T16:09:18Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-16T19:43:22Z",
+      "last_seen_at": "2026-12-17T16:09:18Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
@@ -743,6 +639,112 @@
           "at": "2026-09-05T13:05:59Z",
           "event": "first_seen",
           "status": "OPEN"
+        }
+      ],
+      "lens_matches": [
+        "research",
+        "tourism"
+      ],
+      "lifecycle_state": "ACTIVE",
+      "experience_type": "OPPORTUNITY",
+      "current_view": true,
+      "reason_code": "current_opportunity",
+      "change_type": "UNCHANGED"
+    },
+    {
+      "opportunity_id": "opportunity-ae4c285a815b4fad",
+      "canonical_key": "pdf:https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
+      "title": "Edital de Chamamento Público nº 05/2026 — Feiras de multiprodutos",
+      "description": "AGÊNCIA BRASILEIRA DE PROMOÇÃO INTERNACIONAL DO TURISMO SCN Quadra 2 - Bloco G, - Bairro Asa Norte, Brasília/DF, CEP 70712-907 Telefone: 61 2023-8500 - http://www.embratur.com.br EDITAL Nº 05/2026 Processo nº 272100.001016/2026-59 Brasília, 30 de abril de 2026. EDITAL DE CHAMAMENTO PÚBLICO - 05/2026 Embratur - Agência Brasileira de Promoção Internacional do Turismo INSCRIÇÃO DE INTERESSADOS EM PARTICIPAR DAS FEIRAS DA AGENDA DE PROMOÇÃO COMERCIAL DA EMBRATUR - 2º SEMESTRE 2026 A Embratur - Agência Brasileira de Promoção Internacional do Turismo, por meio de seu Diretor-Presidente que, no uso de suas atribuições, conferidas pelo art. 5º, II da Lei nº 14.002, de 22 de maio de 2020, e pelo art. 20 da Resolução nº 4, de 28 de dezembro de 2023, aprovada pelo Conselho Deliberativo da organização, faz saber que irá realizar a seleção de interessados em participar, como coexpositores, dos estandes do Brasil nas feiras internacionais do segmento de multiprodutos que compõem a Agenda de Promoção Comercial da Agência no segundo semestre de 2026. 1. DO OBJETO 1.1. Seleção e inscrição de interessados em participar das feiras multiprodutos do segundo semestre de 2026 que compõem a Agenda de Promoção Comercial da Embratur. 1.2. A participação se dará em posto de trabalho a ser disponibilizado para cada interessado confirmado, no estande da Embratur. 2. DA ESTRATÉGIA DA EMBRATUR, NO SEGMENTO E NA FEIRA 2.1. Em maio de 2025, a Embratur lança o Plano Brasis – Plano Internacional de Marketing Turístico 2025-2027, formalmente instituído pela Portaria nº 11/2025 do Ministério do Turismo. O Plan",
+      "organization": "Embratur",
+      "type": "research_call",
+      "domains": [
+        "research",
+        "tourism"
+      ],
+      "source_domains": [
+        "communities",
+        "innovation",
+        "sustainability",
+        "territory",
+        "tourism"
+      ],
+      "territories": [
+        "Brasil"
+      ],
+      "eligibility": [
+        "PÚBLICO ALVO IDIOMA IFTM Top Resa 15 a 17/09/2026 Paris, França Trade Francês FIT América Latina26 a 29/09/2026 Buenos Aires, Argentina Trade e Público Final Espanhol (Latino- americano) TTG Travel Experience 14 a 16/10/2026 Rimini, Itália Trade Italiano FITPAR 16 a 18/10/2026Assunção, Paraguai Trade e Público"
+      ],
+      "funding": {},
+      "deadline": "",
+      "status": "OPEN",
+      "verification": {
+        "state": "OPEN",
+        "reason": "Official evidence establishes that the opportunity is temporally open; secondary enrichment fields may remain unknown.",
+        "critical_fields": {
+          "title": true,
+          "organization": true,
+          "deadline": false,
+          "eligibility": true,
+          "official_url": true
+        }
+      },
+      "official_url": "https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
+      "official_pdf_url": "https://embratur.com.br/arquivo/2026-05/Edital-de-Chamamento-Publico-05_2026.pdf",
+      "source_id": "embratur-editais",
+      "source_role": "primary",
+      "source_roles": [
+        "primary"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-17T16:09:18Z",
+      "first_seen_at": "2026-09-05T13:05:59Z",
+      "last_seen_at": "2026-12-17T16:09:18Z",
+      "evidence": [
+        "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
+      ],
+      "evidence_ids": [
+        "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
+      ],
+      "provenance": {
+        "observation_ids": [
+          "embratur-editais:success:200",
+          "embratur-editais:detail:66ad14bf9b3ecc7a"
+        ],
+        "method": "detail follow-up and claim-preserving extraction",
+        "limitations": [
+          "Official PDF was fetched directly and claims were extracted without republishing the complete document."
+        ]
+      },
+      "confidence": 0.55,
+      "sources": [
+        "embratur-editais"
+      ],
+      "history": [
+        {
+          "at": "2026-09-05T13:05:59Z",
+          "event": "first_seen",
+          "status": "OPEN"
+        },
+        {
+          "at": "2026-10-06T16:22:56Z",
+          "event": "updated",
+          "before": {
+            "status": "OPEN"
+          },
+          "after": {
+            "status": "CANDIDATE"
+          }
+        },
+        {
+          "at": "2026-10-07T17:05:10Z",
+          "event": "updated",
+          "before": {
+            "status": "CANDIDATE"
+          },
+          "after": {
+            "status": "OPEN"
+          }
         }
       ],
       "lens_matches": [
@@ -806,19 +808,19 @@
         "curator"
       ],
       "published_at": null,
-      "updated_at": "2026-12-16T19:43:22Z",
+      "updated_at": "2026-12-17T16:09:18Z",
       "first_seen_at": "2026-12-06T18:23:13Z",
-      "last_seen_at": "2026-12-16T19:43:22Z",
+      "last_seen_at": "2026-12-17T16:09:18Z",
       "evidence": [
-        "evidence:capitaai-meio-ambiente:detail:bff8f707b9174c5e"
+        "evidence:capitaai-meio-ambiente:detail:8971bbef29e0b3d5"
       ],
       "evidence_ids": [
-        "evidence:capitaai-meio-ambiente:detail:bff8f707b9174c5e"
+        "evidence:capitaai-meio-ambiente:detail:8971bbef29e0b3d5"
       ],
       "provenance": {
         "observation_ids": [
           "capitaai-meio-ambiente:success:200",
-          "capitaai-meio-ambiente:detail:bff8f707b9174c5e"
+          "capitaai-meio-ambiente:detail:8971bbef29e0b3d5"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
