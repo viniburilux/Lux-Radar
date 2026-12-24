@@ -1,226 +1,6 @@
 {
-  "release_id": "weekly-51387748073",
+  "release_id": "weekly-51629159193",
   "opportunities": [
-    {
-      "opportunity_id": "opportunity-38ffcc5c9d88ba5c",
-      "canonical_key": "url:https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
-      "title": "Programa Capes/MES-Cuba - Projetos",
-      "description": "Informamos que a Capes passará a exigir de todos os candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais o registro no ORCID (orcid.org). Essa exigência será feita não só nas candidaturas a novos editais, como também de todos os beneficiários ativos.",
-      "organization": "CAPES",
-      "type": "research_call",
-      "domains": [
-        "research"
-      ],
-      "source_domains": [
-        "education",
-        "innovation",
-        "research"
-      ],
-      "territories": [
-        "Brasil"
-      ],
-      "eligibility": [],
-      "funding": {},
-      "deadline": "2026-12-31T23:59:59Z",
-      "status": "OPEN",
-      "verification": {
-        "state": "OPEN",
-        "reason": "Official evidence establishes that the opportunity is temporally open; secondary enrichment fields may remain unknown.",
-        "critical_fields": {
-          "title": true,
-          "organization": true,
-          "deadline": true,
-          "eligibility": false,
-          "official_url": true
-        }
-      },
-      "official_url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
-      "official_pdf_url": null,
-      "source_id": "capes-editais",
-      "source_role": "primary",
-      "source_roles": [
-        "primary"
-      ],
-      "published_at": null,
-      "updated_at": "2026-12-23T16:56:15Z",
-      "first_seen_at": "2026-08-26T00:12:06Z",
-      "last_seen_at": "2026-12-23T16:56:15Z",
-      "evidence": [
-        "evidence:capes-editais:detail:66b4c04e863f09eb"
-      ],
-      "evidence_ids": [
-        "evidence:capes-editais:detail:66b4c04e863f09eb"
-      ],
-      "provenance": {
-        "observation_ids": [
-          "capes-editais:success:200",
-          "capes-editais:detail:66b4c04e863f09eb"
-        ],
-        "method": "detail follow-up and claim-preserving extraction",
-        "limitations": [
-          "Detail extraction is claim-preserving and does not publish the complete third-party document."
-        ]
-      },
-      "confidence": 0.55,
-      "sources": [
-        "capes-editais"
-      ],
-      "history": [
-        {
-          "at": "2026-08-26T00:12:06Z",
-          "event": "first_seen",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-08-26T01:23:39Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-08-26T01:24:29Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-08-26T01:28:04Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-08-26T01:29:47Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-08-26T01:30:54Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-08-26T01:32:21Z",
-          "event": "updated",
-          "before": {
-            "status": "UNKNOWN"
-          },
-          "after": {
-            "status": "CANDIDATE"
-          }
-        },
-        {
-          "at": "2026-08-26T17:48:11Z",
-          "event": "updated",
-          "before": {
-            "status": "CANDIDATE"
-          },
-          "after": {
-            "status": "OPEN"
-          }
-        },
-        {
-          "at": "2026-09-08T13:59:18Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-09-09T14:01:36Z",
-          "event": "updated",
-          "before": {
-            "status": "UNKNOWN"
-          },
-          "after": {
-            "status": "OPEN"
-          }
-        },
-        {
-          "at": "2026-11-21T17:00:14Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-22T17:28:57Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-23T21:49:11Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-24T20:25:42Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-25T19:39:46Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-26T19:20:32Z",
-          "event": "updated",
-          "before": {
-            "status": "UNKNOWN"
-          },
-          "after": {
-            "status": "OPEN"
-          }
-        },
-        {
-          "at": "2026-11-27T19:15:10Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-28T17:52:02Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-29T18:23:24Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-11-30T22:59:42Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-12-02T07:23:31Z",
-          "event": "updated",
-          "before": {
-            "status": "UNKNOWN"
-          },
-          "after": {
-            "status": "OPEN"
-          }
-        },
-        {
-          "at": "2026-12-19T15:15:58Z",
-          "event": "not_seen_in_release",
-          "status": "UNKNOWN"
-        },
-        {
-          "at": "2026-12-20T15:28:55Z",
-          "event": "updated",
-          "before": {
-            "status": "UNKNOWN"
-          },
-          "after": {
-            "status": "OPEN"
-          }
-        }
-      ],
-      "lens_matches": [
-        "research"
-      ],
-      "lifecycle_state": "CLOSING_SOON",
-      "experience_type": "OPPORTUNITY",
-      "current_view": true,
-      "reason_code": "current_opportunity",
-      "change_type": "UNCHANGED"
-    },
     {
       "opportunity_id": "opportunity-5f189704ef5856a7",
       "canonical_key": "pdf:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
@@ -260,19 +40,22 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-23T16:56:15Z",
+      "updated_at": "2026-12-24T16:55:07Z",
       "first_seen_at": "2026-08-26T03:39:09Z",
-      "last_seen_at": "2026-12-23T16:56:15Z",
+      "last_seen_at": "2026-12-24T16:55:07Z",
       "evidence": [
-        "evidence:capes-editais:detail:1b21d9101af0a9cf"
+        "evidence:capes-editais:detail:1b21d9101af0a9cf",
+        "evidence:capes-editais:detail:5c92169a106adb4a"
       ],
       "evidence_ids": [
-        "evidence:capes-editais:detail:1b21d9101af0a9cf"
+        "evidence:capes-editais:detail:1b21d9101af0a9cf",
+        "evidence:capes-editais:detail:5c92169a106adb4a"
       ],
       "provenance": {
         "observation_ids": [
-          "capes-editais:success:200",
-          "capes-editais:detail:1b21d9101af0a9cf"
+          "capes-editais:detail:1b21d9101af0a9cf",
+          "capes-editais:detail:5c92169a106adb4a",
+          "capes-editais:success:200"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -508,6 +291,226 @@
       "change_type": "UNCHANGED"
     },
     {
+      "opportunity_id": "opportunity-38ffcc5c9d88ba5c",
+      "canonical_key": "url:https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+      "title": "Programa Capes/MES-Cuba - Projetos",
+      "description": "Informamos que a Capes passará a exigir de todos os candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais o registro no ORCID (orcid.org). Essa exigência será feita não só nas candidaturas a novos editais, como também de todos os beneficiários ativos.",
+      "organization": "CAPES",
+      "type": "research_call",
+      "domains": [
+        "research"
+      ],
+      "source_domains": [
+        "education",
+        "innovation",
+        "research"
+      ],
+      "territories": [
+        "Brasil"
+      ],
+      "eligibility": [],
+      "funding": {},
+      "deadline": "2027-02-12T23:59:59Z",
+      "status": "OPEN",
+      "verification": {
+        "state": "OPEN",
+        "reason": "Official evidence establishes that the opportunity is temporally open; secondary enrichment fields may remain unknown.",
+        "critical_fields": {
+          "title": true,
+          "organization": true,
+          "deadline": true,
+          "eligibility": false,
+          "official_url": true
+        }
+      },
+      "official_url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+      "official_pdf_url": null,
+      "source_id": "capes-editais",
+      "source_role": "primary",
+      "source_roles": [
+        "primary"
+      ],
+      "published_at": null,
+      "updated_at": "2026-12-24T16:55:07Z",
+      "first_seen_at": "2026-08-26T00:12:06Z",
+      "last_seen_at": "2026-12-24T16:55:07Z",
+      "evidence": [
+        "evidence:capes-editais:detail:b61a46e3c6beb63c"
+      ],
+      "evidence_ids": [
+        "evidence:capes-editais:detail:b61a46e3c6beb63c"
+      ],
+      "provenance": {
+        "observation_ids": [
+          "capes-editais:success:200",
+          "capes-editais:detail:b61a46e3c6beb63c"
+        ],
+        "method": "detail follow-up and claim-preserving extraction",
+        "limitations": [
+          "Detail extraction is claim-preserving and does not publish the complete third-party document."
+        ]
+      },
+      "confidence": 0.55,
+      "sources": [
+        "capes-editais"
+      ],
+      "history": [
+        {
+          "at": "2026-08-26T00:12:06Z",
+          "event": "first_seen",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:23:39Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:24:29Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:28:04Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:29:47Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:30:54Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-08-26T01:32:21Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "CANDIDATE"
+          }
+        },
+        {
+          "at": "2026-08-26T17:48:11Z",
+          "event": "updated",
+          "before": {
+            "status": "CANDIDATE"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-09-08T13:59:18Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-09-09T14:01:36Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-21T17:00:14Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-22T17:28:57Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-23T21:49:11Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-24T20:25:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-25T19:39:46Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-26T19:20:32Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-11-27T19:15:10Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-28T17:52:02Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-29T18:23:24Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-11-30T22:59:42Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-12-02T07:23:31Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        },
+        {
+          "at": "2026-12-19T15:15:58Z",
+          "event": "not_seen_in_release",
+          "status": "UNKNOWN"
+        },
+        {
+          "at": "2026-12-20T15:28:55Z",
+          "event": "updated",
+          "before": {
+            "status": "UNKNOWN"
+          },
+          "after": {
+            "status": "OPEN"
+          }
+        }
+      ],
+      "lens_matches": [
+        "research"
+      ],
+      "lifecycle_state": "UPCOMING",
+      "experience_type": "OPPORTUNITY",
+      "current_view": true,
+      "reason_code": "current_opportunity",
+      "change_type": "UNCHANGED"
+    },
+    {
       "opportunity_id": "opportunity-b9371cb01e34600e",
       "canonical_key": "pdf:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950948_sei___edital_32_23038-008761_2026_25.pdf/@@display-file/file",
       "title": "Edital 32/2026 - Seleção de Propostas de Novação no Âmbito da Política de Novação",
@@ -555,9 +558,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-23T16:56:15Z",
+      "updated_at": "2026-12-24T16:55:07Z",
       "first_seen_at": "2026-12-22T17:18:31Z",
-      "last_seen_at": "2026-12-23T16:56:15Z",
+      "last_seen_at": "2026-12-24T16:55:07Z",
       "evidence": [
         "evidence:capes-editais:detail:e05292cb4861b31c"
       ],
@@ -649,19 +652,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-23T16:56:15Z",
+      "updated_at": "2026-12-24T16:55:07Z",
       "first_seen_at": "2026-12-16T19:43:22Z",
-      "last_seen_at": "2026-12-23T16:56:15Z",
+      "last_seen_at": "2026-12-24T16:55:07Z",
       "evidence": [
-        "evidence:fundo-casa-editais:detail:af0bb8e7cb8a390a"
+        "evidence:fundo-casa-editais:detail:91d08cb207bbf820"
       ],
       "evidence_ids": [
-        "evidence:fundo-casa-editais:detail:af0bb8e7cb8a390a"
+        "evidence:fundo-casa-editais:detail:91d08cb207bbf820"
       ],
       "provenance": {
         "observation_ids": [
           "fundo-casa-editais:success:200",
-          "fundo-casa-editais:detail:af0bb8e7cb8a390a"
+          "fundo-casa-editais:detail:91d08cb207bbf820"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -736,9 +739,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-23T16:56:15Z",
+      "updated_at": "2026-12-24T16:55:07Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-23T16:56:15Z",
+      "last_seen_at": "2026-12-24T16:55:07Z",
       "evidence": [
         "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
       ],
@@ -842,9 +845,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-23T16:56:15Z",
+      "updated_at": "2026-12-24T16:55:07Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-23T16:56:15Z",
+      "last_seen_at": "2026-12-24T16:55:07Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
@@ -933,19 +936,19 @@
         "curator"
       ],
       "published_at": null,
-      "updated_at": "2026-12-23T16:56:15Z",
+      "updated_at": "2026-12-24T16:55:07Z",
       "first_seen_at": "2026-12-06T18:23:13Z",
-      "last_seen_at": "2026-12-23T16:56:15Z",
+      "last_seen_at": "2026-12-24T16:55:07Z",
       "evidence": [
-        "evidence:capitaai-meio-ambiente:detail:1bbef5cb0ad22fd1"
+        "evidence:capitaai-meio-ambiente:detail:f9da2cdcdf2cd1a1"
       ],
       "evidence_ids": [
-        "evidence:capitaai-meio-ambiente:detail:1bbef5cb0ad22fd1"
+        "evidence:capitaai-meio-ambiente:detail:f9da2cdcdf2cd1a1"
       ],
       "provenance": {
         "observation_ids": [
           "capitaai-meio-ambiente:success:200",
-          "capitaai-meio-ambiente:detail:1bbef5cb0ad22fd1"
+          "capitaai-meio-ambiente:detail:f9da2cdcdf2cd1a1"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
