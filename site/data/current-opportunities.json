@@ -1,5 +1,5 @@
 {
-  "release_id": "weekly-51817998741",
+  "release_id": "weekly-51971631674",
   "opportunities": [
     {
       "opportunity_id": "opportunity-5f189704ef5856a7",
@@ -40,22 +40,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-25T16:56:37Z",
+      "updated_at": "2026-12-26T15:57:58Z",
       "first_seen_at": "2026-08-26T03:39:09Z",
-      "last_seen_at": "2026-12-25T16:56:37Z",
+      "last_seen_at": "2026-12-26T15:57:58Z",
       "evidence": [
-        "evidence:capes-editais:detail:1b21d9101af0a9cf",
-        "evidence:capes-editais:detail:5c92169a106adb4a"
+        "evidence:capes-editais:detail:1b21d9101af0a9cf"
       ],
       "evidence_ids": [
-        "evidence:capes-editais:detail:1b21d9101af0a9cf",
-        "evidence:capes-editais:detail:5c92169a106adb4a"
+        "evidence:capes-editais:detail:1b21d9101af0a9cf"
       ],
       "provenance": {
         "observation_ids": [
-          "capes-editais:detail:1b21d9101af0a9cf",
-          "capes-editais:detail:5c92169a106adb4a",
-          "capes-editais:success:200"
+          "capes-editais:success:200",
+          "capes-editais:detail:1b21d9101af0a9cf"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -331,19 +328,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-25T16:56:37Z",
+      "updated_at": "2026-12-26T15:57:58Z",
       "first_seen_at": "2026-08-26T00:12:06Z",
-      "last_seen_at": "2026-12-25T16:56:37Z",
+      "last_seen_at": "2026-12-26T15:57:58Z",
       "evidence": [
-        "evidence:capes-editais:detail:6da162762251c53b"
+        "evidence:capes-editais:detail:7ec3b388ac5d937f"
       ],
       "evidence_ids": [
-        "evidence:capes-editais:detail:6da162762251c53b"
+        "evidence:capes-editais:detail:7ec3b388ac5d937f"
       ],
       "provenance": {
         "observation_ids": [
           "capes-editais:success:200",
-          "capes-editais:detail:6da162762251c53b"
+          "capes-editais:detail:7ec3b388ac5d937f"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -558,9 +555,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-25T16:56:37Z",
+      "updated_at": "2026-12-26T15:57:58Z",
       "first_seen_at": "2026-12-22T17:18:31Z",
-      "last_seen_at": "2026-12-25T16:56:37Z",
+      "last_seen_at": "2026-12-26T15:57:58Z",
       "evidence": [
         "evidence:capes-editais:detail:e05292cb4861b31c"
       ],
@@ -652,19 +649,19 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-25T16:56:37Z",
+      "updated_at": "2026-12-26T15:57:58Z",
       "first_seen_at": "2026-12-16T19:43:22Z",
-      "last_seen_at": "2026-12-25T16:56:37Z",
+      "last_seen_at": "2026-12-26T15:57:58Z",
       "evidence": [
-        "evidence:fundo-casa-editais:detail:6f2e1f6faccd8355"
+        "evidence:fundo-casa-editais:detail:b56b320a937113a9"
       ],
       "evidence_ids": [
-        "evidence:fundo-casa-editais:detail:6f2e1f6faccd8355"
+        "evidence:fundo-casa-editais:detail:b56b320a937113a9"
       ],
       "provenance": {
         "observation_ids": [
           "fundo-casa-editais:success:200",
-          "fundo-casa-editais:detail:6f2e1f6faccd8355"
+          "fundo-casa-editais:detail:b56b320a937113a9"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
@@ -739,9 +736,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-25T16:56:37Z",
+      "updated_at": "2026-12-26T15:57:58Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-25T16:56:37Z",
+      "last_seen_at": "2026-12-26T15:57:58Z",
       "evidence": [
         "evidence:embratur-editais:detail:8e7ba2570bafbba6"
       ],
@@ -825,9 +822,9 @@
         "primary"
       ],
       "published_at": null,
-      "updated_at": "2026-12-25T16:56:37Z",
+      "updated_at": "2026-12-26T15:57:58Z",
       "first_seen_at": "2026-09-05T13:05:59Z",
-      "last_seen_at": "2026-12-25T16:56:37Z",
+      "last_seen_at": "2026-12-26T15:57:58Z",
       "evidence": [
         "evidence:embratur-editais:detail:66ad14bf9b3ecc7a"
       ],
@@ -911,9 +908,9 @@
         "elegibilidade"
       ],
       "funding": {
-        "amount": 570.0,
+        "amount": 571.5,
         "currency": "BRL",
-        "raw": "R$ 570,0"
+        "raw": "R$ 571,5"
       },
       "deadline": "2027-03-26T23:59:59Z",
       "status": "OPEN",
@@ -936,19 +933,19 @@
         "curator"
       ],
       "published_at": null,
-      "updated_at": "2026-12-25T16:56:37Z",
+      "updated_at": "2026-12-26T15:57:58Z",
       "first_seen_at": "2026-12-06T18:23:13Z",
-      "last_seen_at": "2026-12-25T16:56:37Z",
+      "last_seen_at": "2026-12-26T15:57:58Z",
       "evidence": [
-        "evidence:capitaai-meio-ambiente:detail:508b05a9faee119a"
+        "evidence:capitaai-meio-ambiente:detail:142b96c9b9090cd3"
       ],
       "evidence_ids": [
-        "evidence:capitaai-meio-ambiente:detail:508b05a9faee119a"
+        "evidence:capitaai-meio-ambiente:detail:142b96c9b9090cd3"
       ],
       "provenance": {
         "observation_ids": [
           "capitaai-meio-ambiente:success:200",
-          "capitaai-meio-ambiente:detail:508b05a9faee119a"
+          "capitaai-meio-ambiente:detail:142b96c9b9090cd3"
         ],
         "method": "detail follow-up and claim-preserving extraction",
         "limitations": [
