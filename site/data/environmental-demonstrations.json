@@ -1,107 +1,16 @@
 {
-  "release_id": "weekly-52801628364",
+  "release_id": "weekly-53009660876",
   "demonstrations": [
-    {
-      "signal_id": "signal:composite:fire-territory-climate",
-      "canonical_key": "composite:fire-territory-climate",
-      "signal_type": "COMPOSITE_ENVIRONMENTAL",
-      "title": "Atividade de fogo recente + território + clima",
-      "summary": "Foram observados 396 focos no município Porto de Moz (PA); o sistema associou contexto meteorológico por proximidade de 3.19 km, sem afirmar causalidade.",
-      "source_id": "inpe-queimadas+ibge-localidades-api+open-meteo",
-      "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-30T17:23:14Z",
-      "occurred_at": "2026-12-30T00:00:00Z",
-      "status": "OBSERVED",
-      "change_type": "UNCHANGED",
-      "domains": [
-        "sustainability"
-      ],
-      "lens_matches": [
-        "sustainability"
-      ],
-      "current_view": false,
-      "observed_item_count": 1,
-      "observed_items": [
-        {
-          "key": "fire-territory-climate",
-          "label": "Atividade de fogo recente + território + clima"
-        }
-      ],
-      "observed_fields": {
-        "fire_count": 396,
-        "biome": "Amazônia",
-        "territory_id": "1505908",
-        "climate_context": {
-          "distance_km": 3.19,
-          "observed_at": "2026-12-30T00:00",
-          "location": {
-            "latitude": -1.8629174,
-            "longitude": -53.012726
-          },
-          "values": {
-            "temperature_2m": 29.9,
-            "precipitation": 0.0,
-            "relative_humidity_2m": 66,
-            "wind_speed_10m": 15.8
-          },
-          "units": {
-            "time": "iso8601",
-            "temperature_2m": "°C",
-            "precipitation": "mm",
-            "relative_humidity_2m": "%",
-            "wind_speed_10m": "km/h"
-          },
-          "forecast": true
-        }
-      },
-      "location": {
-        "latitude": -1.8638,
-        "longitude": -53.0414
-      },
-      "territory": {
-        "municipality_id": "1505908",
-        "municipality": "Porto de Moz",
-        "state": "PA",
-        "state_name": "Pará",
-        "region": "N",
-        "region_name": "Norte",
-        "match_method": "municipality_id"
-      },
-      "subject": {
-        "entity_type": "composite_environmental_signal",
-        "key": "fire-territory-climate"
-      },
-      "related_signals": [
-        "signal:environment:inpe-queimadas:d1d87da08b7bd4cf"
-      ],
-      "evidence_ids": [
-        "evidence:inpe-queimadas:environment:fd69120a14bf835b",
-        "evidence:ibge-localidades-api:environment:76ce107a1a239ef7",
-        "evidence:open-meteo:environment:5240a49a0a226012"
-      ],
-      "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261230.csv",
-        "ibge-localidades-api:success:200",
-        "open-meteo:success:4locations"
-      ],
-      "limitations": [
-        "Composição descritiva; não implica causalidade, risco, anomalia ou oportunidade."
-      ],
-      "provenance": {
-        "method": "deterministic cross-source composition",
-        "source_role": "derived"
-      }
-    },
     {
       "signal_id": "signal:composite:fire-concentration-territory",
       "canonical_key": "composite:fire-concentration-territory",
       "signal_type": "COMPOSITE_ENVIRONMENTAL",
       "title": "Concentração de fogo por território",
-      "summary": "O agrupamento do arquivo diário encontrou 396 focos no município Porto de Moz (PA), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
+      "summary": "O agrupamento do arquivo diário encontrou 467 focos no município Caracaraí (RR), preservando bioma e intensidade FRP observados. O sistema chama isso de CONCENTRATION, não de anomalia.",
       "source_id": "inpe-queimadas+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-30T17:23:14Z",
-      "occurred_at": "2026-12-30T00:00:00Z",
+      "observed_at": "2026-12-31T17:36:40Z",
+      "occurred_at": "2026-12-31T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
       "domains": [
@@ -119,21 +28,21 @@
         }
       ],
       "observed_fields": {
-        "fire_count": 396,
-        "territory_id": "1505908",
+        "fire_count": 467,
+        "territory_id": "1400209",
         "biome": "Amazônia",
-        "frp_total": 6627.1,
-        "latest_occurred_at": "2026-12-30T14:00:00Z"
+        "frp_total": 30084.9,
+        "latest_occurred_at": "2026-12-31T09:20:00Z"
       },
       "location": {
-        "latitude": -1.8638,
-        "longitude": -53.0414
+        "latitude": 1.5767,
+        "longitude": -60.7085
       },
       "territory": {
-        "municipality_id": "1505908",
-        "municipality": "Porto de Moz",
-        "state": "PA",
-        "state_name": "Pará",
+        "municipality_id": "1400209",
+        "municipality": "Caracaraí",
+        "state": "RR",
+        "state_name": "Roraima",
         "region": "N",
         "region_name": "Norte",
         "match_method": "municipality_id"
@@ -143,14 +52,14 @@
         "key": "fire-concentration-territory"
       },
       "related_signals": [
-        "signal:environment:inpe-queimadas:d1d87da08b7bd4cf"
+        "signal:environment:inpe-queimadas:d5c6829621580282"
       ],
       "evidence_ids": [
-        "evidence:inpe-queimadas:environment:fd69120a14bf835b",
+        "evidence:inpe-queimadas:environment:912b7c792af69f32",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
-        "inpe-queimadas:success:focos_diario_br_20261230.csv",
+        "inpe-queimadas:success:focos_diario_br_20261231.csv",
         "ibge-localidades-api:success:200"
       ],
       "limitations": [
@@ -169,7 +78,7 @@
       "summary": "O snapshot GBIF contém 1 ocorrência(s) associada(s) ao município Alto Caparaó; taxonomia, data, licença e proveniência permanecem nos sinais individuais.",
       "source_id": "gbif-occurrences+ibge-localidades-api",
       "source_url": "https://github.com/viniburilux/Lux-Radar",
-      "observed_at": "2026-12-30T17:23:14Z",
+      "observed_at": "2026-12-31T17:36:40Z",
       "occurred_at": "2026-01-31T00:00:00Z",
       "status": "OBSERVED",
       "change_type": "UNCHANGED",
@@ -213,7 +122,7 @@
       },
       "related_signals": [],
       "evidence_ids": [
-        "evidence:gbif-occurrences:environment:5dab865d0c9e47cc",
+        "evidence:gbif-occurrences:environment:ac5101634c38f7dc",
         "evidence:ibge-localidades-api:environment:76ce107a1a239ef7"
       ],
       "observation_ids": [
